@@ -100,35 +100,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/apps/daily-bible-copy/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/apps/daily-english/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-english/"/>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/apps/daily-health/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-health/"/>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://studiobomi.github.io/apps/pixel-art/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/pixel-art/"/>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -144,50 +122,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/apps/daily-greetings/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-greetings/"/>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/apps/daily-sudoku/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/apps/pixel-art/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/pixel-art/"/>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/apps/daily-note/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-note/"/>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://studiobomi.github.io/apps/bible-companion/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/bible-companion/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/bible-companion/"/>
@@ -199,35 +133,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/apps/daily-diary/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <loc>https://studiobomi.github.io/apps/daily-english/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-english/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/apps/daily-nonogram/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://studiobomi.github.io/apps/daily-sutra/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/apps/daily-sutra-copy/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://studiobomi.github.io/apps/daily-health/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-health/"/>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -243,12 +177,45 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/apps/daily-sutra/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <loc>https://studiobomi.github.io/apps/daily-greetings/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-greetings/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/apps/daily-quest/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-quest/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/apps/daily-diary/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/apps/daily-pet/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-pet/"/>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -265,24 +232,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/apps/daily-prayer/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <loc>https://studiobomi.github.io/apps/daily-note/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-note/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/apps/daily-bible-copy/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/apps/daily-quest/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-quest/"/>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://studiobomi.github.io/apps/daily-sutra-copy/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -298,13 +276,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/apps/daily-pet/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-pet/"/>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://studiobomi.github.io/apps/daily-prayer/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/apps/daily-nonogram/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/apps/daily-sudoku/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -452,35 +452,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-bible-copy/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-english/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-english/"/>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-health/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-health/"/>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://studiobomi.github.io/en/apps/pixel-art/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/pixel-art/"/>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -496,50 +474,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-greetings/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-greetings/"/>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-sudoku/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/en/apps/pixel-art/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/pixel-art/"/>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-note/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-note/"/>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://studiobomi.github.io/en/apps/bible-companion/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/bible-companion/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/bible-companion/"/>
@@ -551,35 +485,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-diary/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <loc>https://studiobomi.github.io/en/apps/daily-english/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-english/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-nonogram/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://studiobomi.github.io/en/apps/daily-sutra/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-sutra-copy/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://studiobomi.github.io/en/apps/daily-health/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-health/"/>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -595,12 +529,45 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-sutra/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <loc>https://studiobomi.github.io/en/apps/daily-greetings/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-greetings/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/en/apps/daily-quest/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-quest/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/en/apps/daily-diary/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/en/apps/daily-pet/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-pet/"/>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -617,24 +584,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-prayer/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <loc>https://studiobomi.github.io/en/apps/daily-note/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-note/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/en/apps/daily-bible-copy/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-quest/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-quest/"/>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://studiobomi.github.io/en/apps/daily-sutra-copy/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -650,13 +628,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/en/apps/daily-pet/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-pet/"/>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://studiobomi.github.io/en/apps/daily-prayer/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/en/apps/daily-nonogram/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/en/apps/daily-sudoku/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -804,35 +804,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-bible-copy/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-english/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-english/"/>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-health/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-health/"/>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://studiobomi.github.io/ja/apps/pixel-art/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/pixel-art/"/>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -848,50 +826,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-greetings/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-greetings/"/>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-sudoku/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/ja/apps/pixel-art/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/pixel-art/"/>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-note/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-note/"/>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://studiobomi.github.io/ja/apps/bible-companion/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/bible-companion/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/bible-companion/"/>
@@ -903,35 +837,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-diary/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <loc>https://studiobomi.github.io/ja/apps/daily-english/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-english/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-nonogram/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://studiobomi.github.io/ja/apps/daily-sutra/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-sutra-copy/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://studiobomi.github.io/ja/apps/daily-health/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-health/"/>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -947,12 +881,45 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-sutra/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <loc>https://studiobomi.github.io/ja/apps/daily-greetings/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-greetings/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/ja/apps/daily-quest/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-quest/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/ja/apps/daily-diary/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/ja/apps/daily-pet/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-pet/"/>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -969,24 +936,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-prayer/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <loc>https://studiobomi.github.io/ja/apps/daily-note/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-note/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/ja/apps/daily-bible-copy/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-quest/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-quest/"/>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://studiobomi.github.io/ja/apps/daily-sutra-copy/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1002,13 +980,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/ja/apps/daily-pet/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-pet/"/>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://studiobomi.github.io/ja/apps/daily-prayer/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/ja/apps/daily-nonogram/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/ja/apps/daily-sudoku/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1156,35 +1156,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-bible-copy/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-bible-copy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-english/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-english/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-english/"/>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-health/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-health/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-health/"/>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://studiobomi.github.io/es/apps/pixel-art/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/pixel-art/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/pixel-art/"/>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1200,50 +1178,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-greetings/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-greetings/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-greetings/"/>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-sudoku/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sudoku/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/es/apps/pixel-art/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/pixel-art/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/pixel-art/"/>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-note/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-note/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-note/"/>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://studiobomi.github.io/es/apps/bible-companion/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/bible-companion/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/bible-companion/"/>
@@ -1255,35 +1189,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-diary/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-diary/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <loc>https://studiobomi.github.io/es/apps/daily-english/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-english/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-english/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-nonogram/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-nonogram/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://studiobomi.github.io/es/apps/daily-sutra/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-sutra-copy/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra-copy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://studiobomi.github.io/es/apps/daily-health/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-health/"/>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1299,12 +1233,45 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-sutra/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra/"/>
+    <loc>https://studiobomi.github.io/es/apps/daily-greetings/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-greetings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-greetings/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/es/apps/daily-quest/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-quest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-quest/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/es/apps/daily-diary/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-diary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-diary/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/es/apps/daily-pet/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-pet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-pet/"/>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -1321,24 +1288,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-prayer/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-prayer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <loc>https://studiobomi.github.io/es/apps/daily-note/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-note/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-note/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/es/apps/daily-bible-copy/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-bible-copy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-bible-copy/"/>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-quest/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-quest/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-quest/"/>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://studiobomi.github.io/es/apps/daily-sutra-copy/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sutra-copy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sutra-copy/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1354,13 +1332,35 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/es/apps/daily-pet/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-pet/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-pet/"/>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://studiobomi.github.io/es/apps/daily-prayer/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-prayer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-prayer/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/es/apps/daily-nonogram/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-nonogram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-nonogram/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/es/apps/daily-sudoku/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studiobomi.github.io/en/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studiobomi.github.io/ja/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studiobomi.github.io/es/apps/daily-sudoku/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studiobomi.github.io/apps/daily-sudoku/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1409,20 +1409,8 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/daily-bible-copy-privacy.html</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/daily-english-privacy.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/daily-health-privacy.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://studiobomi.github.io/pixel-art-privacy.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -1433,50 +1421,26 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/daily-greetings-privacy.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/daily-sudoku-privacy.html</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/pixel-art-privacy.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://studiobomi.github.io/daily-note-privacy.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
     <loc>https://studiobomi.github.io/bible-companion-privacy.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/daily-diary-privacy.html</loc>
+    <loc>https://studiobomi.github.io/daily-english-privacy.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/daily-nonogram-privacy.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://studiobomi.github.io/daily-sutra-privacy.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/daily-sutra-copy-privacy.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://studiobomi.github.io/daily-health-privacy.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -1487,7 +1451,25 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/daily-sutra-privacy.html</loc>
+    <loc>https://studiobomi.github.io/daily-greetings-privacy.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/daily-quest-privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/daily-diary-privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/daily-pet-privacy.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
@@ -1499,14 +1481,20 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/daily-prayer-privacy.html</loc>
+    <loc>https://studiobomi.github.io/daily-note-privacy.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/daily-bible-copy-privacy.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/daily-quest-privacy.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://studiobomi.github.io/daily-sutra-copy-privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -1517,8 +1505,20 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://studiobomi.github.io/daily-pet-privacy.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://studiobomi.github.io/daily-prayer-privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/daily-nonogram-privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://studiobomi.github.io/daily-sudoku-privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
