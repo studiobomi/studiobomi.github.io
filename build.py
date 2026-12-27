@@ -1257,7 +1257,7 @@ def build_static(loc, key):
   </section>
 </main>"""
     title = pg["seoTitle"]
-    if not title.endswith(BRAND):
+    if BRAND not in title:
         title = f"{title} | {BRAND}"
     return page(loc, path, title=title, desc=pg["seoDesc"],
                 keywords=[pg["h1"], BRAND] + SITE["home"][loc]["keywords"][:6],
