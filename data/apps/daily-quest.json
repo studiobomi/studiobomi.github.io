@@ -1,0 +1,460 @@
+{
+ "id": "daily-quest",
+ "slug": "daily-quest",
+ "package": "com.triplej.dailyquest",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyquest",
+ "status": "review",
+ "isPublished": false,
+ "minAge": 13,
+ "schemaCategory": "ProductivityApplication",
+ "colors": [
+  "#38B29A",
+  "#FF8A7A"
+ ],
+ "icon": "assets/apps/daily-quest-icon.png",
+ "og": "assets/og/daily-quest-{loc}.png",
+ "privacy": "daily-quest-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-quest/{loc}/01.webp",
+  "assets/shots/daily-quest/{loc}/02.webp",
+  "assets/shots/daily-quest/{loc}/03.webp",
+  "assets/shots/daily-quest/{loc}/04.webp"
+ ],
+ "categories": [
+  "productivity"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-note",
+  "daily-sudoku",
+  "daily-english",
+  "daily-diary"
+ ],
+ "releaseDate": "2026-12-23",
+ "version": "1.0.4",
+ "updatedAt": "2026-12-23",
+ "order": [
+  0,
+  2,
+  3,
+  5,
+  6
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루퀘스트",
+   "altName": "Daily Quest",
+   "sub": "캐릭터 성장 투두리스트 · 퀘스트 · 습관",
+   "tagline": "퀘스트를 깨며 키우는 8종 캐릭터 — XP·코인·5단계 진화 게임형 투두리스트",
+   "short": "할 일을 체크할 때마다 XP와 코인이 쌓이고, 그룹별 스킬 레벨과 본체 레벨이 함께 오릅니다. 8종 캐릭터가 5단계로 진화하며, 홈 화면 위젯과 리마인더, 기록은 기기 안에만 저장됩니다.",
+   "lead": "하루퀘스트는 할 일을 체크할 때마다 경험치(XP)와 코인을 주고, 그룹별 스킬 레벨과 본체(캐릭터) 레벨을 함께 키우는 게임형 투두리스트입니다. 크림 아이보리·소프트 민트·코랄 피치 파스텔 톤의 8종 캐릭터가 5단계까지 진화하고, 매일 리마인더와 홈 화면 위젯이 오늘 남은 퀘스트를 알려 줍니다. 회원가입도 로그인도 없이 무료로 쓸 수 있습니다.",
+   "chips": [
+    "8종 캐릭터 5단계 진화",
+    "그룹별 스킬 레벨",
+    "홈 화면 위젯·리마인더"
+   ],
+   "problem": "할 일 목록은 만들어도 금방 포기하기 쉽고, 체크해도 성취감이 오래가지 않습니다. 하루퀘스트는 할 일을 퀘스트처럼 다뤄 XP·코인·캐릭터 진화라는 보상을 붙이고, 그룹별 스킬 레벨로 영어·운동·독서 같은 습관을 재미있게 키우게 해 줍니다.",
+   "forWhom": [
+    "할 일을 체크할 때마다 보상이 쌓이는 재미를 원하는 분",
+    "영어공부·운동·독서처럼 습관을 그룹별로 나눠 꾸준히 키우고 싶은 분",
+    "귀여운 캐릭터를 키우며 할 일을 관리하고 싶은 학생·직장인"
+   ],
+   "features": [
+    [
+     "✅",
+     "퀘스트 — 난이도별 XP와 코인",
+     "제목·메모·난이도(쉬움 +15 XP · 보통 +30 XP · 어려움 +50 XP), 그룹, 반복(한 번만 / 매일 반복), 우선순위를 정해 퀘스트를 만듭니다. 완료하면 통통 튀는 +XP 연출과 효과음·진동, 코인 보너스(+2 · +4 · +6)가 함께합니다."
+    ],
+    [
+     "📈",
+     "이중 레벨 — 그룹별 스킬 레벨 + 본체 레벨",
+     "영어공부·운동·독서처럼 나만의 그룹을 이름·이모지·색상으로 무제한 만듭니다. 그룹 퀘스트를 완료하면 그룹 XP와 본체 XP가 100% 함께 쌓이고, 그룹 카드에 Lv·진행 바·완료 횟수·최근 활동을 RPG 스탯처럼 표시합니다. 본체 레벨은 모든 완료 기록의 합으로 계산되어 체크 해제 시에도 안전하게 되돌아갑니다."
+    ],
+    [
+     "🐣",
+     "8종 캐릭터 · 5단계 진화",
+     "모찌 정령(기본) · 복숭아 젤리(Lv.3) · 별빛 아기곰(Lv.8) · 달님 토끼(Lv.15)는 본체 레벨로 무료 해금되고, 몽글 아기구름(250) · 민트 아기고양이(500) · 꿀벌 병아리(850) · 무지개 아기용(1500)은 코인 상점에서 영구 소장합니다. 8종 모두 아기 → 새싹(Lv.3) → 리본(Lv.6) → 별망토(Lv.10) → 왕관(Lv.15) 5단계로 진화하며, 대표 캐릭터를 바꾸면 홈 미니 카드·캐릭터 화면·레벨업 축하 모달·홈 위젯까지 함께 바뀝니다."
+    ],
+    [
+     "⏰",
+     "매일 리마인더 · 홈 화면 위젯",
+     "7·8·9·12·18·20·21시 중 고른 시각에 오늘 남은 퀘스트를 로컬 알림으로 알려 주고, 정확한 시각에 울리도록 '알람 및 리마인더' 설정으로 바로 이동할 수 있습니다. 2×2 홈 화면 위젯에는 연속 달성 일수, 오늘 상태 문구, 대표 캐릭터와 Lv 배지가 표시되며 [더 보기 → 홈 화면에 위젯 추가]로 한 번에 추가합니다."
+    ],
+    [
+     "🏆",
+     "기록과 성장 확인 · 업적 배지 10종",
+     "연속 달성일, 누적 XP, 완료한 퀘스트, 최고 그룹 레벨을 한눈에 보고, 업적 배지 10종(첫 퀘스트, 3/7일 연속, 그룹 Lv.3·5, 본체 Lv.5·10, 왕관 모찌 등)을 모읍니다. [백업 요약 공유]로 기록을 글로 정리해 보관할 수 있습니다."
+    ]
+   ],
+   "tips": [
+    "영어·운동·독서 같은 그룹을 만들고, 오늘 할 일을 난이도와 함께 퀘스트로 등록해 보세요.",
+    "퀘스트를 완료해 코인을 모으고 본체 캐릭터를 진화시켜 보세요. 매일 리마인더를 켜 두면 남은 퀘스트를 잊지 않습니다."
+   ],
+   "diffs": [
+    "할 일을 퀘스트로 다뤄 난이도별 XP(+15·+30·+50)와 코인(+2·+4·+6)을 주는 게임형 투두리스트예요.",
+    "그룹별 스킬 레벨과 본체 레벨의 이중 레벨, 8종 캐릭터 5단계 진화, 홈 화면 위젯과 리마인더를 갖췄어요.",
+    "회원가입·로그인 없이 퀘스트·그룹·코인·캐릭터가 기기 안에만 저장돼요. 레벨과 코인은 앱 안의 재미일 뿐 현금이나 실물로 교환되지 않아요."
+   ],
+   "faqs": [
+    [
+     "하루퀘스트는 어떤 앱인가요?",
+     "할 일을 RPG 퀘스트처럼 체크하며 XP와 코인을 모으고, 그룹별 스킬 레벨과 본체 레벨을 올려 8종 캐릭터를 5단계까지 성장시키는 게임형 투두리스트입니다. 무료이며 회원가입이나 로그인 없이 바로 사용할 수 있습니다."
+    ],
+    [
+     "퀘스트를 완료하면 무엇을 얻나요?",
+     "난이도에 따라 쉬움 +15 XP, 보통 +30 XP, 어려움 +50 XP와 코인 +2/+4/+6을 얻습니다. 그룹 퀘스트라면 그룹 XP와 본체 XP가 100% 함께 쌓이고, 체크를 풀면 XP와 코인도 함께 돌아옵니다. 매일 반복 퀘스트는 자정이 지나면 자동으로 다시 열립니다."
+    ],
+    [
+     "캐릭터는 어떻게 모으고 키우나요?",
+     "모찌 정령(기본), 복숭아 젤리(Lv.3), 별빛 아기곰(Lv.8), 달님 토끼(Lv.15)는 본체 레벨로 무료 해금되고, 몽글 아기구름(250), 민트 아기고양이(500), 꿀벌 병아리(850), 무지개 아기용(1500)은 코인 상점에서 영구 소장합니다. 8종 모두 아기 → 새싹(Lv.3) → 리본(Lv.6) → 별망토(Lv.10) → 왕관(Lv.15) 5단계로 진화합니다."
+    ],
+    [
+     "코인은 어떻게 모으고 광고는 꼭 봐야 하나요?",
+     "코인은 퀘스트 완료(+2/+4/+6), 본체 레벨업(60 + 달성 레벨×10), 그룹 레벨업(+30)으로 모으고, [광고 보고 +50 코인] 보상형 광고는 직접 누를 때만 표시되며 하루 5회(자정 초기화)까지입니다. 광고는 Google AdMob으로 제공되며 맞춤형이 아닌 광고로만 요청합니다."
+    ],
+    [
+     "레벨·코인·보상을 현금으로 바꿀 수 있나요?",
+     "아니요. 레벨·코인·보상은 앱 안에서만 쓰이는 재미 요소이며 현금이나 실제 상품으로 교환되지 않고 수익을 보장하지 않습니다. 또한 하루퀘스트는 할 일 관리와 습관 형성을 돕는 게임형 투두리스트로, 의료·재무·법률 같은 전문적인 조언을 대신하지 않습니다."
+    ]
+   ],
+   "seoTitle": "하루퀘스트 — 캐릭터 성장 게임형 투두리스트 | Studio Bomi",
+   "seoDesc": "퀘스트를 체크할 때마다 XP·코인 획득, 그룹별 스킬 레벨과 본체 레벨, 8종 캐릭터 5단계 진화! 홈 화면 위젯과 매일 리마인더, 기록은 기기 안에만 저장되는 무료 게임형 투두리스트.",
+   "keywords": [
+    "하루퀘스트",
+    "퀘스트",
+    "투두",
+    "투두리스트",
+    "할 일 관리",
+    "할일 앱",
+    "게임형 투두",
+    "습관",
+    "루틴",
+    "캐릭터",
+    "육성",
+    "성장",
+    "레벨업",
+    "진화",
+    "코인",
+    "RPG",
+    "홈 화면 위젯",
+    "리마인더",
+    "플래너",
+    "Daily Quest",
+    "gamified todo",
+    "cute todo RPG",
+    "com.triplej.dailyquest"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Quest",
+   "altName": "하루퀘스트",
+   "sub": "Cute Todo RPG · Character Growth To-Do List",
+   "tagline": "Check off quests to raise 8 cute friends — XP, coins and 5 evolution stages in a gamified to-do list",
+   "short": "Every quest you check off earns XP and coins and raises your group skill levels and main level together. 8 cute friends evolve through 5 stages, with a home screen widget, daily reminders and all records stored on your device.",
+   "lead": "Daily Quest is a cute, gamified to-do list: every quest you check off grants XP and coins and raises your group skill levels and main level together. Pastel cream, mint and coral friends evolve through 5 stages, while a daily reminder and a home screen widget show how many quests remain today. Free, no sign-up and no login.",
+   "chips": [
+    "8 friends · 5 evolutions",
+    "Group skill levels",
+    "Widget & daily reminder"
+   ],
+   "problem": "To-do lists are easy to abandon because ticking a box doesn't feel like much. Daily Quest turns each task into a quest with XP, coins, and character evolution, and raises skill levels by group so habits like English, exercise, and reading grow with a little fun.",
+   "forWhom": [
+    "Anyone who wants a little reward every time they check off a task",
+    "Anyone who wants to grow habits like English, exercise and reading in separate groups",
+    "Students and office workers who want to manage their to-dos with cute characters to raise"
+   ],
+   "features": [
+    [
+     "✅",
+     "Quests — XP and coins by difficulty",
+     "Give each quest a title, note, difficulty (Easy +15 XP · Normal +30 XP · Hard +50 XP), group, repeat (once / daily) and priority. Finishing one brings a bouncy +XP toast, sound, vibration and a coin bonus (+2 · +4 · +6)."
+    ],
+    [
+     "📈",
+     "Dual levels — group skill levels + main level",
+     "Create as many groups as you like (English, Exercise, Reading …) with a name, emoji and color. Finishing a group quest raises the group XP and the main XP equally by 100%, and each group card shows Lv, progress bar, completions and last activity like an RPG stat. The main level is calculated from your completion records, so it stays safe when you uncheck."
+    ],
+    [
+     "🐣",
+     "8 friends · 5 evolution stages",
+     "Mochi Spirit (starter), Peach Jelly (Lv.3), Star Cub (Lv.8) and Moon Bunny (Lv.15) unlock free with your main level; Fluffy Cloud (250), Mint Kitty (500), Honey Chick (850) and Rainbow Dragon (1500) live in the coin shop. All 8 evolve through 5 stages — Baby → Sprout (Lv.3) → Ribbon (Lv.6) → Star Cape (Lv.10) → Crown (Lv.15). Pick your main character and the home card, character screen, level-up modal and widget all follow."
+    ],
+    [
+     "⏰",
+     "Daily reminder · home screen widget",
+     "A local reminder at your chosen hour (7, 8, 9, 12, 18, 20 or 21) tells you how many quests remain today, and opens Android's Alarms & reminders setting so it can ring on time. A 2×2 widget shows your streak, today's status, main character and Lv badge — add it in one tap from [More → Add home screen widget]."
+    ],
+    [
+     "🏆",
+     "Records and progress · 10 achievement badges",
+     "See your streak days, total XP, quests done and top group level at a glance, and collect 10 achievement badges (first quest, 3/7-day streak, group Lv.3 & 5, main Lv.5 & 10, Crown Mochi and more). [Share backup summary] turns your records into a tidy text."
+    ]
+   ],
+   "tips": [
+    "Create groups like English, Exercise, or Reading, then add today's tasks as quests with a difficulty.",
+    "Finish quests to collect coins and evolve your main character; turn on the daily reminder so the remaining quests stay in view."
+   ],
+   "diffs": [
+    "A gamified to-do list that treats tasks as quests and rewards XP (+15 · +30 · +50) and coins (+2 · +4 · +6) by difficulty.",
+    "Dual levels (group skill level + main level), 8 friends with 5 evolution stages, and a home screen widget with daily reminder.",
+    "No sign-up or login; quests, groups, coins, and characters stay on your device only. Levels and coins are in-app fun only and cannot be exchanged for cash or goods."
+   ],
+   "faqs": [
+    [
+     "What kind of app is Daily Quest?",
+     "It is a gamified to-do list: check off to-dos like RPG quests to earn XP and coins, raise your group skill levels and main level, and grow 8 cute friends through 5 stages. It is free and ready to use with no sign-up or login."
+    ],
+    [
+     "What do I get for finishing a quest?",
+     "By difficulty you earn Easy +15 XP, Normal +30 XP or Hard +50 XP and coins +2/+4/+6. For a group quest, the group XP and main XP both rise by 100%; unchecking returns the XP and coins together. Daily quests reopen automatically after midnight."
+    ],
+    [
+     "How do I collect and grow characters?",
+     "Mochi Spirit (starter), Peach Jelly (Lv.3), Star Cub (Lv.8) and Moon Bunny (Lv.15) unlock free with your main level, while Fluffy Cloud (250), Mint Kitty (500), Honey Chick (850) and Rainbow Dragon (1500) are kept permanently from the coin shop. All 8 evolve through Baby → Sprout (Lv.3) → Ribbon (Lv.6) → Star Cape (Lv.10) → Crown (Lv.15)."
+    ],
+    [
+     "How do I earn coins, and do I have to watch ads?",
+     "Coins come from quests (+2/+4/+6), main level-ups (60 + level×10) and group level-ups (+30). [Watch ad for +50 coins] is a rewarded ad shown only when you tap it, up to 5 times a day (resets at midnight). Ads are provided through Google AdMob and requested as non-personalized ads only."
+    ],
+    [
+     "Can levels, coins or rewards be exchanged for cash?",
+     "No. Levels, coins and rewards are in-app fun only: they are not exchangeable for cash or real goods and do not guarantee any income. Daily Quest is also a gamified to-do list for tasks and habits and does not replace medical, financial or legal advice."
+    ]
+   ],
+   "seoTitle": "Daily Quest — Cute Gamified Todo & Character Growth | Studio Bomi",
+   "seoDesc": "Check off quests for XP and coins, level up group skills and your main level, and evolve 8 cute friends through 5 stages. Home screen widget, daily reminders and all records stored on your device. Free gamified to-do list.",
+   "keywords": [
+    "Daily Quest",
+    "gamified todo",
+    "cute todo RPG",
+    "to-do list",
+    "todo app",
+    "habit tracker",
+    "routine",
+    "character",
+    "level up",
+    "evolve",
+    "coins",
+    "RPG",
+    "home screen widget",
+    "reminder",
+    "productivity",
+    "offline",
+    "com.triplej.dailyquest"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハルクエスト",
+   "altName": "Daily Quest",
+   "sub": "キャラクター育成ToDoリスト・クエスト・習慣",
+   "tagline": "クエストをクリアして育てる8種のキャラクター — XP・コイン・5段階進化のゲーム型ToDoリスト",
+   "short": "ToDoをチェックするたびにXPとコインが貯まり、グループごとのスキルレベルと本体レベルが一緒に上がります。8種のキャラクターが5段階に進化。ホーム画面ウィジェットとリマインダー付きで、記録は端末内にのみ保存されます。",
+   "lead": "ハルクエストは、ToDoをチェックするたびに経験値（XP）とコインをくれて、グループごとのスキルレベルと本体（キャラクター）レベルを一緒に育てるゲーム型ToDoリストです。クリームアイボリー・ソフトミント・コーラルピーチのパステルトーンの8種キャラクターが5段階まで進化し、毎日のリマインダーとホーム画面ウィジェットが今日の残りクエストを知らせます。会員登録もログインもなしで無料で使えます。",
+   "chips": [
+    "8種キャラクター5段階進化",
+    "グループ別スキルレベル",
+    "ウィジェット・リマインダー"
+   ],
+   "problem": "やることリストは作っても続かないことが多く、チェックしても達成感が残りにくいものです。ハルクエストは、ToDoをクエストに見立ててXP・コイン・キャラクターの進化というごほうびを付け、グループ別スキルレベルで英語・運動・読書などの習慣を楽しく育てられるようにしました。",
+   "forWhom": [
+    "ToDoをチェックするたびにごほうびが貯まる楽しさがほしい方",
+    "英語・運動・読書のように習慣をグループに分けて育てたい方",
+    "かわいいキャラクターを育てながらやることを管理したい学生・社会人の方"
+   ],
+   "features": [
+    [
+     "✅",
+     "クエスト — 難易度でXPとコイン",
+     "タイトル・メモ・難易度（かんたん +15 XP・ふつう +30 XP・むずかしい +50 XP）、グループ、繰り返し（1回/毎日）、優先度を設定。完了すると弾む+XPトースト、効果音、振動、コインボーナス（+2・+4・+6）が付きます。"
+    ],
+    [
+     "📈",
+     "二重レベル — グループスキルレベル＋本体レベル",
+     "英語・運動・読書などグループを名前・絵文字・色でいくつでも作れます。グループのクエストを完了するとグループXPと本体XPが100%ずつ上がり、グループカードにはLv・進捗バー・完了数・最近の活動がRPGのステータスのように表示されます。"
+    ],
+    [
+     "🐣",
+     "8種のキャラクター・5段階進化",
+     "もちスピリット（初期）、ピーチジェリー（Lv.3）、スターチャット（Lv.8）、ムーンバニー（Lv.15）は本体レベルで無料解放。ふわふわクラウド（250）、ミントキャット（500）、ハニーチック（850）、レインボードラゴン（1500）はコインショップで手に入ります。8種すべてがベビー→スプラウト（Lv.3）→リボン（Lv.6）→スターケープ（Lv.10）→クラウン（Lv.15）の5段階に進化します。"
+    ],
+    [
+     "⏰",
+     "毎日のリマインダー・ホーム画面ウィジェット",
+     "選んだ時刻（7・8・9・12・18・20・21時）にローカルリマインダーが今日の残りクエストを知らせ、Androidのアラームとリマインダーの設定画面を開けます。2×2ウィジェットは連続日数・今日の状況・メインキャラクター・Lvバッジを表示し、その他 → ホーム画面ウィジェットを追加からワンタップで追加できます。"
+    ],
+    [
+     "🏆",
+     "記録と進捗・実績バッジ10種",
+     "連続日数・累計XP・完了クエスト数・最高グループレベルをひと目で確認でき、10種の実績バッジ（最初のクエスト、3/7日連続、グループLv.3・5、本体Lv.5・10、クラウンもち など）を集められます。"
+    ]
+   ],
+   "tips": [
+    "英語・運動・読書などのグループを作り、今日やることをクエストとして難易度付きで登録してみましょう。",
+    "クエストを完了してコインを貯め、メインキャラクターを進化させてみましょう。毎日のリマインダーをオンにすると残りのクエストを忘れずに済みます。"
+   ],
+   "diffs": [
+    "ToDoをクエストに見立て、難易度別にXP（+15・+30・+50）とコイン（+2・+4・+6）がもらえるゲーム型ToDoリストです。",
+    "グループ別スキルレベルと本体レベルの二重レベル、8種キャラクターの5段階進化、ホーム画面ウィジェットとリマインダーを備えています。",
+    "会員登録・ログインなしで、クエスト・グループ・コイン・キャラクターは端末内にのみ保存されます。レベルやコインはアプリ内の楽しみだけで、現金や商品とは交換できません。"
+   ],
+   "faqs": [
+    [
+     "ハルクエストはどんなアプリですか？",
+     "ToDoをRPGのクエストのようにチェックしてXPとコインを獲得し、グループ別スキルレベルと本体レベルを上げ、8種のかわいいキャラクターを5段階に育てるゲーム型ToDoリストです。無料で、会員登録・ログインなしですぐに使えます。"
+    ],
+    [
+     "クエストを完了すると何がもらえますか？",
+     "難易度に応じて かんたん +15 XP、ふつう +30 XP、むずかしい +50 XP とコイン +2/+4/+6 がもらえます。グループクエストはグループXPと本体XPが100%ずつ上がり、チェックを外すとXPとコインが一緒に戻ります。毎日のクエストは0時を過ぎると自動で開きます。"
+    ],
+    [
+     "キャラクターはどうやって集めて育てますか？",
+     "もちスピリット（初期）、ピーチジェリー（Lv.3）、スターチャット（Lv.8）、ムーンバニー（Lv.15）は本体レベルで無料解放され、ふわふわクラウド（250）、ミントキャット（500）、ハニーチック（850）、レインボードラゴン（1500）はコインショップで永久に手に入ります。8種すべてがベビー→スプラウト→リボン→スターケープ→クラウンの5段階に進化します。"
+    ],
+    [
+     "コインはどうやって集めますか？広告を見る必要がありますか？",
+     "コインはクエスト（+2/+4/+6）、本体レベルアップ（60＋レベル×10）、グループレベルアップ（+30）で貯まります。広告を見て+50コインはタップしたときだけ表示されるリワード広告で、1日最大5回（0時にリセット）です。"
+    ],
+    [
+     "レベルやコインは現金に交換できますか？",
+     "いいえ。レベル・コイン・ごほうびはアプリ内の楽しみだけのもので、現金や実物と交換できず、収入を保証するものでもありません。"
+    ]
+   ],
+   "seoTitle": "ハルクエスト — キャラクター育成のゲーム型ToDoリスト | Studio Bomi",
+   "seoDesc": "クエストをチェックするたびにXP・コインを獲得、グループ別スキルレベルと本体レベル、8種キャラクターの5段階進化！ホーム画面ウィジェットと毎日のリマインダー、記録は端末内にのみ保存される無料ゲーム型ToDoリスト。",
+   "keywords": [
+    "ハルクエスト",
+    "クエスト",
+    "ToDo",
+    "ToDoリスト",
+    "やることリスト",
+    "ゲーム型ToDo",
+    "習慣",
+    "ルーティン",
+    "キャラクター",
+    "育成",
+    "レベルアップ",
+    "進化",
+    "コイン",
+    "RPG",
+    "ホーム画面ウィジェット",
+    "リマインダー",
+    "Daily Quest",
+    "gamified todo",
+    "com.triplej.dailyquest"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Misiones Diarias",
+   "altName": "Daily Quest",
+   "sub": "To-Do RPG adorable · Lista de tareas con crecimiento de personajes",
+   "tagline": "Completa misiones para criar 8 amigos — XP, monedas y 5 etapas de evolución en una lista de tareas gamificada",
+   "short": "Cada misión que completas gana XP y monedas y sube a la vez el nivel de habilidad de tu grupo y tu nivel principal. 8 amigos evolucionan en 5 etapas, con widget de pantalla de inicio, recordatorios diarios y todos los registros guardados en tu dispositivo.",
+   "lead": "Misiones Diarias es una lista de tareas adorable y gamificada: cada misión que completas da XP y monedas y sube a la vez el nivel de habilidad de tu grupo y tu nivel principal. Amigos en tonos pastel crema, menta y coral evolucionan en 5 etapas, mientras un recordatorio diario y un widget de pantalla de inicio muestran cuántas misiones quedan hoy. Gratis, sin registro ni inicio de sesión.",
+   "chips": [
+    "8 amigos · 5 evoluciones",
+    "Niveles de habilidad por grupo",
+    "Widget y recordatorio diario"
+   ],
+   "problem": "Las listas de tareas suelen abandonarse porque marcar una casilla no deja sensación de logro. Misiones Diarias convierte cada tarea en una misión con XP, monedas y la evolución de tu personaje, y sube niveles de habilidad por grupo para que hábitos como inglés, ejercicio o lectura crezcan con gusto.",
+   "forWhom": [
+    "Quien quiere una pequeña recompensa cada vez que completa una tarea",
+    "Quien quiere cultivar hábitos como inglés, ejercicio o lectura en grupos separados",
+    "Estudiantes y trabajadores que quieren gestionar sus tareas criando personajes adorables"
+   ],
+   "features": [
+    [
+     "✅",
+     "Misiones — XP y monedas según la dificultad",
+     "Pon a cada misión título, nota, dificultad (Fácil +15 XP · Normal +30 XP · Difícil +50 XP), grupo, repetición (una vez / diaria) y prioridad. Al terminarla llega un aviso +XP con rebote, sonido, vibración y bono de monedas (+2 · +4 · +6)."
+    ],
+    [
+     "📈",
+     "Doble nivel — habilidad por grupo + nivel principal",
+     "Crea tantos grupos como quieras (Inglés, Ejercicio, Lectura…) con nombre, emoji y color. Al completar una misión del grupo suben a la vez el XP del grupo y el XP principal en un 100 %, y cada tarjeta de grupo muestra Lv, barra de progreso, misiones hechas y última actividad como una estadística de RPG."
+    ],
+    [
+     "🐣",
+     "8 amigos · 5 etapas de evolución",
+     "Mochi Spirit (inicial), Peach Jelly (Lv.3), Star Cub (Lv.8) y Moon Bunny (Lv.15) se desbloquean gratis con tu nivel principal; Fluffy Cloud (250), Mint Kitty (500), Honey Chick (850) y Rainbow Dragon (1500) están en la tienda de monedas. Los 8 evolucionan en 5 etapas: Bebé → Brote (Lv.3) → Lazo (Lv.6) → Capa de estrella (Lv.10) → Corona (Lv.15)."
+    ],
+    [
+     "⏰",
+     "Recordatorio diario · widget de pantalla de inicio",
+     "Un recordatorio local a la hora que elijas (7, 8, 9, 12, 18, 20 o 21) te dice cuántas misiones quedan hoy y abre el ajuste Alarmas y recordatorios de Android. Un widget 2×2 muestra tu racha, el estado de hoy, tu personaje principal y la insignia de nivel; añádelo con un toque en Más → Añadir widget de pantalla de inicio."
+    ],
+    [
+     "🏆",
+     "Registros y progreso · 10 insignias de logro",
+     "Consulta de un vistazo tu racha, XP total, misiones hechas y el nivel de grupo más alto, y reúne 10 insignias de logro (primera misión, racha de 3/7 días, grupo Lv.3 y 5, nivel principal 5 y 10, Mochi Corona y más)."
+    ]
+   ],
+   "tips": [
+    "Crea grupos (Inglés, Ejercicio, Lectura…) y registra lo que harás hoy como misiones con su dificultad.",
+    "Completa misiones para juntar monedas y hacer evolucionar a tu personaje principal; activa el recordatorio diario para no olvidar las misiones restantes."
+   ],
+   "diffs": [
+    "Convierte las tareas en misiones con XP (+15, +30, +50) y monedas (+2, +4, +6) según la dificultad.",
+    "Doble nivel (habilidad por grupo y nivel principal), 8 amigos con 5 etapas de evolución y widget de pantalla de inicio con recordatorio diario.",
+    "Sin registro ni inicio de sesión; misiones, grupos, monedas y personajes se guardan solo en tu dispositivo. Los niveles y monedas son solo diversión dentro de la app: no se cambian por dinero ni productos."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipo de app es Misiones Diarias?",
+     "Es una lista de tareas gamificada: completa tareas como misiones de RPG para ganar XP y monedas, sube los niveles de habilidad de tus grupos y tu nivel principal, y haz crecer 8 amigos adorables en 5 etapas. Es gratis y se usa sin registro ni inicio de sesión."
+    ],
+    [
+     "¿Qué gano al completar una misión?",
+     "Según la dificultad ganas Fácil +15 XP, Normal +30 XP o Difícil +50 XP y monedas +2/+4/+6. En una misión de grupo, el XP del grupo y el principal suben un 100 %; al desmarcar, se devuelven juntos el XP y las monedas. Las misiones diarias se reabren automáticamente después de medianoche."
+    ],
+    [
+     "¿Cómo colecciono y hago crecer a los personajes?",
+     "Mochi Spirit (inicial), Peach Jelly (Lv.3), Star Cub (Lv.8) y Moon Bunny (Lv.15) se desbloquean gratis con tu nivel principal, mientras que Fluffy Cloud (250), Mint Kitty (500), Honey Chick (850) y Rainbow Dragon (1500) se conservan para siempre desde la tienda de monedas. Los 8 evolucionan en Bebé → Brote (Lv.3) → Lazo (Lv.6) → Capa de estrella (Lv.10) → Corona (Lv.15)."
+    ],
+    [
+     "¿Cómo gano monedas? ¿Tengo que ver anuncios?",
+     "Las monedas llegan de las misiones (+2/+4/+6), de subir tu nivel principal (60 + nivel×10) y de subir un grupo (+30). Ver anuncio para +50 monedas es un anuncio recompensado que solo aparece al tocarlo, hasta 5 veces al día (se reinicia a medianoche)."
+    ],
+    [
+     "¿Los niveles, monedas o recompensas se pueden cambiar por dinero?",
+     "No. Los niveles, monedas y recompensas son solo diversión dentro de la app: no se pueden cambiar por dinero ni bienes reales y no garantizan ningún ingreso."
+    ]
+   ],
+   "seoTitle": "Misiones Diarias — lista de tareas gamificada con crecimiento de personajes | Studio Bomi",
+   "seoDesc": "Completa misiones para ganar XP y monedas, sube los niveles de habilidad de grupo y tu nivel principal, y evoluciona 8 amigos en 5 etapas. Widget de pantalla de inicio, recordatorios diarios y todos los registros en tu dispositivo. Lista de tareas gratis.",
+   "keywords": [
+    "Misiones Diarias",
+    "lista de tareas gamificada",
+    "to-do RPG adorable",
+    "lista de tareas",
+    "app de tareas",
+    "seguimiento de hábitos",
+    "rutina",
+    "personaje",
+    "subir de nivel",
+    "evolucionar",
+    "monedas",
+    "RPG",
+    "widget de pantalla de inicio",
+    "recordatorio",
+    "productividad",
+    "sin conexión",
+    "Daily Quest",
+    "com.triplej.dailyquest"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

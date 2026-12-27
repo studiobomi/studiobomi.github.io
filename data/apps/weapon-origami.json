@@ -1,0 +1,426 @@
+{
+ "id": "weapon-origami",
+ "slug": "weapon-origami",
+ "package": "com.triplej.weaponorigami",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.weaponorigami",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 3,
+ "schemaCategory": "EducationalApplication",
+ "colors": [
+  "#3B6FFF",
+  "#4FC3FF"
+ ],
+ "icon": "assets/apps/weapon-origami-icon.png",
+ "og": "assets/og/weapon-origami-{loc}.png",
+ "privacy": "weapon-origami-privacy.html",
+ "screenshots": [
+  "assets/shots/weapon-origami/{loc}/01.webp",
+  "assets/shots/weapon-origami/{loc}/02.webp",
+  "assets/shots/weapon-origami/{loc}/03.webp",
+  "assets/shots/weapon-origami/{loc}/04.webp"
+ ],
+ "categories": [
+  "learning"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "pixel-art",
+  "daily-nonogram",
+  "daily-english",
+  "daily-sudoku"
+ ],
+ "releaseDate": "2026-12-16",
+ "version": "1.2.1",
+ "updatedAt": "2026-12-23",
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "i18n": {
+  "ko": {
+   "name": "무기 종이접기",
+   "altName": "Weapon Origami",
+   "sub": "칼 · 수리검 · 총",
+   "tagline": "종이 한 장으로 접는 15종 무기, 198단계 접이 도안",
+   "short": "칼·수리검·쿠나이·삼지창·총 등 15종 무기를 198단계 접이 도안으로 차근차근 접어 봅니다.",
+   "lead": "카타나, 수리검, 쿠나이, 삼지창, 얼음검, 불꽃검까지 — 멋진 무기 15종을 종이접기 도안을 따라 198단계로 접어 봅니다. 접는 선과 방향을 또렷하게 표시해 처음 접는 아이도 차근차근 완성할 수 있습니다.",
+   "chips": [
+    "15종 무기",
+    "198단계 도안",
+    "한/영 전환"
+   ],
+   "problem": "종이접기를 좋아하는 아이가 따라 하기 쉬운 도안을 찾기 어렵고, 접는 방향이 헷갈리면 금방 포기하게 됩니다. 무기 종이접기는 한 단계씩 크게 보여 주는 198단계 도안과 또렷한 접는 선·화살표로 끝까지 완성할 수 있게 돕습니다.",
+   "forWhom": [
+    "집중력과 손 조작 능력을 키우는 종이접기 놀이를 찾는 아이",
+    "칼·수리검 같은 무기 만들기를 좋아하는 초등학생",
+    "완성하면 뿌듯한 취미 종이접기를 시작하고 싶은 어른"
+   ],
+   "features": [
+    [
+     "📐",
+     "15종 무기 198단계 도안",
+     "칼 · 수리검 · 쿠나이 · 총 · 도끼 · 창 · 방패 · 얼음검 · 불꽃검 · 번개검 등 15종 무기를 단계별 도안으로 접습니다."
+    ],
+    [
+     "🟥",
+     "굵은 점선과 빨간 화살표",
+     "접는 선은 굵은 검은 점선으로, 접는 방향은 빨간 곡선 화살표와 ○ 표시로 알려 주어 헷갈리지 않습니다."
+    ],
+    [
+     "🎉",
+     "완성 폭죽 · 효과음 · 진동",
+     "무기를 완성하면 폭죽과 효과음, 진동으로 뿌듯함을 더해 줍니다."
+    ],
+    [
+     "📱",
+     "한 단계씩 크게 보는 도안",
+     "한 단계씩 넘기며 접으면서 볼 수 있어 화면이 작은 폰에서도 도안이 잘 보입니다."
+    ],
+    [
+     "🌐",
+     "한국어·영어 자동 전환",
+     "기기 언어에 따라 한국어와 영어로 자동 안내합니다."
+    ]
+   ],
+   "tips": [
+    "도안 목록에서 접고 싶은 무기를 고른 뒤, 한 단계씩 넘기며 굵은 점선과 빨간 화살표 방향대로 접어 보세요.",
+    "완성하면 폭죽과 효과음이 나오니, 접은 작품을 옆에 두고 다음 무기에도 도전해 보세요."
+   ],
+   "diffs": [
+    "칼·수리검·쿠나이·총·도끼·창·방패·얼음검·불꽃검·번개검 등 15종 무기를 198단계 도안으로 접어요.",
+    "접는 선은 굵은 점선, 방향은 빨간 곡선 화살표와 ○ 표시로 표시해 헷갈리지 않아요.",
+    "도안은 앱 안에 들어 있어 오프라인에서도 볼 수 있고, 만 3세 이상 전체이용가로 등록돼 있어요."
+   ],
+   "faqs": [
+    [
+     "종이접기를 처음 해 봐도 할 수 있나요?",
+     "네. 모든 작품을 198단계의 도안으로 나누어 접는 선과 방향을 표시했으므로 순서대로 따라 하면 됩니다."
+    ],
+    [
+     "어떤 무기를 접을 수 있나요?",
+     "칼, 수리검, 쿠나이, 총, 도끼, 창, 방패, 얼음검, 불꽃검, 번개검 등 15종 무기를 접을 수 있습니다."
+    ],
+    [
+     "아이가 봐도 괜찮은 앱인가요?",
+     "만 3세 이상 전체이용가로 등록되어 있고, 어린이에게 맞는 광고 등급으로 운영됩니다."
+    ],
+    [
+     "인터넷 없이도 쓸 수 있나요?",
+     "네. 접이 도안은 앱 안에 들어 있어 오프라인에서도 볼 수 있습니다. 광고 표시에만 인터넷을 사용합니다."
+    ],
+    [
+     "개인정보를 수집하나요?",
+     "접은 기록은 기기 안에만 저장되며, 광고는 Google AdMob을 통해 제공됩니다. 자세한 내용은 개인정보처리방침에서 확인할 수 있습니다."
+    ]
+   ],
+   "seoTitle": "무기 종이접기 — 15종 무기 198단계 접이 도안 | Studio Bomi",
+   "seoDesc": "칼·수리검·쿠나이·총 등 15종 무기를 198단계 도안으로 접는 종이접기 앱. 굵은 점선과 빨간 화살표로 쉽게, 완성하면 폭죽과 효과음까지. 한국어·영어 지원.",
+   "keywords": [
+    "무기 종이접기",
+    "종이접기 도안",
+    "칼 종이접기",
+    "수리검 종이접기",
+    "쿠나이 접기",
+    "카타나 종이접기",
+    "어린이 종이접기",
+    "종이접기 앱",
+    "종이접기 놀이",
+    "weapon origami",
+    "paper origami",
+    "com.triplej.weaponorigami"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 3세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Weapon Origami",
+   "altName": "무기 종이접기",
+   "sub": "Swords · Shuriken · Blasters",
+   "tagline": "15 paper weapons with 198 step-by-step folding diagrams",
+   "short": "Fold 15 paper weapons — swords, shuriken, kunai, trident, blasters, and more — with 198 clear step-by-step diagrams.",
+   "lead": "From katana, shuriken, and kunai to trident, ice sword, and flame sword — fold 15 awesome paper weapons across 198 steps. Clear fold lines and arrows make each step easy to follow, even for beginners.",
+   "chips": [
+    "15 weapons",
+    "198 folding steps",
+    "Korean & English"
+   ],
+   "problem": "Kids who love paper crafts often give up when the folding direction isn't clear. Weapon Origami breaks 15 paper weapons into 198 large, one-at-a-time steps with bold fold lines and red arrows, so beginners can finish them.",
+   "forWhom": [
+    "Kids building focus and fine motor skills through origami",
+    "Elementary schoolers who love making swords and shuriken",
+    "Adults looking for a satisfying paper-folding hobby"
+   ],
+   "features": [
+    [
+     "📐",
+     "15 weapons, 198 step-by-step diagrams",
+     "Fold 15 weapons — sword, shuriken, kunai, blaster, axe, spear, shield, ice sword, flame sword, lightning sword, and more — one step at a time."
+    ],
+    [
+     "🟥",
+     "Bold dashed lines and red arrows",
+     "Fold lines are shown as bold black dashes, and fold directions as red curved arrows with ○ marks, so steps are never confusing."
+    ],
+    [
+     "🎉",
+     "Fireworks, sound, and vibration",
+     "Finish a weapon and celebrate with fireworks, sound effects, and a vibration."
+    ],
+    [
+     "📱",
+     "One big step at a time",
+     "Advance step by step so each diagram stays large and easy to see, even on a small phone screen."
+    ],
+    [
+     "🌐",
+     "Korean & English, automatically",
+     "Instructions automatically switch between Korean and English based on your device language."
+    ]
+   ],
+   "tips": [
+    "Choose a weapon from the list, then follow the bold dashed fold lines and red arrows one step at a time.",
+    "Finishing a weapon sets off fireworks and sound — keep it beside you and try the next one."
+   ],
+   "diffs": [
+    "15 weapons — sword, shuriken, kunai, blaster, axe, spear, shield, ice sword, flame sword, lightning sword and more — across 198 steps.",
+    "Fold lines are bold black dashes; directions are red curved arrows with ○ marks.",
+    "Diagrams are built into the app and work offline, and the app is rated for everyone ages 3+."
+   ],
+   "faqs": [
+    [
+     "I've never done origami before. Can I still do it?",
+     "Yes. Every model is broken down into 198 steps with fold lines and directions marked, so you just follow along in order."
+    ],
+    [
+     "Which weapons can I fold?",
+     "You can fold 15 weapons, including a sword, shuriken, kunai, blaster, axe, spear, shield, ice sword, flame sword, and lightning sword."
+    ],
+    [
+     "Is it suitable for children?",
+     "The app is rated for everyone ages 3 and up and runs with ad content settings suited to children."
+    ],
+    [
+     "Can I use it without the internet?",
+     "Yes. The folding diagrams are included in the app and work offline. The internet is used only to show ads."
+    ],
+    [
+     "Does it collect personal information?",
+     "Your folding history stays on your device only, and ads are provided through Google AdMob. See the privacy policy for details."
+    ]
+   ],
+   "seoTitle": "Weapon Origami — 15 Paper Weapons in 198 Steps | Studio Bomi",
+   "seoDesc": "Fold 15 paper weapons — swords, shuriken, kunai, blasters, and more — with 198 clear step-by-step diagrams. Bold fold lines, red arrows, fireworks on completion. Korean & English.",
+   "keywords": [
+    "weapon origami",
+    "paper origami",
+    "origami instructions",
+    "sword origami",
+    "shuriken origami",
+    "kunai origami",
+    "katana origami",
+    "kids origami",
+    "origami app",
+    "com.triplej.weaponorigami"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 3+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "武器おりがみ",
+   "altName": "Weapon Origami",
+   "sub": "剣・手裏剣・銃",
+   "tagline": "紙1枚で折る15種の武器、198ステップの折り図",
+   "short": "剣・手裏剣・クナイ・トライデント・銃など15種の武器を、198ステップのわかりやすい折り図で折っていきます。",
+   "lead": "カタナ、手裏剣、クナイからトライデント、アイスソード、フレイムソードまで。かっこいい紙の武器15種を198ステップの折り図で折ります。折り線と折る方向をはっきり示しているので、はじめてのお子さまでも順番に完成できます。",
+   "chips": [
+    "15種の武器",
+    "198ステップの折り図",
+    "韓国語・英語切替"
+   ],
+   "problem": "紙工作が好きなお子さまでも、折る方向がわかりにくいと途中でやめてしまいがちです。武器おりがみは、15種の武器を198ステップに分け、1ステップずつ大きく表示する折り図と、太い折り線・赤い矢印で、最後まで折り上げられるようにしました。",
+   "forWhom": [
+    "集中力と手指の動きを育むおりがみ遊びを探しているお子さま",
+    "剣や手裏剣などの武器作りが好きな小学生",
+    "完成すると達成感のある趣味のおりがみを始めたい大人"
+   ],
+   "features": [
+    [
+     "📐",
+     "15種の武器・198ステップの折り図",
+     "剣・手裏剣・クナイ・銃・斧・槍・盾・アイスソード・フレイムソード・サンダーソードなど15種の武器を1ステップずつ折ります。"
+    ],
+    [
+     "🟥",
+     "太い点線と赤い矢印",
+     "折り線は太い黒の点線、折る方向は赤い曲線の矢印と○印で示すので、迷うことがありません。"
+    ],
+    [
+     "🎉",
+     "完成をお祝いする花火・効果音・振動",
+     "武器を完成させると花火と効果音、振動で達成感を盛り上げます。"
+    ],
+    [
+     "📱",
+     "1ステップずつ大きく表示",
+     "1ステップずつ進むので、画面の小さなスマートフォンでも折り図が見やすく表示されます。"
+    ],
+    [
+     "🌐",
+     "韓国語・英語を自動切替",
+     "端末の言語に合わせて、案内が韓国語と英語で自動的に切り替わります。"
+    ]
+   ],
+   "tips": [
+    "折りたい武器を一覧で選んだら、太い点線と赤い矢印の向きに沿って1ステップずつ折り進めましょう。",
+    "完成すると花火と効果音が鳴ります。折った作品をそばに置いて、次の武器にも挑戦してみましょう。"
+   ],
+   "diffs": [
+    "剣・手裏剣・クナイ・銃・斧・槍・盾・アイスソード・フレイムソード・サンダーソードなど15種を198ステップで折れます。",
+    "折り線は太い点線、方向は赤い曲線の矢印と○印で示すので、折る向きに迷いません。",
+    "折り図はアプリ内に収録されオフラインでも見られ、3歳以上の全年齢向けとして登録されています。"
+   ],
+   "faqs": [
+    [
+     "おりがみは初めてでも大丈夫ですか？",
+     "はい。すべての作品を198ステップに分け、折り線と方向を示していますので、順番にたどるだけです。"
+    ],
+    [
+     "どんな武器が折れますか？",
+     "剣、手裏剣、クナイ、銃、斧、槍、盾、アイスソード、フレイムソード、サンダーソードなど15種の武器が折れます。"
+    ],
+    [
+     "子どもが使っても大丈夫ですか？",
+     "3歳以上の全年齢向けとして登録されており、お子さまに合った広告コンテンツ設定で運営しています。"
+    ],
+    [
+     "インターネットなしでも使えますか？",
+     "はい。折り図はアプリ内に入っているのでオフラインでも見られます。インターネットは広告の表示にのみ使います。"
+    ],
+    [
+     "個人情報を収集しますか？",
+     "折った履歴は端末内にのみ保存され、広告は Google AdMob を通じて配信されます。詳しくはプライバシーポリシーをご覧ください。"
+    ]
+   ],
+   "seoTitle": "武器おりがみ — 15種の武器を198ステップで折る折り図 | Studio Bomi",
+   "seoDesc": "剣・手裏剣・クナイ・銃など15種の武器を198ステップの折り図で折るおりがみアプリ。太い点線と赤い矢印でわかりやすく、完成すると花火と効果音も。韓国語・英語対応。",
+   "keywords": [
+    "武器おりがみ",
+    "おりがみ",
+    "折り図",
+    "折り紙 剣",
+    "手裏剣 折り方",
+    "クナイ 折り方",
+    "カタナ 折り紙",
+    "子ども おりがみ",
+    "おりがみアプリ",
+    "weapon origami",
+    "com.triplej.weaponorigami"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "3歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Origami de armas",
+   "altName": "Weapon Origami",
+   "sub": "Espadas · Shuriken · Blásters",
+   "tagline": "15 armas de papel con 198 diagramas paso a paso",
+   "short": "Dobla 15 armas de papel —espadas, shuriken, kunai, tridente, blásters y más— con 198 diagramas claros paso a paso.",
+   "lead": "De la katana, el shuriken y el kunai al tridente, la espada de hielo y la espada de fuego: dobla 15 armas de papel en 198 pasos. Las líneas y flechas de plegado son claras, así que cualquiera, incluso quien empieza, puede completarlas paso a paso.",
+   "chips": [
+    "15 armas",
+    "198 pasos de plegado",
+    "Coreano e inglés"
+   ],
+   "problem": "A los niños que disfrutan del papel les cuesta seguir si la dirección del pliegue no queda clara. Origami de armas divide 15 armas en 198 pasos grandes, uno a uno, con líneas de plegado gruesas y flechas rojas para completarlas sin rendirse.",
+   "forWhom": [
+    "Niños que quieren desarrollar la concentración y la motricidad fina con el origami",
+    "Estudiantes de primaria a quienes les encanta hacer espadas y shuriken",
+    "Adultos que buscan un pasatiempo de plegado con resultado satisfactorio"
+   ],
+   "features": [
+    [
+     "📐",
+     "15 armas, 198 diagramas paso a paso",
+     "Dobla 15 armas —espada, shuriken, kunai, bláster, hacha, lanza, escudo, espada de hielo, de fuego, de rayo y más— paso a paso."
+    ],
+    [
+     "🟥",
+     "Líneas gruesas y flechas rojas",
+     "Las líneas de plegado son trazos negros gruesos y las direcciones, flechas curvas rojas con marcas ○, para que ningún paso sea confuso."
+    ],
+    [
+     "🎉",
+     "Fuegos artificiales, sonido y vibración",
+     "Al terminar un arma se celebran fuegos artificiales, efectos de sonido y una vibración."
+    ],
+    [
+     "📱",
+     "Un paso grande a la vez",
+     "Avanza paso a paso para que cada diagrama se vea grande y claro, incluso en un móvil pequeño."
+    ],
+    [
+     "🌐",
+     "Coreano e inglés automático",
+     "Las instrucciones cambian entre coreano e inglés según el idioma del dispositivo."
+    ]
+   ],
+   "tips": [
+    "Elige un arma de la lista y sigue las líneas negras discontinuas y las flechas rojas, paso a paso.",
+    "Al terminar aparecen fuegos artificiales y sonido; deja tu arma al lado y prueba la siguiente."
+   ],
+   "diffs": [
+    "15 armas —espada, shuriken, kunai, bláster, hacha, lanza, escudo, espada de hielo, de fuego, de rayo y más— en 198 pasos.",
+    "Líneas de plegado en trazos negros gruesos y direcciones con flechas rojas y marcas ○.",
+    "Diagramas integrados en la app que funcionan sin conexión; clasificada para todos los públicos desde 3 años."
+   ],
+   "faqs": [
+    [
+     "Nunca he hecho origami. ¿Puedo hacerlo?",
+     "Sí. Cada modelo se divide en 198 pasos con líneas y direcciones marcadas, así que solo hay que seguirlos en orden."
+    ],
+    [
+     "¿Qué armas puedo doblar?",
+     "Puedes doblar 15 armas, incluidas espada, shuriken, kunai, bláster, hacha, lanza, escudo, espada de hielo, de fuego y de rayo."
+    ],
+    [
+     "¿Es apta para niños?",
+     "Está clasificada para todos los públicos desde 3 años y usa ajustes de contenido publicitario adecuados para niños."
+    ],
+    [
+     "¿Se puede usar sin internet?",
+     "Sí. Los diagramas están incluidos en la app y funcionan sin conexión. Internet se usa solo para mostrar anuncios."
+    ],
+    [
+     "¿Recopila información personal?",
+     "El historial de plegado se queda solo en tu dispositivo y los anuncios se muestran a través de Google AdMob. Consulta la política de privacidad."
+    ]
+   ],
+   "seoTitle": "Origami de armas — 15 armas de papel en 198 pasos | Studio Bomi",
+   "seoDesc": "Dobla 15 armas de papel —espadas, shuriken, kunai, blásters y más— con 198 diagramas paso a paso. Líneas gruesas, flechas rojas y fuegos artificiales al completar. Coreano e inglés.",
+   "keywords": [
+    "origami de armas",
+    "origami de papel",
+    "instrucciones de origami",
+    "origami de espada",
+    "origami de shuriken",
+    "origami de kunai",
+    "origami de katana",
+    "origami para niños",
+    "app de origami",
+    "com.triplej.weaponorigami"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "3 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

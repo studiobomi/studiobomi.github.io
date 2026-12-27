@@ -1,0 +1,438 @@
+{
+ "id": "daily-greetings",
+ "slug": "daily-greetings",
+ "package": "com.triplej.dailygreetings",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailygreetings",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "EntertainmentApplication",
+ "colors": [
+  "#2C4A3E",
+  "#8C3B3B"
+ ],
+ "icon": "assets/apps/daily-greetings-icon.png",
+ "og": "assets/og/daily-greetings-{loc}.png",
+ "privacy": "daily-greetings-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-greetings/{loc}/01.webp",
+  "assets/shots/daily-greetings/{loc}/02.webp",
+  "assets/shots/daily-greetings/{loc}/03.webp",
+  "assets/shots/daily-greetings/{loc}/04.webp"
+ ],
+ "categories": [
+  "daily"
+ ],
+ "popular": true,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-diary",
+  "daily-note",
+  "daily-hymn",
+  "daily-prayer"
+ ],
+ "releaseDate": "2026-12-22",
+ "version": "1.0.1",
+ "updatedAt": "2026-12-22",
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  5
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루인사",
+   "altName": "Daily Greetings",
+   "sub": "인사 카드 · 문구 · 카톡 공유",
+   "tagline": "아침·명절·신년 인사 카드 60장에 마음을 담아 카톡·문자로 바로 공유",
+   "short": "6개 카테고리 인사 카드 60장과 한·영 문구 192개. 문구와 글자를 꾸민 뒤 카카오톡·문자·인스타그램으로 바로 공유하거나 갤러리에 저장합니다.",
+   "lead": "아침·안부, 크리스마스, 신년·새해, 설날·명절, 생일·축하, 감사·응원·건강 6개 카테고리에 직접 만든 인사 카드 배경 60장을 담았습니다. 카드를 골라 받는 사람·보내는 사람과 한·영 문구 192개 중 마음에 드는 문구를 넣고, 글꼴 4종과 글자 위치·크기·색·가독성 배경 박스로 꾸민 뒤 카카오톡·문자로 바로 공유하거나 갤러리에 고화질 PNG로 저장하세요. 회원가입도 로그인도 없이 무료·오프라인으로 쓸 수 있습니다.",
+   "chips": [
+    "인사 카드 60장",
+    "한·영 문구 192개",
+    "카톡·문자 바로 공유"
+   ],
+   "problem": "아침이나 신년·명절·생일에 바로 보낼 수 있는 카드와 문구를 찾는 일은 생각보다 번거롭습니다. 하루인사는 6개 카테고리 60장의 카드 배경과 192개 문구, 4종 글꼴을 준비해 두어 이름과 메시지만 넣으면 카카오톡·문자로 바로 공유할 수 있게 했습니다.",
+   "forWhom": [
+    "아침·명절·신년·생일에 마음을 담은 인사 카드를 직접 만들어 보내고 싶은 분",
+    "카톡·문자로 보낼 카드를 고르고 문구와 글자를 내 마음대로 꾸미고 싶은 분",
+    "받는 사람 이름만 바꿔 여러 사람에게 인사 카드를 나눠 보내고 싶은 분"
+   ],
+   "features": [
+    [
+     "💌",
+     "6개 카테고리 · 직접 만든 카드 배경 60장",
+     "아침·안부 / 크리스마스 / 신년·새해 / 설날·명절 / 생일·축하 / 감사·응원·건강 카테고리별 10장씩, 4:5 세로형 수채화풍 배경 일러스트 60장을 앱에 담았습니다. 글자 없는 배경이 앱 안에 들어 있어 인터넷 없이도 바로 꾸밀 수 있습니다."
+    ],
+    [
+     "✍️",
+     "한·영 감성 문구 192개",
+     "카테고리별 한국어·English 문구 16개씩(96개 × 2언어)을 담았고, 카드마다 추천 문구 5개 중 하나를 누르면 바로 바뀝니다. 받는 사람(To.)·보내는 사람(From.) 이름과 문구(최대 180자)도 직접 쓸 수 있습니다."
+    ],
+    [
+     "🔤",
+     "글꼴 4종과 글자 꾸미기",
+     "고운바탕·나눔펜 손글씨·고운돋움·기본 글꼴 중 고르고, 글자 위치(상단·중앙·하단), 크기(작게·보통·크게), 색(화이트·골드·다크), 가독성 배경 박스(반투명 어둡게·밝게·없음)를 바꾸는 즉시 실시간 미리보기로 확인합니다."
+    ],
+    [
+     "📤",
+     "카톡·문자 바로 공유",
+     "완성한 카드를 고화질 PNG로 만들어 카카오톡·문자·인스타그램 등 원하는 앱으로 바로 보냅니다. 받는 사람과 보내는 사람만 바꿔 여러 사람에게 보내기 좋습니다."
+    ],
+    [
+     "📚",
+     "즐겨찾기 · 최근 편집 보관함",
+     "마음에 든 카드는 하트로 즐겨찾기에 모아 두고, 최근 편집한 카드는 카드별 최신 1건, 최대 24개까지 다시 열어 이어서 꾸밉니다. 워터마크는 기본 꺼짐이라 깔끔하게 저장됩니다."
+    ]
+   ],
+   "tips": [
+    "카테고리에서 카드를 고르고 추천 문구를 탭하거나 직접 메시지를 입력한 뒤, 글꼴과 글자 위치·크기·색을 조정해 보세요.",
+    "완성한 카드는 카카오톡·문자로 바로 보내거나 갤러리에 저장하고, 마음에 드는 카드는 하트로 즐겨찾기에 남겨 두세요."
+   ],
+   "diffs": [
+    "6개 카테고리 60장의 직접 만든 카드 배경과 한·영 문구 192개를 앱 안에 넣었어요.",
+    "글꼴 4종, 글자 위치·크기·색, 가독성 배경 박스까지 실시간 미리보기로 꾸밀 수 있어요.",
+    "회원가입·로그인 없이 즐겨찾기와 최근 편집이 기기 안에만 저장돼요. Android 13 이상에서는 사진 권한 없이 갤러리에 저장할 수 있어요."
+   ],
+   "faqs": [
+    [
+     "어떤 인사 카드가 들어 있나요?",
+     "아침·안부, 크리스마스, 신년·새해, 설날·명절, 생일·축하, 감사·응원·건강 6개 카테고리에 직접 만든 카드 배경 60장(카테고리별 10장)이 들어 있습니다. 모든 카드 그림과 문구는 이 앱을 위해 직접 만들었습니다."
+    ],
+    [
+     "문구를 직접 쓸 수 있나요?",
+     "네. 카테고리별 한국어·English 문구 16개씩(총 192개)과 카드별 추천 문구 5개 중에서 고르거나, 받는 사람·보내는 사람 이름과 문구를 직접 입력(최대 180자)할 수 있습니다."
+    ],
+    [
+     "글꼴과 글자 모양을 바꿀 수 있나요?",
+     "네. 고운바탕·나눔펜 손글씨·고운돋움·기본 4종의 글꼴과 글자 위치(상단·중앙·하단), 크기(작게·보통·크게), 색(화이트·골드·다크), 가독성 배경 박스(반투명 어둡게·밝게·없음)를 바꾸면 카드에 바로 반영됩니다."
+    ],
+    [
+     "카드를 공유하거나 저장하려면 어떤 권한이 필요한가요?",
+     "완성한 카드는 고화질 PNG로 만들어 카카오톡·문자·인스타그램 등 원하는 앱으로 바로 공유하거나 갤러리에 저장할 수 있습니다. Android 13 이상은 별도의 사진·미디어 권한 없이 저장하며, Android 12 이하에서만 갤러리 저장을 위해 저장소 권한을 요청합니다."
+    ],
+    [
+     "아침 인사 리마인더는 어떻게 받나요?",
+     "매일 06:00·07:00·08:00·09:00·10:00 중 원하는 시각을 고르면 그 시각에 로컬 알림으로 알려 줍니다. 알림 권한과 Android의 '알람 및 리마인더' 설정은 알림을 켤 때 안내합니다."
+    ]
+   ],
+   "seoTitle": "하루인사 — 아침·명절·신년 인사 카드 60장·문구 192개 | Studio Bomi",
+   "seoDesc": "아침·크리스마스·신년·설날·생일·감사 6개 카테고리 인사 카드 60장. 한·영 문구 192개와 글꼴 4종으로 꾸며 카카오톡·문자로 바로 공유하거나 갤러리에 저장하는 무료 인사 카드 메이커.",
+   "keywords": [
+    "하루인사",
+    "인사 카드",
+    "인사카드",
+    "아침 인사",
+    "신년 인사",
+    "새해 인사",
+    "설 인사",
+    "명절 인사",
+    "크리스마스 카드",
+    "생일 카드",
+    "감사 카드",
+    "카톡 인사",
+    "인사 문구",
+    "카드 메이커",
+    "Daily Greetings",
+    "greeting card maker",
+    "com.triplej.dailygreetings"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Greetings",
+   "altName": "하루인사",
+   "sub": "Greeting Cards · Messages · Share to KakaoTalk",
+   "tagline": "60 original greeting cards for morning, holidays and New Year, shared in a tap",
+   "short": "60 greeting cards across 6 categories with 192 Korean and English phrases. Style the message and text, then share to KakaoTalk, SMS or Instagram or save to your gallery.",
+   "lead": "Daily Greetings brings 60 original card illustrations across 6 categories — Morning & Hello, Christmas, New Year, Lunar New Year, Birthday & Cheers, and Thanks & Wellness. Pick a card, add the recipient, sender and one of 192 Korean and English phrases, style the text with 4 fonts, then share it to KakaoTalk or SMS or save it as a high-resolution PNG to your gallery. Free, offline and no sign-up.",
+   "chips": [
+    "60 greeting cards",
+    "192 phrases (KO/EN)",
+    "Share to KakaoTalk & SMS"
+   ],
+   "problem": "Finding a card and a message you can send right away for a morning hello, New Year, holiday, or birthday takes more effort than it should. Daily Greetings comes with 60 card backgrounds in 6 categories, 192 phrases, and 4 fonts, so you only add names and a message and share it to KakaoTalk or SMS.",
+   "forWhom": [
+    "Anyone who wants to make and send a heartfelt card for a morning hello, holiday, New Year or birthday",
+    "Anyone who wants to pick a card for KakaoTalk or SMS and style the message and text their own way",
+    "Anyone who wants to change just the names and send one greeting card to several people"
+   ],
+   "features": [
+    [
+     "💌",
+     "6 categories · 60 original card backgrounds",
+     "10 cards each for Morning & Hello, Christmas, New Year, Lunar New Year, Birthday & Cheers, and Thanks & Wellness — 60 hand-crafted 4:5 portrait watercolor backgrounds built into the app, so you can decorate offline with no internet."
+    ],
+    [
+     "✍️",
+     "192 Korean & English phrases",
+     "16 phrases per category in Korean and English (96 × 2 languages). Tap one of the 5 suggested phrases per card to apply it right away, or write your own To., From. and message (up to 180 characters)."
+    ],
+    [
+     "🔤",
+     "4 fonts & text styling",
+     "Choose from Gowun Batang, Nanum Pen Script, Gowun Dodum or the default font, then set position (Top · Center · Bottom), size (Small · Medium · Large), color (White · Gold · Dark) and a readability backdrop (Dark translucent · Light translucent · None) with an instant live preview."
+    ],
+    [
+     "📤",
+     "Share to KakaoTalk & SMS",
+     "Turn the finished card into a high-resolution PNG and send it straight to KakaoTalk, SMS, Instagram or any app you choose. Change the names and send the same card to several people."
+    ],
+    [
+     "📚",
+     "Favorites & recent edits library",
+     "Keep the cards you love with a heart, and reopen up to 24 recent edits (the latest edit per card) to continue decorating. The watermark is off by default, so saved cards stay clean."
+    ]
+   ],
+   "tips": [
+    "Pick a card from the category, tap a suggested phrase or write your own message, then adjust the font, position, size, and color of the text.",
+    "Share the finished card straight to KakaoTalk or SMS or save it to your gallery, and keep the cards you love with a heart in Favorites."
+   ],
+   "diffs": [
+    "60 original card backgrounds across 6 categories and 192 Korean and English phrases built into the app.",
+    "4 fonts, plus text position, size, color, and a readability backdrop, all with an instant live preview.",
+    "No sign-up or login; favorites and recent edits stay on your device only. On Android 13 and above you can save to your gallery without photo permission."
+   ],
+   "faqs": [
+    [
+     "What kinds of greeting cards are included?",
+     "There are 60 original card backgrounds across 6 categories — Morning & Hello, Christmas, New Year, Lunar New Year, Birthday & Cheers, and Thanks & Wellness (10 per category). Every illustration and phrase was made for this app."
+    ],
+    [
+     "Can I write my own message?",
+     "Yes. Choose from 16 Korean and English phrases per category (192 in total) or the 5 suggested phrases for each card, or enter your own To., From. and message (up to 180 characters)."
+    ],
+    [
+     "Can I change the font and text style?",
+     "Yes. Pick from 4 fonts — Gowun Batang, Nanum Pen Script, Gowun Dodum and the default — plus text position (Top · Center · Bottom), size (Small · Medium · Large), color (White · Gold · Dark) and a readability backdrop (Dark translucent · Light translucent · None); changes appear on the card instantly."
+    ],
+    [
+     "What do I need to share or save a card?",
+     "Finished cards are exported as a high-resolution PNG and can be shared straight to KakaoTalk, SMS, Instagram or any app, or saved to your gallery. On Android 13 and above no photo/media permission is needed; only Android 12 and below asks for storage permission to save to the gallery."
+    ],
+    [
+     "How does the morning greeting reminder work?",
+     "Choose 06:00, 07:00, 08:00, 09:00 or 10:00 and a local notification arrives at that time every day. Notification permission and Android's Alarms & reminders setting are explained when you turn the reminder on."
+    ]
+   ],
+   "seoTitle": "Daily Greetings — 60 Greeting Cards & 192 Phrases | Studio Bomi",
+   "seoDesc": "60 original greeting cards across 6 categories — morning, Christmas, New Year, Lunar New Year, birthday and thanks. Style texts with 4 fonts, share to KakaoTalk or SMS, or save a PNG to your gallery. Free greeting card maker.",
+   "keywords": [
+    "Daily Greetings",
+    "greeting card maker",
+    "morning greeting",
+    "new year card",
+    "Christmas card",
+    "birthday card",
+    "thank you card",
+    "Lunar New Year card",
+    "share card",
+    "KakaoTalk card",
+    "greeting image maker",
+    "com.triplej.dailygreetings"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハル挨拶",
+   "altName": "Daily Greetings",
+   "sub": "挨拶カード・メッセージ・カカオトーク共有",
+   "tagline": "朝・祝日・新年の挨拶カード60枚に気持ちを込めてカカオトーク・SMSでそのまま共有",
+   "short": "6カテゴリーの挨拶カード60枚と韓国語・英語のフレーズ192個。フレーズと文字を飾ってカカオトーク・SMS・Instagramにそのまま共有したり、ギャラリーに保存できます。",
+   "lead": "朝・安否、クリスマス、新年、旧正月・祝日、誕生日・お祝い、感謝・応援・健康の6カテゴリーに、手作りの挨拶カード背景60枚を収録しました。カードを選んで宛先・差出人と192個の韓国語・英語フレーズから気に入ったものを入れ、4種のフォントと文字の位置・大きさ・色・読みやすさの背景ボックスで飾って、カカオトーク・SMSでそのまま共有したり、高画質PNGでギャラリーに保存できます。会員登録もログインもなしで無料・オフラインで使えます。",
+   "chips": [
+    "挨拶カード60枚",
+    "韓国語・英語フレーズ192個",
+    "カカオトーク・SMSで共有"
+   ],
+   "problem": "朝の挨拶や新年・祝日・誕生日に、そのまま送れるカードと文例を探すのは意外と手間です。ハル挨拶は、6カテゴリー60枚のカード背景と192個のフレーズ、4種のフォントを用意し、名前とメッセージを入れるだけでカカオトーク・SMSで共有できるようにしました。",
+   "forWhom": [
+    "朝・祝日・新年・誕生日に気持ちを込めた挨拶カードを作って送りたい方",
+    "カカオトーク・SMSで送るカードを選び、フレーズと文字を自分好みに飾りたい方",
+    "宛先の名前だけ変えて、何人にも同じカードを配りたい方"
+   ],
+   "features": [
+    [
+     "💌",
+     "6カテゴリー・カード背景60枚",
+     "朝・安否、クリスマス、新年、旧正月、誕生日・お祝い、感謝・応援・健康に10枚ずつ。4:5縦の手作り水彩背景60枚をアプリに収録し、ネットなしでオフラインでも飾れます。"
+    ],
+    [
+     "✍️",
+     "韓国語・英語フレーズ192個",
+     "カテゴリーごとに16個の韓国語・英語フレーズ（96×2言語）。カードごとの5つのおすすめから選ぶか、宛先・差出人・メッセージ（最大180文字）を自分で入力できます。"
+    ],
+    [
+     "🔤",
+     "4種のフォントと文字の飾り",
+     "Gowun Batang・Nanum Pen Script・Gowun Dodum・基本フォントから選び、位置（上・中央・下）、大きさ（小・中・大）、色（白・金・濃色）、読みやすさの背景（濃色半透明・明色半透明・なし）をリアルタイムのプレビューで調整します。"
+    ],
+    [
+     "📤",
+     "カカオトーク・SMSで共有",
+     "できあがったカードを高解像度PNGにして、カカオトーク・SMS・Instagramなど選んだアプリにすぐ送れます。名前を変えて同じカードを何人にも送れます。"
+    ],
+    [
+     "📚",
+     "お気に入りと最近の編集ライブラリ",
+     "お気に入りのカードはハートで保存し、最近の編集24件（カードごとに最新の1件）を開き直して続きを飾れます。透かしは既定でオフなので、保存したカードはそのままきれいです。"
+    ]
+   ],
+   "tips": [
+    "カテゴリーからカードを選び、おすすめフレーズをタップするか自分のメッセージを入れて、フォントと文字の位置を調整してみましょう。",
+    "できあがったらカカオトーク・SMSで送るかギャラリーに保存し、お気に入りに入れておくと次もすぐ使えます。"
+   ],
+   "diffs": [
+    "6カテゴリー60枚の手作りカード背景と、韓国語・英語フレーズ192個をアプリ内に収録しています。",
+    "4種のフォント、文字の位置・大きさ・色、読みやすさの背景ボックスまでリアルタイムで調整できます。",
+    "会員登録・ログインなしで、お気に入りや最近の編集は端末内にのみ保存されます。Android 13以上では写真の許可なしでギャラリーに保存できます。"
+   ],
+   "faqs": [
+    [
+     "どんな挨拶カードがありますか？",
+     "朝・安否、クリスマス、新年、旧正月、誕生日・お祝い、感謝・応援・健康の6カテゴリーに60枚のオリジナル背景があります（各10枚）。絵とフレーズはすべてこのアプリのために作りました。"
+    ],
+    [
+     "メッセージは自分で書けますか？",
+     "はい。カテゴリーごとに16個ずつ韓国語・英語のフレーズ（計192個）またはカードごとのおすすめ5個から選ぶか、宛先・差出人・メッセージ（最大180文字）を入力できます。"
+    ],
+    [
+     "フォントや文字のスタイルは変えられますか？",
+     "はい。4種のフォント（Gowun Batang・Nanum Pen Script・Gowun Dodum・基本）、位置（上・中央・下）、大きさ（小・中・大）、色（白・金・濃色）、読みやすさの背景（濃色半透明・明色半透明・なし）を選ぶと、カードにすぐ反映されます。"
+    ],
+    [
+     "カードを共有・保存するには何が必要ですか？",
+     "できあがったカードは高解像度PNGとしてカカオトーク・SMS・Instagramなどに共有したり、ギャラリーに保存できます。Android 13以上では写真・メディアの許可は不要で、Android 12以下でのみ保存時のストレージ許可を求めます。"
+    ],
+    [
+     "朝の挨拶リマインダーはどう動きますか？",
+     "6:00・7:00・8:00・9:00・10:00のいずれかを選ぶと、毎日その時刻にローカル通知が届きます。リマインダーをオンにすると、通知の許可とAndroidのアラームとリマインダーの設定を案内します。"
+    ]
+   ],
+   "seoTitle": "ハル挨拶 — 朝・祝日・新年の挨拶カード60枚・フレーズ192個 | Studio Bomi",
+   "seoDesc": "朝・クリスマス・新年・旧正月・誕生日・感謝の6カテゴリーの挨拶カード60枚。韓国語・英語フレーズ192個と4種フォントで飾り、カカオトーク・SMSでそのまま共有したりギャラリーに保存できる無料の挨拶カードメーカー。",
+   "keywords": [
+    "ハル挨拶",
+    "挨拶カード",
+    "朝の挨拶",
+    "新年の挨拶",
+    "旧正月 挨拶",
+    "クリスマスカード",
+    "誕生日カード",
+    "感謝カード",
+    "カカオトーク 挨拶",
+    "挨拶フレーズ",
+    "カードメーカー",
+    "Daily Greetings",
+    "greeting card maker",
+    "com.triplej.dailygreetings"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Saludos Diarios",
+   "altName": "Daily Greetings",
+   "sub": "Tarjetas de saludo · Mensajes · Compartir por KakaoTalk",
+   "tagline": "60 tarjetas de saludo originales para la mañana, fiestas y Año Nuevo, listas para compartir",
+   "short": "60 tarjetas de saludo en 6 categorías con 192 frases en coreano e inglés. Da estilo al mensaje y al texto, compártelo por KakaoTalk, SMS o Instagram o guárdalo en tu galería.",
+   "lead": "Saludos Diarios incluye 60 ilustraciones de tarjeta originales en 6 categorías: Buenos días y Hola, Navidad, Año Nuevo, Año Nuevo lunar, Cumpleaños y Felicitaciones, y Gracias y Bienestar. Elige una tarjeta, añade destinatario, remitente y una de las 192 frases en coreano e inglés, da estilo al texto con 4 fuentes y compártela por KakaoTalk o SMS, o guárdala como PNG de alta resolución. Gratis, sin conexión y sin registro.",
+   "chips": [
+    "60 tarjetas de saludo",
+    "192 frases (coreano/inglés)",
+    "Compartir por KakaoTalk y SMS"
+   ],
+   "problem": "Encontrar a mano una tarjeta bonita y una frase lista para enviar en la mañana, en Año Nuevo, en fiestas o en un cumpleaños lleva tiempo. Saludos Diarios ofrece 60 fondos de tarjeta en 6 categorías, 192 frases y 4 fuentes para que solo añadas nombres y mensaje y compartas por KakaoTalk o SMS.",
+   "forWhom": [
+    "Quien quiere crear y enviar una tarjeta con cariño para la mañana, una fiesta, Año Nuevo o un cumpleaños",
+    "Quien quiere elegir una tarjeta para KakaoTalk o SMS y dar estilo a la frase y al texto a su manera",
+    "Quien quiere cambiar solo los nombres y enviar la misma tarjeta a varias personas"
+   ],
+   "features": [
+    [
+     "💌",
+     "6 categorías · 60 fondos de tarjeta originales",
+     "10 tarjetas por categoría en Buenos días y Hola, Navidad, Año Nuevo, Año Nuevo lunar, Cumpleaños y Felicitaciones, y Gracias y Bienestar: 60 fondos de acuarela verticales 4:5 hechos a mano e incluidos en la app, para decorar sin conexión."
+    ],
+    [
+     "✍️",
+     "192 frases en coreano e inglés",
+     "16 frases por categoría en coreano e inglés (96 × 2 idiomas). Toca una de las 5 frases sugeridas por tarjeta para aplicarla al instante o escribe tu propio Para, De y mensaje (hasta 180 caracteres)."
+    ],
+    [
+     "🔤",
+     "4 fuentes y estilo de texto",
+     "Elige entre Gowun Batang, Nanum Pen Script, Gowun Dodum o la fuente por defecto, y ajusta posición (arriba · centro · abajo), tamaño (pequeño · mediano · grande), color (blanco · dorado · oscuro) y fondo de legibilidad (oscuro translúcido · claro translúcido · ninguno) con vista previa en vivo."
+    ],
+    [
+     "📤",
+     "Compartir por KakaoTalk y SMS",
+     "Convierte la tarjeta terminada en un PNG de alta resolución y envíala directo a KakaoTalk, SMS, Instagram o cualquier app. Cambia los nombres y envía la misma tarjeta a varias personas."
+    ],
+    [
+     "📚",
+     "Biblioteca de favoritos y ediciones recientes",
+     "Guarda con un corazón las tarjetas que te gustan y vuelve a abrir hasta 24 ediciones recientes (la última por tarjeta) para seguir decorando. La marca de agua está desactivada por defecto."
+    ]
+   ],
+   "tips": [
+    "Elige una tarjeta de la categoría, toca una frase sugerida o escribe tu mensaje, y ajusta la fuente y la posición del texto.",
+    "Cuando esté lista, compártela por KakaoTalk o SMS o guárdala en la galería; si la marcas como favorita, la tendrás a mano la próxima vez."
+   ],
+   "diffs": [
+    "60 fondos de tarjeta hechos a mano en 6 categorías y 192 frases en coreano e inglés incluidos en la app.",
+    "4 fuentes, posición, tamaño, color y fondo de legibilidad del texto con vista previa en vivo.",
+    "Sin registro ni inicio de sesión; favoritos y ediciones recientes se guardan solo en tu dispositivo. En Android 13 o superior se guarda en la galería sin permiso de fotos."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipos de tarjetas de saludo incluye?",
+     "Hay 60 fondos originales en 6 categorías: Buenos días y Hola, Navidad, Año Nuevo, Año Nuevo lunar, Cumpleaños y Felicitaciones, y Gracias y Bienestar (10 por categoría). Cada ilustración y frase se hizo para esta app."
+    ],
+    [
+     "¿Puedo escribir mi propio mensaje?",
+     "Sí. Elige entre 16 frases en coreano e inglés por categoría (192 en total) o las 5 sugeridas para cada tarjeta, o escribe tu propio Para, De y mensaje (hasta 180 caracteres)."
+    ],
+    [
+     "¿Puedo cambiar la fuente y el estilo del texto?",
+     "Sí. Elige entre 4 fuentes —Gowun Batang, Nanum Pen Script, Gowun Dodum y la predeterminada—, además de posición (arriba · centro · abajo), tamaño (pequeño · mediano · grande), color (blanco · dorado · oscuro) y fondo de legibilidad (oscuro translúcido · claro translúcido · ninguno); los cambios aparecen al instante."
+    ],
+    [
+     "¿Qué necesito para compartir o guardar una tarjeta?",
+     "Las tarjetas terminadas se exportan como PNG de alta resolución y se pueden compartir directo por KakaoTalk, SMS, Instagram o cualquier app, o guardar en tu galería. En Android 13 o superior no hace falta permiso de fotos ni multimedia; solo Android 12 o inferior pide permiso de almacenamiento."
+    ],
+    [
+     "¿Cómo funciona el recordatorio de saludo de la mañana?",
+     "Elige 06:00, 07:00, 08:00, 09:00 o 10:00 y recibirás una notificación local a esa hora todos los días. Al activar el recordatorio se explican el permiso de notificaciones y el ajuste Alarmas y recordatorios de Android."
+    ]
+   ],
+   "seoTitle": "Saludos Diarios — 60 tarjetas de saludo y 192 frases | Studio Bomi",
+   "seoDesc": "60 tarjetas de saludo originales en 6 categorías —mañana, Navidad, Año Nuevo, Año Nuevo lunar, cumpleaños y agradecimiento—. Da estilo con 4 fuentes, comparte por KakaoTalk o SMS o guarda un PNG en tu galería. Creador de tarjetas gratis.",
+   "keywords": [
+    "Saludos Diarios",
+    "creador de tarjetas de saludo",
+    "saludo de la mañana",
+    "tarjeta de Año Nuevo",
+    "tarjeta de Navidad",
+    "tarjeta de cumpleaños",
+    "tarjeta de agradecimiento",
+    "tarjeta de Año Nuevo lunar",
+    "compartir tarjeta",
+    "KakaoTalk",
+    "Daily Greetings",
+    "com.triplej.dailygreetings"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

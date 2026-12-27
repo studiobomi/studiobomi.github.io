@@ -1,0 +1,428 @@
+{
+ "id": "bible-companion",
+ "slug": "bible-companion",
+ "package": "com.triplej.biblecompanion",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.biblecompanion",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "LifestyleApplication",
+ "colors": [
+  "#9A6B3C",
+  "#E0AC4A"
+ ],
+ "icon": "assets/apps/bible-companion-icon.png",
+ "og": "assets/og/bible-companion-{loc}.png",
+ "privacy": "bible-companion-privacy.html",
+ "screenshots": [
+  "assets/shots/bible-companion/{loc}/01.webp",
+  "assets/shots/bible-companion/{loc}/02.webp",
+  "assets/shots/bible-companion/{loc}/03.webp",
+  "assets/shots/bible-companion/{loc}/04.webp"
+ ],
+ "categories": [
+  "faith"
+ ],
+ "popular": true,
+ "recommended": true,
+ "featured": true,
+ "related": [
+  "daily-bible-copy",
+  "daily-prayer",
+  "daily-hymn",
+  "daily-sutra"
+ ],
+ "releaseDate": "2026-12-16",
+ "version": "1.2.4",
+ "updatedAt": "2026-12-25",
+ "order": [
+  0,
+  1,
+  2,
+  4,
+  5
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루성경",
+   "altName": "Daily Bible",
+   "sub": "개역한글 성경 읽기 · 묵상 · 기도",
+   "tagline": "매일 성경 한 장, 묵상·기도·퀴즈를 한 곳에서",
+   "short": "개역한글 성경 66권을 오프라인으로 읽고 아침·저녁 기도, 묵상, 퀴즈, TTS 같이 읽기까지 매일의 말씀 루틴을 이어 갑니다.",
+   "lead": "개역한글 성경 66권 1,189장 31,103절을 오프라인으로 읽고, 아침·저녁 기도와 묵상, 성경 퀴즈, 나의 여정 캘린더까지 — 매일의 말씀 루틴을 한 앱에서 이어 갑니다.",
+   "chips": [
+    "66권 31,103절",
+    "아침·저녁 기도",
+    "TTS 같이 읽기"
+   ],
+   "problem": "매일 성경을 읽으려 해도 계획이 금방 흐트러지고, 읽은 곳과 기도·묵상 기록이 여기저기 흩어지기 쉽습니다. 하루성경은 오프라인 성경 본문에 아침·저녁 기도, 묵상, 퀴즈, TTS 같이 읽기, 여정 캘린더를 한곳에 모아 매일의 말씀 루틴을 끊기지 않게 돕습니다.",
+   "forWhom": [
+    "매일 성경을 꾸준히 읽고 싶지만 계획이 흐트러지는 분",
+    "출퇴근길에 성경을 귀로 듣고 싶은 분",
+    "기도와 묵상 기록을 한곳에 남기고 싶은 분"
+   ],
+   "features": [
+    [
+     "📖",
+     "성경 66권 1,189장 31,103절",
+     "개역한글(1961) 본문과 World English Bible 영문을 오프라인으로 수록했습니다. 북마크와 다크모드를 지원합니다."
+    ],
+    [
+     "🕯️",
+     "아침·저녁 기도와 알림",
+     "내 이름을 넣은 기도문으로 하루를 열고 닫으며, 매일 07:00·21:00에 알림으로 기도 시간을 알려 줍니다."
+    ],
+    [
+     "🎧",
+     "같이 읽기 TTS",
+     "선택한 절부터 끝까지 남성 톤 음성으로 낭독하고, 0.8~1.2배속으로 속도를 조절합니다."
+    ],
+    [
+     "✨",
+     "말씀 뽑기 · 읽기 플랜",
+     "빛과 별빛 이펙트가 함께하는 말씀 뽑기와 테마별 7~10일 읽기 플랜을 제공합니다."
+    ],
+    [
+     "🧩",
+     "매일 성경 퀴즈 · 공부 진도",
+     "재시도할 수 있는 데일리 퀴즈와 권별·전체 진행률을 보여 주는 공부 진도 화면이 있습니다."
+    ]
+   ],
+   "tips": [
+    "오늘의 본문을 선택해 읽고, 마음에 남는 구절은 북마크에 저장한 뒤 9가지 기분 이모지로 그날의 묵상을 기록해 보세요.",
+    "출퇴근길에는 선택한 구절부터 끝까지 TTS로 이어 듣고, 아침 7시·저녁 9시 알림을 켜 두면 하루를 기도로 열고 닫을 수 있어요."
+   ],
+   "diffs": [
+    "개역한글(1961)과 World English Bible 66권 전문을 오프라인으로 수록해 인터넷 없이도 읽을 수 있어요.",
+    "아침·저녁 기도, 묵상, 성경 퀴즈, TTS 같이 읽기, 말씀 뽑기와 읽기 플랜까지 한 앱에서 이어 갈 수 있어요.",
+    "회원가입·로그인 없이 사용하고, 묵상 기록·퀴즈 결과·읽기 진행률은 기기 안에만 저장돼요."
+   ],
+   "faqs": [
+    [
+     "오프라인에서도 성경을 읽을 수 있나요?",
+     "네. 성경 66권 전체 본문이 앱에 포함되어 인터넷에 연결되지 않아도 읽고 묵상할 수 있습니다."
+    ],
+    [
+     "어떤 성경 번역을 사용하나요?",
+     "한국어 개역한글(1961)과 영어 World English Bible(WEB)을 수록했습니다."
+    ],
+    [
+     "기도 알림은 언제 오나요?",
+     "매일 아침 7시와 저녁 9시에 로컬 알림으로 기도 시간을 알려 줍니다."
+    ],
+    [
+     "묵상 기록과 공부 진도는 어디에 저장되나요?",
+     "묵상·퀴즈·읽기 진도와 북마크는 기기 안에만 저장됩니다."
+    ],
+    [
+     "헌금은 꼭 해야 하나요?",
+     "아니요. 헌금하기는 원하는 분만 선택하는 자발적 후원이며, 헌금하면 30일간 광고가 표시되지 않습니다."
+    ]
+   ],
+   "seoTitle": "하루성경 — 개역한글 성경 읽기·묵상·기도·퀴즈 | Studio Bomi",
+   "seoDesc": "개역한글 성경 66권 1,189장 31,103절을 오프라인으로 읽고 묵상·기도·퀴즈·TTS 같이 읽기까지. 매일의 말씀 루틴을 도와주는 무료 성경 앱.",
+   "keywords": [
+    "하루성경",
+    "성경 읽기",
+    "성경 앱",
+    "개역한글",
+    "매일 묵상",
+    "성경 묵상",
+    "아침 기도",
+    "저녁 기도",
+    "성경 퀴즈",
+    "말씀 뽑기",
+    "성경 읽기 플랜",
+    "Daily Bible",
+    "com.triplej.biblecompanion"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Bible",
+   "altName": "하루성경",
+   "sub": "Bible Reading · Devotion · Prayer",
+   "tagline": "One chapter a day — reading, devotion, and prayer in one place",
+   "short": "Read all 66 books of the Korean Revised Version offline, with morning and evening prayers, devotion notes, quizzes, and read-along TTS.",
+   "lead": "Read all 66 books of the Korean Revised Version (1,189 chapters, 31,103 verses) offline, with morning and evening prayers, devotion notes, Bible quizzes, and a journey calendar — keep your daily time in the Word in one app.",
+   "chips": [
+    "66 books · 31,103 verses",
+    "Morning & evening prayer",
+    "Read-along TTS"
+   ],
+   "problem": "It is easy to lose your Bible-reading streak and to have reading, prayer, and devotion notes scattered in different places. Daily Bible keeps the text offline together with morning and evening prayers, devotion notes, quizzes, read-along TTS, and a journey calendar so your daily time in the Word keeps going.",
+   "forWhom": [
+    "Anyone who wants to read the Bible daily but keeps falling off schedule",
+    "Commuters who want to listen to the Bible on the way",
+    "Anyone who wants to keep prayers and devotion notes in one place"
+   ],
+   "features": [
+    [
+     "📖",
+     "66 books · 1,189 chapters · 31,103 verses",
+     "Includes the Korean Revised Version (1961) and the World English Bible offline, with bookmarks and dark mode."
+    ],
+    [
+     "🕯️",
+     "Morning & evening prayer with reminders",
+     "Open and close your day with a prayer that includes your name, with reminders at 7:00 AM and 9:00 PM every day."
+    ],
+    [
+     "🎧",
+     "Read-along TTS",
+     "Listen from the selected verse to the end in a male voice, with playback speed from 0.8× to 1.2×."
+    ],
+    [
+     "✨",
+     "Verse draw · Reading plans",
+     "Draw a verse with light and starlight effects, and follow themed 7–10 day reading plans."
+    ],
+    [
+     "🧩",
+     "Daily Bible quiz · Study progress",
+     "A daily quiz you can retry, plus study progress that shows your progress by book and overall."
+    ]
+   ],
+   "tips": [
+    "Choose today's passage, bookmark the verses that stay with you, and record the day's devotion with one of the 9 mood emojis.",
+    "On your commute, listen with TTS from the selected verse to the end; turn on the 7:00 AM and 9:00 PM reminders to open and close your day in prayer."
+   ],
+   "diffs": [
+    "The full Korean Revised Version (1961) and World English Bible — all 66 books — are included offline, so you can read without an internet connection.",
+    "Morning and evening prayer, devotion notes, Bible quizzes, read-along TTS, verse draw and reading plans all continue in one app.",
+    "No sign-up or login; devotion notes, quiz results, and reading progress stay only on your device."
+   ],
+   "faqs": [
+    [
+     "Can I read the Bible offline?",
+     "Yes. The full text of all 66 books is included in the app, so you can read and reflect without an internet connection."
+    ],
+    [
+     "Which Bible translations are included?",
+     "The app includes the Korean Revised Version (1961) and the World English Bible (WEB)."
+    ],
+    [
+     "When do prayer reminders arrive?",
+     "Local notifications remind you at 7:00 AM and 9:00 PM every day."
+    ],
+    [
+     "Where are devotion notes and study progress stored?",
+     "Devotion notes, quiz results, reading progress, and bookmarks are stored only on your device."
+    ],
+    [
+     "Do I have to make an offering?",
+     "No. Offering is entirely voluntary; if you choose to give, ads are hidden for 30 days."
+    ]
+   ],
+   "seoTitle": "Daily Bible — Bible Reading, Devotion & Prayer | Studio Bomi",
+   "seoDesc": "Read all 66 books (1,189 chapters, 31,103 verses) offline, with morning & evening prayers, devotion notes, Bible quizzes, and read-along TTS. Free Bible app for daily time in the Word.",
+   "keywords": [
+    "Daily Bible",
+    "Bible reading",
+    "Bible app",
+    "Korean Revised Version",
+    "daily devotion",
+    "Bible devotion",
+    "morning prayer",
+    "evening prayer",
+    "Bible quiz",
+    "verse of the day",
+    "Bible reading plan",
+    "com.triplej.biblecompanion"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハル聖書",
+   "altName": "Daily Bible",
+   "sub": "聖書通読・黙想・祈り",
+   "tagline": "毎日聖書を一章、黙想・祈り・クイズをひとつの場所で",
+   "short": "改訂ハングル版聖書66巻をオフラインで読み、朝晩の祈り、黙想、クイズ、音声読み上げまで毎日の御言葉の習慣を続けます。",
+   "lead": "改訂ハングル版聖書66巻1,189章31,103節をオフラインで読み、朝晩の祈りと黙想、聖書クイズ、旅のカレンダーまで。毎日の御言葉の習慣をひとつのアプリで続けられます。",
+   "chips": [
+    "66巻31,103節",
+    "朝晩の祈り",
+    "音声読み上げ"
+   ],
+   "problem": "毎日聖書を読もうと思っても、計画が途切れがちです。ハル聖書は、オフラインでいつでも開ける本文に、朝晩の祈り・黙想の記録・クイズ・音声読み上げをひとつにまとめ、毎日の御言葉の習慣を続けやすくしました。",
+   "forWhom": [
+    "毎日聖書を続けたいのに計画が崩れがちな方",
+    "通勤・通学の道中で聖書を耳で聞きたい方",
+    "祈りと黙想の記録をひとつの場所に残したい方"
+   ],
+   "features": [
+    [
+     "📖",
+     "66巻・1,189章・31,103節",
+     "改訂ハングル版（1961）と World English Bible をオフラインで収録。しおりとダークモードにも対応しています。"
+    ],
+    [
+     "🕯️",
+     "朝晩の祈りとリマインダー",
+     "名前を入れた祈りで一日を始め、一日を締めくくります。毎日7:00と21:00にリマインダーが届きます。"
+    ],
+    [
+     "🎧",
+     "音声読み上げ（TTS）",
+     "選んだ節から最後まで男性の声で聞けます。再生速度は0.8倍〜1.2倍です。"
+    ],
+    [
+     "✨",
+     "御言葉引き・読書プラン",
+     "光と星の演出で御言葉を引き、テーマ別の7〜10日読書プランに沿って読み進めます。"
+    ],
+    [
+     "🧩",
+     "毎日の聖書クイズ・学習進捗",
+     "毎日やり直せるクイズと、巻ごと・全体の学習進捗を確認できます。"
+    ]
+   ],
+   "tips": [
+    "今日の本文を選んで読み、心に残った節はしおりに保存し、9種類の気分絵文字でその日の黙想を記録してみましょう。",
+    "通勤・通学の道中は選んだ節から最後まで音声読み上げで聞き、朝7時・夜9時のリマインダーをオンにすると祈りで一日を始め、締めくくれます。"
+   ],
+   "diffs": [
+    "改訂ハングル版（1961）と World English Bible の66巻全文をオフラインで収録しています。",
+    "朝晩の祈り、黙想、クイズ、音声読み上げ、御言葉引きと読書プランまで、毎日の習慣をひとつのアプリで完結できます。",
+    "会員登録・ログイン不要で、黙想の記録・クイズ結果・読書進捗は端末内にのみ保存されます。"
+   ],
+   "faqs": [
+    [
+     "オフラインで聖書を読めますか？",
+     "はい。66巻の全文がアプリ内に収録されているので、インターネットに接続しなくても読んで黙想できます。"
+    ],
+    [
+     "どんな聖書訳が収録されていますか？",
+     "改訂ハングル版（1961）と World English Bible（WEB）を収録しています。"
+    ],
+    [
+     "祈りのリマインダーはいつ届きますか？",
+     "毎日7:00と21:00にローカル通知でお知らせします。"
+    ],
+    [
+     "黙想の記録や学習進捗はどこに保存されますか？",
+     "黙想の記録、クイズの結果、読書進捗、しおりはすべて端末内にのみ保存されます。"
+    ],
+    [
+     "個人情報を収集しますか？",
+     "聖書の読書記録と黙想の記録は端末内にのみ保存され、広告は Google AdMob を通じて配信されます。詳しくはプライバシーポリシーをご覧ください。"
+    ]
+   ],
+   "seoTitle": "ハル聖書 — 改訂ハングル版聖書の通読・黙想・祈り・クイズ | Studio Bomi",
+   "seoDesc": "改訂ハングル版聖書66巻1,189章31,103節をオフラインで読めて、黙想・朝晩の祈り・クイズ・音声読み上げも。毎日の御言葉の習慣を助ける無料の聖書アプリ。",
+   "keywords": [
+    "ハル聖書",
+    "聖書アプリ",
+    "聖書通読",
+    "改訂ハングル",
+    "毎日黙想",
+    "聖書クイズ",
+    "朝の祈り",
+    "夜の祈り",
+    "Daily Bible",
+    "com.triplej.biblecompanion"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Biblia Diaria",
+   "altName": "Daily Bible",
+   "sub": "Lectura de la Biblia · Devocional · Oración",
+   "tagline": "Un capítulo al día: lectura, devocional y oración en un solo lugar",
+   "short": "Lee los 66 libros de la versión revisada coreana sin conexión, con oraciones de mañana y noche, devocionales, cuestionarios y lectura en voz alta (TTS).",
+   "lead": "Lee los 66 libros de la versión revisada coreana (1.189 capítulos, 31.103 versículos) sin conexión, con oraciones de mañana y noche, notas de devocional, cuestionarios bíblicos y un calendario de tu recorrido: mantén tu tiempo diario en la Palabra en una sola app.",
+   "chips": [
+    "66 libros · 31.103 versículos",
+    "Oración de mañana y noche",
+    "Lectura en voz alta (TTS)"
+   ],
+   "problem": "Quieres leer la Biblia cada día, pero la rutina se interrumpe. Biblia Diaria reúne en una sola app el texto sin conexión, las oraciones de mañana y noche, las notas de devocional, los cuestionarios y la lectura en voz alta para que tu tiempo diario en la Palabra sea más fácil de mantener.",
+   "forWhom": [
+    "Quien quiere leer la Biblia a diario pero siempre pierde el ritmo",
+    "Quien prefiere escuchar la Biblia en el trayecto al trabajo o a clase",
+    "Quien quiere guardar sus oraciones y devocionales en un solo lugar"
+   ],
+   "features": [
+    [
+     "📖",
+     "66 libros · 1.189 capítulos · 31.103 versículos",
+     "Incluye la versión revisada coreana (1961) y la World English Bible sin conexión, con marcadores y modo oscuro."
+    ],
+    [
+     "🕯️",
+     "Oración de mañana y noche con recordatorios",
+     "Abre y cierra el día con una oración que incluye tu nombre, con recordatorios diarios a las 7:00 y las 21:00."
+    ],
+    [
+     "🎧",
+     "Lectura en voz alta (TTS)",
+     "Escucha desde el versículo seleccionado hasta el final con voz masculina y velocidad de 0,8× a 1,2×."
+    ],
+    [
+     "✨",
+     "Versículo al azar · Planes de lectura",
+     "Saca un versículo con efectos de luz y estrellas y sigue planes temáticos de 7 a 10 días."
+    ],
+    [
+     "🧩",
+     "Cuestionario bíblico diario · Progreso",
+     "Un cuestionario diario que puedes repetir y un progreso de estudio por libro y general."
+    ]
+   ],
+   "tips": [
+    "Elige el pasaje de hoy, guarda en marcadores los versículos que te lleguen y anota tu devocional con uno de los 9 emojis de ánimo.",
+    "En el trayecto, escucha con TTS desde el versículo seleccionado hasta el final; activa los recordatorios de las 7:00 y las 21:00 para abrir y cerrar el día con oración."
+   ],
+   "diffs": [
+    "El texto completo de los 66 libros en la versión revisada coreana (1961) y la World English Bible está incluido sin conexión.",
+    "Oraciones de mañana y noche, devocional, cuestionarios, lectura en voz alta, versículo al azar y planes de lectura, todo en una sola app.",
+    "Sin registro ni inicio de sesión; las notas de devocional, los resultados y el progreso se guardan solo en tu dispositivo."
+   ],
+   "faqs": [
+    [
+     "¿Puedo leer la Biblia sin conexión?",
+     "Sí. El texto completo de los 66 libros está incluido en la app, así que puedes leer y meditar sin conexión a internet."
+    ],
+    [
+     "¿Qué traducciones incluye?",
+     "La app incluye la versión revisada coreana de 1961 y la World English Bible (WEB)."
+    ],
+    [
+     "¿Cuándo llegan los recordatorios de oración?",
+     "Las notificaciones locales te avisan todos los días a las 7:00 y a las 21:00."
+    ],
+    [
+     "¿Dónde se guardan las notas de devocional y el progreso?",
+     "Las notas, los resultados de los cuestionarios, el progreso de lectura y los marcadores se guardan solo en tu dispositivo."
+    ],
+    [
+     "¿Recopila información personal?",
+     "La app guarda los registros de lectura y devocional solo en tu dispositivo, y los anuncios se muestran a través de Google AdMob. Consulta la política de privacidad."
+    ]
+   ],
+   "seoTitle": "Biblia Diaria — lectura, devocional y oración | Studio Bomi",
+   "seoDesc": "Lee los 66 libros (1.189 capítulos, 31.103 versículos) sin conexión, con oraciones de mañana y noche, devocionales, cuestionarios bíblicos y TTS. App bíblica gratis para tu tiempo diario en la Palabra.",
+   "keywords": [
+    "Biblia Diaria",
+    "lectura de la Biblia",
+    "app bíblica",
+    "versión revisada coreana",
+    "devocional diario",
+    "oración de la mañana",
+    "oración de la noche",
+    "cuestionario bíblico",
+    "Daily Bible",
+    "com.triplej.biblecompanion"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

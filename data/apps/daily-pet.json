@@ -1,0 +1,445 @@
+{
+ "id": "daily-pet",
+ "slug": "daily-pet",
+ "package": "com.triplej.dailypet",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailypet",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "LifestyleApplication",
+ "colors": [
+  "#1F7A64",
+  "#F29A7C"
+ ],
+ "icon": "assets/apps/daily-pet-icon.png",
+ "og": "assets/og/daily-pet-{loc}.png",
+ "privacy": "daily-pet-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-pet/{loc}/01.webp",
+  "assets/shots/daily-pet/{loc}/02.webp",
+  "assets/shots/daily-pet/{loc}/03.webp",
+  "assets/shots/daily-pet/{loc}/04.webp"
+ ],
+ "categories": [
+  "pets"
+ ],
+ "popular": true,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "pet-diary",
+  "daily-diary",
+  "daily-note",
+  "daily-health"
+ ],
+ "releaseDate": "2026-12-24",
+ "version": "1.0.4",
+ "updatedAt": "2026-12-25",
+ "order": [
+  0,
+  2,
+  4,
+  5,
+  6
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루 펫로그",
+   "altName": "Daily Pet Log",
+   "sub": "반려동물 접종·약·체중·진료 건강수첩",
+   "tagline": "예방접종·약·몸무게·진료비를 여권 한 권에 담는 반려동물 건강수첩",
+   "short": "예방접종·약·케어·몸무게·진료비를 한 권의 디지털 건강 여권에. 사진 아바타와 일러스트 8종, 정확 알람, 모든 기록은 기기 안에만 저장됩니다.",
+   "lead": "하루 펫로그는 강아지·고양이 등 반려동물의 예방접종, 약·케어 스케줄, 몸무게 변화, 증상·진료 기록과 진료비를 한 권의 디지털 건강 여권에 차곡차곡 모아 주는 무료 반려동물 건강수첩입니다. 사진을 넣은 우리 아이 여권 카드를 좌우로 넘겨 보고, 오늘 챙길 약·케어를 한 번에 체크하고, 다가오는 접종 D-Day를 정확한 알람으로 알려 받으세요. 회원가입도 로그인도 없고, 모든 기록과 사진은 기기에만 저장됩니다.",
+   "chips": [
+    "예방접종 체크리스트",
+    "정확 알람",
+    "건강 여권"
+   ],
+   "problem": "반려동물의 예방접종 시기와 매일 챙길 약·케어를 수첩과 메모에 나눠 적다 보면 다음 날을 놓치기 쉽습니다. 하루 펫로그는 한 권의 건강 여권에 접종·약·체중·진료 기록을 모으고, D-7·D-1·당일에 정확한 알람으로 알려 주어 우리 아이의 건강 관리를 빠짐없이 이어 가게 돕습니다.",
+   "forWhom": [
+    "강아지·고양이의 예방접종과 다음 접종일을 빠짐없이 챙기고 싶은 보호자",
+    "심장사상충·구충제·처방약 같은 매일·매월 케어 일정을 잊지 않고 싶은 분",
+    "몸무게 변화와 진료 기록, 병원비를 한곳에서 관리하고 싶은 분"
+   ],
+   "features": [
+    [
+     "🛂",
+     "반려동물 건강 여권 — 슬라이드로 넘겨 보기",
+     "강아지·고양이·토끼·새·햄스터·기타, 여러 마리를 등록하고 홈 화면 여권 카드를 좌우로 밀어 전환합니다. 이름, 품종, 성별, 중성화 여부, 생일(입양일), 나이 자동 계산, 동물등록번호, 혈액형, 알레르기·주의사항, 단골 동물병원 이름·전화번호를 담고, [전화] 버튼으로 바로 전화 앱을 엽니다."
+    ],
+    [
+     "💉",
+     "예방접종 수첩 — 항목별 체크리스트",
+     "종별 기본 권장 항목을 자동으로 만들어 줍니다. 강아지 15항목(종합백신 DHPPL 1~5차·추가, 코로나장염, 켄넬코프, 인플루엔자, 광견병, 항체가 검사, 심장사상충 검사·예방), 고양이 11항목(종합백신 FVRCP 1~3차·추가, 고양이 백혈병 FeLV, 광견병, 항체가 검사, 클라미디아·복막염(선택), 구충·기생충 검사, 정기 건강검진). 생일을 기준으로 권장 접종 시기를 자동 계산해 예정일을 채우고, 왼쪽 동그라미를 한 번 누르면 오늘 날짜가 접종일로 기록되며 다음 권장 예정일을 자동으로 제안합니다."
+    ],
+    [
+     "💊",
+     "약 복용 · 케어 스케줄",
+     "심장사상충(매월), 외부기생충(매월), 구충제(매월), 처방약(매일), 영양제(매일), 양치(매일), 목욕·발톱(매주), 미용(매월), 산책(매일) 프리셋과 직접 추가. 주기는 매일 / 매주(요일) / 매월(날짜, 없는 날은 말일 보정) / 직접 설정한 며칠마다. 홈 화면 [오늘 할 일]에서 한 번에 체크하면 다음 예정일이 자동 계산되고, 스케줄별로 켜고 끌 수 있습니다."
+    ],
+    [
+     "📈",
+     "몸무게 변화 — 꺾은선 추세 차트",
+     "몸무게(kg)를 기록하면 꺾은선 추세 차트로 보여 주고, 최근 측정·최근 대비 증감·범위·목표 체중 기준선을 함께 표시합니다."
+    ],
+    [
+     "🏥",
+     "증상 · 진료 기록과 병원비",
+     "증상 태그 9종(구토·설사·식욕부진·기침·피부·귀·눈·정기검진·기타)과 메모, 병원명, 진료비(원)를 기록합니다. 이번 달 병원비, 전체 합계, 최근 6개월 병원비 막대, 월별 병원비 합계를 보여 주고, 기록을 눌러 날짜·수치·메모를 고치거나 지울 수 있습니다."
+    ]
+   ],
+   "tips": [
+    "먼저 반려동물을 등록하고 생일·품종·주치의를 입력하면 종류에 맞는 예방접종 체크리스트가 자동으로 만들어집니다.",
+    "오늘의 할 일에서 약·케어를 한 번에 체크하고, 체중과 진료 기록·진료비도 함께 남겨 두세요."
+   ],
+   "diffs": [
+    "종류별 예방접종 체크리스트(강아지 15항목·고양이 11항목 등)를 자동으로 만들고, 다음 접종일을 D-7·D-1·당일 정확 알람으로 알려 줘요.",
+    "약·케어 스케줄, 체중 추이 그래프, 증상·진료 기록과 진료비 집계까지 건강 관리를 한 권의 여권에 담았어요.",
+    "회원가입·로그인 없이 기록과 사진이 기기 안에만 저장돼요. 사진은 Android 포토 피커로 고른 한 장만 복사하고 갤러리 권한은 요청하지 않아요."
+   ],
+   "faqs": [
+    [
+     "하루 펫로그는 어떤 앱인가요?",
+     "강아지·고양이 등 반려동물의 예방접종, 약·케어 스케줄, 몸무게 변화, 증상·진료 기록과 진료비를 한 권의 디지털 건강 여권에 모아 주는 무료 반려동물 건강수첩입니다. 회원가입이나 로그인 없이 바로 쓸 수 있고, 기록과 사진은 기기 안에만 저장됩니다."
+    ],
+    [
+     "예방접종 체크리스트에는 어떤 항목이 있나요?",
+     "강아지 15항목(종합백신 DHPPL 1~5차와 추가, 코로나장염 1·2차, 켄넬코프 1·2차, 인플루엔자 1·2차, 광견병, 항체가 검사, 심장사상충 검사·예방)과 고양이 11항목(종합백신 FVRCP 1~3차와 추가, 고양이 백혈병 FeLV 1·2차, 광견병, 항체가 검사, 클라미디아·복막염(선택), 구충·기생충 검사, 정기 건강검진)이 자동으로 만들어집니다. 토끼·새·햄스터·기타는 기본 2항목이고, [+ 직접 항목 추가]로 우리 아이만의 항목을 더할 수 있습니다. 항목마다 예정일·접종일·다음 접종일·병원·백신 로트번호·메모를 기록하고 진행률과 D-Day 배지를 봅니다."
+    ],
+    [
+     "접종 알람은 언제 울리나요?",
+     "예정일 7일 전, 1일 전, 당일 오전 9시에 정확 알람으로 알려 줍니다. 알림을 켤 때 알림 권한과 Android의 '알람 및 리마인더' 설정을 안내하고, 허용하면 안내 배너가 사라집니다. 약·케어 스케줄은 설정한 시각에 정확 알람이 울립니다."
+    ],
+    [
+     "여러 마리의 반려동물을 등록할 수 있나요?",
+     "네. 강아지·고양이·토끼·새·햄스터·기타 종으로 여러 마리를 등록하고, 홈 화면의 여권 카드를 좌우로 넘겨 전환합니다. 맨 끝 [+ 반려동물 추가] 카드를 누르면 새 아이를 등록할 수 있습니다."
+    ],
+    [
+     "사진은 어떻게 넣나요? 갤러리 권한이 필요한가요?",
+     "아니요. [사진 선택]을 누르면 Android 시스템 사진 선택기가 열리고, 고른 사진 한 장만 앱 안에 복사해 아바타로 씁니다. READ_MEDIA_IMAGES·READ_MEDIA_VIDEO·저장소·카메라 권한을 요청하지 않으며, 사진 없이도 일러스트 아바타 8종을 고를 수 있습니다."
+    ]
+   ],
+   "seoTitle": "하루 펫로그 — 반려동물 접종·약·체중 건강수첩 | Studio Bomi",
+   "seoDesc": "예방접종·약·케어·몸무게·진료비를 한 권의 디지털 건강 여권에. 사진 아바타, 일러스트 8종, D-7·D-1·D-Day 정확 알람. 기록은 기기 안에만 저장되는 무료 반려동물 건강수첩.",
+   "keywords": [
+    "하루 펫로그",
+    "반려동물 건강수첩",
+    "강아지 예방접종",
+    "고양이 예방접종",
+    "접종 체크리스트",
+    "강아지 접종 알림",
+    "애견 수첩",
+    "반려견 건강 기록",
+    "약 복용 알림",
+    "몸무게 기록",
+    "진료비 기록",
+    "반려동물 여권",
+    "강아지 몸무게",
+    "고양이 약 알림",
+    "반려동물 수첩",
+    "Daily Pet Log",
+    "pet health passport",
+    "com.triplej.dailypet"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Pet Log",
+   "altName": "하루 펫로그",
+   "sub": "Pet Health Passport · Vaccination · Medication",
+   "tagline": "Vaccinations, meds, weight and vet costs in one pet health passport",
+   "short": "Vaccinations, meds and care, weight and vet costs in one digital health passport. Photo avatar, 8 illustrated avatars and exact alarms — all stored on your device.",
+   "lead": "Daily Pet Log is a free pet health journal that keeps your dog's or cat's vaccinations, medication and care schedules, weight, symptom and vet records, and clinic costs in one digital health passport. Swipe through your pets' passports, tick off today's care in one tap, and get exact-time alarms for upcoming vaccinations. No sign-up or login — every record and photo stays on your device.",
+   "chips": [
+    "Vaccination checklist",
+    "Exact alarms",
+    "Health passport"
+   ],
+   "problem": "Vaccination dates and daily meds and care for a pet get split across notebooks and notes, so the next due date slips. Daily Pet Log gathers vaccinations, meds, weight, and vet records into one health passport and sends exact alarms 7 days before, 1 day before, and on the day.",
+   "forWhom": [
+    "Dog and cat owners who want to keep every vaccination and the next due date in check",
+    "Anyone who wants to remember daily and monthly care like heartworm, dewormer or prescriptions",
+    "Pet owners who want weight trends, vet visits and clinic costs in one place"
+   ],
+   "features": [
+    [
+     "🛂",
+     "Pet health passport — swipe to switch",
+     "Add several pets (dog, cat, rabbit, bird, hamster, other) and swipe the passport card on Home to switch. Keep name, breed, sex, neutered status, birthday or adoption day, automatic age, microchip number, blood type, allergies, main vet name and phone, and tap [Call] to dial your clinic."
+    ],
+    [
+     "💉",
+     "Vaccination book — a checklist per item",
+     "Species checklists are created automatically: dog 15 items (DHPPL combo 1st–5th and booster, coronavirus, kennel cough, influenza, rabies, titer test, heartworm test & prevention) and cat 11 items (FVRCP 1st–3rd and booster, feline leukemia (FeLV), rabies, titer test, chlamydia & FIP (optional), deworming, regular checkup). Due dates come from the birthday; tap the circle to check it off — today's date is saved and the next due date is suggested."
+    ],
+    [
+     "💊",
+     "Medication & care schedules",
+     "Presets for heartworm, flea & tick, dewormer, prescription, supplement, brushing teeth, bath, nails, grooming and walks, plus custom items. Frequencies: daily / weekly / monthly (clamped to month-end) / every N days. Tick off [Today's to-do] on Home in one tap — the next due date is calculated automatically — and switch schedules on or off."
+    ],
+    [
+     "📈",
+     "Weight trend — line chart",
+     "Log weight in kg and see a line chart with latest weight, change since last time, range and a goal-weight line."
+    ],
+    [
+     "🏥",
+     "Symptom & vet records with clinic costs",
+     "Use 9 symptom tags (vomiting, diarrhea, poor appetite, cough, skin, ear, eye, checkup, other) with a note, clinic and clinic cost (KRW). See this month's vet cost, the total, a 6-month bar chart and monthly totals, and tap a record to edit or delete it."
+    ]
+   ],
+   "tips": [
+    "Register your pet first with birthday, breed and vet — a vaccination checklist for its species is created automatically.",
+    "Tick off meds and care from Today's to-do in one tap, and log weight, vet visits and clinic costs along the way."
+   ],
+   "diffs": [
+    "Species checklists are created automatically (dog 15 items, cat 11 items, and more), with exact alarms at D-7, D-1 and D-Day.",
+    "Med and care schedules, a weight trend chart, symptom and vet records with cost totals — all in one health passport.",
+    "No sign-up or login; records and photos stay on your device only. The photo is chosen with the Android photo picker and only that one image is copied — no gallery permission."
+   ],
+   "faqs": [
+    [
+     "What kind of app is Daily Pet Log?",
+     "It is a free pet health journal that keeps your dog's or cat's vaccinations, medication and care schedules, weight, symptom and vet records, and clinic costs in one digital health passport. No sign-up or login, and every record and photo stays on your device."
+    ],
+    [
+     "What is in the vaccination checklist?",
+     "Automatic species checklists: dog 15 items (DHPPL combo 1st–5th and booster, coronavirus 1st–2nd, kennel cough 1st–2nd, influenza 1st–2nd, rabies, titer test, heartworm test & prevention) and cat 11 items (FVRCP 1st–3rd and booster, feline leukemia 1st–2nd, rabies, titer test, chlamydia & FIP (optional), deworming, regular checkup). Rabbits, birds, hamsters and others start with 2 items, and [+ Add custom item] lets you add your own. Each item records its due date, vaccination date, next due date, clinic, vaccine lot and memo, with progress and a D-Day badge."
+    ],
+    [
+     "When do the vaccination alarms ring?",
+     "Exact alarms ring 7 days before, 1 day before and at 9:00 AM on the due date. When you turn notifications on, the app explains notification permission and Android's Alarms & reminders setting, and the notice banner disappears once allowed. Medication and care schedules ring at the time you set."
+    ],
+    [
+     "Can I register more than one pet?",
+     "Yes. Add several pets as dog, cat, rabbit, bird, hamster or other, and swipe the passport card on Home to switch. The last slide, [+ Add pet], lets you register another one."
+    ],
+    [
+     "How do I add a photo? Do I need gallery permission?",
+     "No. Tap [Choose photo] to open the Android system photo picker; only the one photo you pick is copied into the app and used as the avatar. READ_MEDIA_IMAGES, READ_MEDIA_VIDEO, storage and camera permissions are never requested, and you can also pick one of 8 illustrated avatars with no photo."
+    ]
+   ],
+   "seoTitle": "Daily Pet Log — Vaccine, Med & Weight Pet Health Passport | Studio Bomi",
+   "seoDesc": "Vaccinations, meds and care, weight and vet costs in one digital pet health passport. Photo avatar, 8 illustrated avatars and D-7 · D-1 · D-Day exact alarms. Records stay on your device only.",
+   "keywords": [
+    "Daily Pet Log",
+    "pet health passport",
+    "dog vaccine tracker",
+    "cat vaccine tracker",
+    "pet medication reminder",
+    "dog weight tracker",
+    "cat weight tracker",
+    "vet cost log",
+    "pet health record",
+    "puppy vaccination schedule",
+    "kitten vaccination schedule",
+    "pet care schedule",
+    "dog health journal",
+    "cat health journal",
+    "pet passport",
+    "com.triplej.dailypet"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハルペットログ",
+   "altName": "Daily Pet Log",
+   "sub": "ペットのワクチン・薬・体重・診療の健康手帳",
+   "tagline": "予防接種・薬・体重・診療費をパスポート1冊にまとめるペット健康手帳",
+   "short": "予防接種・薬・ケア・体重・診療費を1冊のデジタル健康パスポートに。写真アバターとイラスト8種、正確なアラーム付きで、記録は端末内にのみ保存されます。",
+   "lead": "ハルペットログは、犬や猫などのペットの予防接種、薬・ケアのスケジュール、体重の変化、症状・診療記録と診療費を、1冊のデジタル健康パスポートにまとめる無料のペット健康手帳です。写真入りのパスポートカードを左右にめくり、今日の薬・ケアをまとめてチェックし、近づく予防接種のD-Dayを正確なアラームで知らせます。会員登録もログインもなく、記録と写真はすべて端末内にのみ保存されます。",
+   "chips": [
+    "予防接種チェックリスト",
+    "正確なアラーム",
+    "健康パスポート"
+   ],
+   "problem": "ペットの予防接種の時期や毎日の薬・ケアを、手帳やメモに分けて書いていると、次の日を忘れがちです。ハルペットログは、1冊の健康パスポートに予防接種・薬・体重・診療記録をまとめ、D-7・D-1・当日に正確なアラームで知らせてくれるので、大切な子の健康管理を抜けなく続けられます。",
+   "forWhom": [
+    "犬・猫の予防接種と次の接種日を漏れなく管理したい保護者の方",
+    "フィラリア・ノミダニ・処方薬など毎日・毎月のケアを忘れたくない方",
+    "体重の変化、診療記録、病院代をひとつの場所で管理したい方"
+   ],
+   "features": [
+    [
+     "🛂",
+     "ペット健康パスポート — スワイプで切替",
+     "犬・猫・うさぎ・鳥・ハムスター・その他で複数のペットを登録し、ホームのパスポートカードをスワイプして切り替えます。名前・品種・性別・去勢避妊・誕生日やお迎え日・自動計算の年齢・マイクロチップ番号・血液型・アレルギー・かかりつけの獣医名と電話番号をまとめ、通話ボタンですぐ電話できます。"
+    ],
+    [
+     "💉",
+     "予防接種ノート — 項目ごとのチェックリスト",
+     "種類別のチェックリストが自動作成されます。犬15項目（DHPPL混合1〜5回とブースター、コロナ、ケンネルコフ、インフルエンザ、狂犬病、抗体価検査、フィラリア検査・予防）と猫11項目（FVRCP 1〜3回とブースター、猫白血病、狂犬病、抗体価検査、クラミジア・FIP（任意）、駆虫、定期検診）。接種予定日は誕生日から計算し、丸をタップしてチェックすると今日の日付を保存し、次の予定日をおすすめします。"
+    ],
+    [
+     "💊",
+     "薬とケアのスケジュール",
+     "フィラリア、ノミダニ、駆虫薬、処方薬、サプリ、歯みがき、シャンプー、爪切り、グルーミング、散歩のプリセットとカスタム項目。頻度は毎日・毎週・毎月（月末に調整）・N日ごと。ホームの今日のやることからワンタップでチェックでき、次の予定日が自動で計算されます。"
+    ],
+    [
+     "📈",
+     "体重の推移 — 折れ線グラフ",
+     "体重をkgで記録すると、最新の体重、前回からの変化、範囲、目標体重のラインが折れ線グラフで表示されます。"
+    ],
+    [
+     "🏥",
+     "症状・診療記録と診療費",
+     "9種の症状タグ（嘔吐・下痢・食欲不振・咳・皮膚・耳・目・検診・その他）にメモ・病院名・診療費を記録。今月の診療費、累計、6か月の棒グラフ、月別合計が見られ、記録をタップして編集・削除できます。"
+    ]
+   ],
+   "tips": [
+    "まずペットを登録して、誕生日・品種・かかりつけの獣医を入れてください。種類に合った予防接種チェックリストが自動作成されます。",
+    "今日のやることから薬・ケアをワンタップでチェックし、体重と診療記録・診療費も一緒に残しておきましょう。"
+   ],
+   "diffs": [
+    "種類別の予防接種チェックリスト（犬15項目・猫11項目など）を自動作成し、次の接種日をD-7・D-1・当日の正確なアラームで知らせます。",
+    "薬・ケアのスケジュール、体重の折れ線グラフ、症状・診療記録と診療費の集計まで、健康管理をひとつのパスポートにまとめます。",
+    "会員登録・ログインなしで、記録と写真は端末内にのみ保存されます。写真はAndroidのフォトピッカーで選んだ1枚だけを使い、ギャラリーの権限は一切求めません。"
+   ],
+   "faqs": [
+    [
+     "ハルペットログはどんなアプリですか？",
+     "犬や猫の予防接種、薬・ケアのスケジュール、体重、症状・診療記録、診療費を1冊のデジタル健康パスポートにまとめる無料のペット健康手帳です。会員登録・ログインなしで、記録と写真はすべて端末内にのみ保存されます。"
+    ],
+    [
+     "予防接種チェックリストには何がありますか？",
+     "種類別に自動で作成され、犬は15項目、猫は11項目です。うさぎ・鳥・ハムスター・その他は2項目から始まり、カスタム項目を追加できます。各項目に接種予定日・接種日・次の予定日・病院・ワクチンのロット・メモを記録でき、進捗とD-Dayバッジが表示されます。"
+    ],
+    [
+     "予防接種のアラームはいつ鳴りますか？",
+     "接種予定日の7日前、1日前、当日の9:00に正確なアラームが鳴ります。通知をオンにすると、通知の許可とAndroidのアラームとリマインダーの設定を案内し、許可すると案内バナーが消えます。薬・ケアのスケジュールは設定した時刻に鳴ります。"
+    ],
+    [
+     "複数のペットを登録できますか？",
+     "はい。犬・猫・うさぎ・鳥・ハムスター・その他として複数のペットを登録し、ホームのパスポートカードをスワイプして切り替えられます。"
+    ],
+    [
+     "写真を追加するのにギャラリーの許可は必要ですか？",
+     "いいえ。写真を選ぶをタップするとAndroidのシステムフォトピッカーが開き、選んだ1枚だけがアプリにコピーされてアバターになります。ギャラリー・メディア・ストレージ・カメラの権限は求めません。写真なしで使えるイラストアバター8種もあります。"
+    ]
+   ],
+   "seoTitle": "ハルペットログ — ペットの予防接種・薬・体重の健康手帳 | Studio Bomi",
+   "seoDesc": "予防接種・薬・ケア・体重・診療費を1冊のデジタル健康パスポートに。写真アバター、イラスト8種、D-7・D-1・D-Dayの正確なアラーム。記録は端末内にのみ保存される無料のペット健康手帳。",
+   "keywords": [
+    "ハルペットログ",
+    "ペット健康手帳",
+    "犬 予防接種",
+    "猫 予防接種",
+    "ワクチン チェックリスト",
+    "犬 ワクチン アラーム",
+    "ペット 薬 リマインダー",
+    "ペット 体重 記録",
+    "診療費 記録",
+    "ペット パスポート",
+    "Daily Pet Log",
+    "pet health passport",
+    "com.triplej.dailypet"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Registro de Mascotas",
+   "altName": "Daily Pet Log",
+   "sub": "Pasaporte de salud · Vacunas · Medicación",
+   "tagline": "Vacunas, medicinas, peso y gastos veterinarios en un pasaporte de salud para tu mascota",
+   "short": "Vacunas, medicinas y cuidados, peso y gastos veterinarios en un pasaporte de salud digital. Foto de avatar, 8 avatares ilustrados y alarmas exactas; todo guardado en tu dispositivo.",
+   "lead": "Registro de Mascotas es un diario gratis de salud para tu perro o gato que guarda vacunas, horarios de medicación y cuidados, peso, registros de síntomas y visitas al veterinario y gastos en un pasaporte de salud digital. Desliza los pasaportes de tus mascotas, marca los cuidados de hoy con un toque y recibe alarmas exactas para las próximas vacunas. Sin registro ni inicio de sesión: cada registro y foto queda en tu dispositivo.",
+   "chips": [
+    "Lista de vacunas",
+    "Alarmas exactas",
+    "Pasaporte de salud"
+   ],
+   "problem": "Las fechas de las vacunas y la medicación diaria de tu mascota suelen quedar repartidas entre cuadernos y notas, y la próxima cita se olvida. Registro de Mascotas reúne vacunas, medicinas, peso y visitas en un pasaporte de salud y avisa con alarmas exactas a los 7 días, 1 día y el mismo día.",
+   "forWhom": [
+    "Dueños de perros y gatos que quieren tener al día cada vacuna y su próxima fecha",
+    "Quien no quiere olvidar cuidados diarios y mensuales como la pastilla del corazón, la pipeta o los medicamentos recetados",
+    "Quien quiere ver la evolución del peso, las visitas y los gastos veterinarios en un solo lugar"
+   ],
+   "features": [
+    [
+     "🛂",
+     "Pasaporte de salud — desliza para cambiar",
+     "Añade varias mascotas (perro, gato, conejo, ave, hámster, otra) y cambia con un deslizamiento en la tarjeta de pasaporte de Inicio. Guarda nombre, raza, sexo, esterilización, cumpleaños o día de adopción, edad automática, número de microchip, tipo de sangre, alergias, nombre y teléfono de tu veterinario, y toca Llamar para marcar."
+    ],
+    [
+     "💉",
+     "Libro de vacunas — lista por ítem",
+     "Las listas por especie se crean automáticamente: perro 15 ítems (combinada DHPPL 1.ª–5.ª y refuerzo, coronavirus, tos de las perreras, influenza, rabia, prueba de anticuerpos, prueba y prevención de filaria) y gato 11 ítems (FVRCP 1.ª–3.ª y refuerzo, leucemia felina, rabia, prueba de anticuerpos, clamidia y PIF (opcional), desparasitación, control periódico). Las fechas se calculan desde el cumpleaños; toca el círculo para marcar (guarda la fecha de hoy y sugiere la siguiente)."
+    ],
+    [
+     "💊",
+     "Horarios de medicación y cuidados",
+     "Preajustes para pastilla del corazón, pulgas y garrapatas, desparasitante, receta, suplemento, cepillado de dientes, baño, uñas, peluquería y paseos, además de ítems propios. Frecuencias: diaria, semanal, mensual (ajustada al fin de mes) o cada N días. Marca la lista de Hoy en Inicio con un toque y la próxima fecha se calcula sola."
+    ],
+    [
+     "📈",
+     "Tendencia de peso — gráfica de líneas",
+     "Registra el peso en kg y mira una gráfica de líneas con el último peso, el cambio desde la vez anterior, el rango y una línea de peso objetivo."
+    ],
+    [
+     "🏥",
+     "Síntomas y visitas con gastos veterinarios",
+     "Usa 9 etiquetas de síntoma (vómito, diarrea, poco apetito, tos, piel, oído, ojo, control, otro) con nota, clínica y gasto. Mira el gasto de este mes, el total, una gráfica de barras de 6 meses y los totales mensuales, y toca un registro para editar o borrar."
+    ]
+   ],
+   "tips": [
+    "Empieza registrando a tu mascota con su cumpleaños, raza y veterinario; la lista de vacunas de su especie se crea sola.",
+    "Marca medicinas y cuidados desde la lista de Hoy con un toque, y anota también el peso, las visitas y los gastos veterinarios."
+   ],
+   "diffs": [
+    "Listas de vacunas por especie (perro 15, gato 11, etc.) creadas automáticamente, con alarmas exactas a 7 días, 1 día y el mismo día 9:00.",
+    "Horarios de medicación y cuidados, gráfica de peso, síntomas y visitas con gastos veterinarios, todo en un pasaporte.",
+    "Sin registro ni inicio de sesión; registros y fotos quedan solo en tu dispositivo. La foto se elige con el selector del sistema de Android y solo se copia esa imagen, sin permisos de galería."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipo de app es Registro de Mascotas?",
+     "Es un diario gratis de salud para tu perro o gato que guarda vacunas, horarios de medicación y cuidados, peso, registros de síntomas y visitas, y gastos veterinarios en un pasaporte de salud digital. Sin registro ni inicio de sesión, y cada registro y foto queda en tu dispositivo."
+    ],
+    [
+     "¿Qué incluye la lista de vacunas?",
+     "Listas automáticas por especie: perro 15 ítems y gato 11 ítems. Conejo, ave, hámster y otros empiezan con 2 ítems y puedes añadir ítems propios. Cada ítem guarda fecha prevista, fecha de vacunación, próxima fecha, clínica, lote y nota, con progreso e insignia D-Day."
+    ],
+    [
+     "¿Cuándo suenan las alarmas de vacunas?",
+     "Alarmas exactas a los 7 días antes, 1 día antes y a las 9:00 del día previsto. Al activar las notificaciones, la app explica el permiso y el ajuste Alarmas y recordatorios de Android, y el aviso desaparece al permitirlo. Los horarios de medicación y cuidados suenan a la hora que elijas."
+    ],
+    [
+     "¿Puedo registrar más de una mascota?",
+     "Sí. Añade varias mascotas como perro, gato, conejo, ave, hámster u otra y cambia deslizando la tarjeta de pasaporte en Inicio. La última diapositiva, Añadir mascota, permite registrar otra."
+    ],
+    [
+     "¿Necesito permiso de galería para añadir una foto?",
+     "No. Al tocar Elegir foto se abre el selector de fotos del sistema de Android; solo esa foto se copia en la app y se usa como avatar. Nunca se piden permisos de galería, multimedia, almacenamiento ni cámara, y también puedes usar uno de los 8 avatares ilustrados."
+    ]
+   ],
+   "seoTitle": "Registro de Mascotas — pasaporte de salud con vacunas, medicinas y peso | Studio Bomi",
+   "seoDesc": "Vacunas, medicinas y cuidados, peso y gastos veterinarios en un pasaporte de salud digital. Foto de avatar, 8 avatares ilustrados y alarmas exactas D-7 · D-1 · D-Day. Los registros quedan solo en tu dispositivo.",
+   "keywords": [
+    "Registro de Mascotas",
+    "pasaporte de salud",
+    "vacunas perro",
+    "vacunas gato",
+    "recordatorio de medicación",
+    "peso perro",
+    "peso gato",
+    "gastos veterinarios",
+    "historial de salud",
+    "calendario de vacunación cachorro",
+    "diario de salud",
+    "pasaporte mascota",
+    "Daily Pet Log",
+    "pet health passport",
+    "com.triplej.dailypet"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

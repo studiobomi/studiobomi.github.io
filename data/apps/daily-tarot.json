@@ -1,0 +1,439 @@
+{
+ "id": "daily-tarot",
+ "slug": "daily-tarot",
+ "package": "com.triplej.dailytarot",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailytarot",
+ "status": "review",
+ "isPublished": false,
+ "minAge": 13,
+ "schemaCategory": "EntertainmentApplication",
+ "colors": [
+  "#3A3880",
+  "#D4AD55"
+ ],
+ "icon": "assets/apps/daily-tarot-icon.png",
+ "og": "assets/og/daily-tarot-{loc}.png",
+ "privacy": "daily-tarot-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-tarot/{loc}/01.webp",
+  "assets/shots/daily-tarot/{loc}/02.webp",
+  "assets/shots/daily-tarot/{loc}/03.webp",
+  "assets/shots/daily-tarot/{loc}/04.webp"
+ ],
+ "categories": [
+  "daily"
+ ],
+ "popular": false,
+ "recommended": false,
+ "featured": false,
+ "related": [
+  "daily-diary",
+  "daily-greetings",
+  "daily-health",
+  "daily-quest"
+ ],
+ "releaseDate": "2026-12-21",
+ "version": "1.0.3",
+ "updatedAt": "2026-12-21",
+ "order": [
+  0,
+  1,
+  2,
+  4,
+  5
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루타로",
+   "altName": "Daily Tarot & Fortune",
+   "sub": "오늘의 타로 · 타로 배열 · 12띠·별자리 운세",
+   "tagline": "매일 한 장 오늘의 타로, 78장 풀덱과 5가지 배열, 12띠·별자리 운세",
+   "short": "매일 한 장 오늘의 타로와 5가지 배열, 12띠·12별자리 오늘의 운세, 타로 일지와 78장 도감. 모든 기록은 기기 안에만 저장됩니다.",
+   "lead": "메이저·마이너 아르카나 정통 78장 타로로 매일 한 장 오늘의 카드를 뽑고, 3카드 스프레드부터 켈틱 크로스까지 5가지 배열로 깊이 읽어 보세요. 12띠·12별자리 오늘의 운세와 아침 운세 알림, 한줄 메모를 남기는 타로 일지와 156칸 수집 도감까지 — 회원가입 없이 무료로 즐기는 타로·운세 앱입니다.",
+   "chips": [
+    "정통 78장 풀덱",
+    "타로 배열 5종",
+    "12띠·12별자리 운세"
+   ],
+   "problem": "하루를 시작할 때 잠시 멈춰 오늘의 마음을 돌아보고 싶을 때가 있습니다. 하루타로는 매일 한 장의 타로 카드와 12띠·12별자리 오늘의 운세, 5가지 배열, 타로 일지를 한곳에 모아 부담 없이 자기 성찰을 시작할 수 있게 합니다.",
+   "forWhom": [
+    "매일 한 장의 타로 카드로 오늘의 마음을 점검하고 싶은 분",
+    "3카드 스프레드·켈틱 크로스처럼 다양한 배열로 깊이 있는 풀이를 원하는 분",
+    "12띠·12별자리 운세와 타로 일지, 78장 도감을 한 앱에서 즐기고 싶은 분"
+   ],
+   "features": [
+    [
+     "🃏",
+     "정통 78장 풀덱 — 오늘의 카드",
+     "메이저 아르카나 22장과 마이너 아르카나 56장(완드·컵·소드·펜타클)까지 정통 78장 전체를 수록했습니다. 하루에 한 장, 날짜로 정해지는 오늘의 카드는 같은 날에는 언제 열어도 같고 자정이 지나면 새 카드로 바뀝니다."
+    ],
+    [
+     "🔄",
+     "정방향·역방향 해석과 4분야 조언",
+     "카드마다 한국어·English 이름, 정방향·역방향 핵심 의미, 오늘의 한마디를 담았습니다. 역방향 카드는 실제로 180° 뒤집어 보여 주고, 연애·금전·직장·건강 4분야 조언을 함께 읽습니다."
+    ],
+    [
+     "🔮",
+     "타로 배열 5종",
+     "오늘의 카드(원카드)에 더해 3카드 스프레드(6가지 주제), 양자택일(5장), 연애 속마음(5장), 켈틱 크로스(10장)까지 자리별 풀이와 방향 균형·종합 결론을 보여 줍니다."
+    ],
+    [
+     "🌙",
+     "12띠 · 12별자리 오늘의 운세",
+     "12띠(쥐~돼지)와 12별자리(양자리~물고기자리)를 골라 총운·애정·재물·건강 별점과 분야별 조언, 한줄 총평, 행운의 색·숫자·아이템을 확인합니다. 매일 06:00·07:00·08:00·09:00 중 고른 시각에 아침 운세 알림을 받을 수 있습니다."
+    ],
+    [
+     "📖",
+     "타로 일지 · 78장 수집 도감",
+     "달력으로 날짜별·월별 기록을 한눈에 보고, 기록마다 한줄 메모(최대 200자)를 남깁니다. 78장 × 정방향·역방향 156칸 도감은 카드를 뽑을 때마다 채워집니다."
+    ]
+   ],
+   "tips": [
+    "오늘의 카드를 뽑아 의미를 읽어 보고, 궁금한 분야가 있으면 3카드 스프레드나 켈틱 크로스로 더 깊이 읽어 보세요.",
+    "12띠·12별자리에서 오늘의 운세를 확인하고 타로 일지에 한줄 메모를 남기면, 캘린더에서 지난 기록을 다시 볼 수 있어요."
+   ],
+   "diffs": [
+    "메이저 22장·마이너 56장, 정통 78장 풀덱을 수록했어요.",
+    "3카드 스프레드부터 켈틱 크로스까지 5가지 배열과 12띠·12별자리 오늘의 운세, 아침 운세 알림을 갖췄어요.",
+    "회원가입·로그인 없이 일지·메모·운세 설정이 기기 안에만 저장돼요. 점괴 내용은 오락과 자기 성찰을 위한 것입니다."
+   ],
+   "faqs": [
+    [
+     "타로 풀이와 운세는 얼마나 정확한가요?",
+     "하루타로의 타로 풀이와 운세는 오락과 자기 성찰을 위한 내용이며, 미래를 확정적으로 예언하거나 사실을 보증하지 않습니다. 카드의 의미와 운세 문구는 날짜·선택한 띠·별자리를 바탕으로 정해진 참고 문장이라 실제 상황과 다를 수 있습니다."
+    ],
+    [
+     "의학·법률·재무 상담을 대신하나요?",
+     "아니요. 하루타로는 의학·법률·재무(투자) 등 전문적인 조언을 대신하지 않습니다. 중요한 결정은 해당 분야의 전문가와 상의하거나 스스로의 판단으로 해 주세요. 마음이 힘들거나 위험한 상황이라면 전문 상담 기관이나 응급 서비스에 연락해 주세요."
+    ],
+    [
+     "오늘의 카드는 어떻게 정해지나요?",
+     "하루에 한 장, 날짜로 정해지는 카드라 같은 날에는 언제 열어도 같은 카드가 나오고 자정이 지나면 새 카드로 바뀝니다. 3카드 스프레드·양자택일·연애 속마음·켈틱 크로스 배열은 카드를 섞어 새로 뽑습니다."
+    ],
+    [
+     "아침 운세 알림은 어떻게 받나요?",
+     "12띠·12별자리 운세 화면에서 매일 06:00·07:00·08:00·09:00 중 원하는 시각을 고르면 그 시각에 로컬 알림으로 알려 줍니다. 알림 권한과 Android의 '알람 및 리마인더' 설정은 알림을 켤 때 안내합니다."
+    ],
+    [
+     "뽑은 카드와 메모는 어디에 저장되나요?",
+     "타로 일지·메모·수집 도감·운세와 알림 설정은 모두 기기 안에만 저장되며 외부 서버로 전송되지 않습니다. 더 보기 → 일지 초기화 또는 앱을 지우면 언제든 지울 수 있습니다."
+    ]
+   ],
+   "seoTitle": "하루타로 — 오늘의 타로·78장 풀덱·띠별 별자리 운세 | Studio Bomi",
+   "seoDesc": "매일 한 장 오늘의 타로와 3카드·켈틱 크로스 등 타로 배열 5종, 12띠·12별자리 오늘의 운세, 타로 일지와 78장 도감. 기록은 기기 안에만 저장되는 무료 타로·운세 앱.",
+   "keywords": [
+    "하루타로",
+    "오늘의 타로",
+    "타로 카드",
+    "타로 운세",
+    "데일리 타로",
+    "오늘의 운세",
+    "띠별 운세",
+    "별자리 운세",
+    "12띠",
+    "3카드 스프레드",
+    "켈틱 크로스",
+    "타로 일지",
+    "타로 도감",
+    "타로 앱",
+    "Daily Tarot",
+    "com.triplej.dailytarot"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Tarot & Fortune",
+   "altName": "하루타로",
+   "sub": "Daily Tarot · Tarot Spreads · Zodiac Fortune",
+   "tagline": "A tarot card a day, a full 78-card deck, 5 spreads, and zodiac fortune",
+   "short": "Draw a tarot card of the day, read 5 spreads, check today's fortune for 12 zodiac animals and 12 constellations, and keep a tarot journal and 156-slot collection. Everything stays on your device.",
+   "lead": "Draw one tarot card of the day from a complete 78-card deck, then go deeper with five ways to read — from the three-card spread to the Celtic Cross. Check today's fortune for your zodiac animal or constellation with a morning fortune alarm, jot one-line memos in your tarot journal, and collect all 78 cards upright and reversed — a free tarot and fortune app with no sign-up.",
+   "chips": [
+    "Full 78-card deck",
+    "5 tarot spreads",
+    "Zodiac & constellation fortune"
+   ],
+   "problem": "At the start of a day it helps to pause for a moment and check in with how you feel. Daily Tarot & Fortune brings together one tarot card a day, today's fortune for 12 zodiac animals and 12 constellations, 5 spreads, and a tarot journal so self-reflection takes no setup.",
+   "forWhom": [
+    "Anyone who wants to check in with one tarot card of the day each morning",
+    "Fans of deeper readings with spreads like the Three-Card Spread and Celtic Cross",
+    "Anyone who wants zodiac fortune, a tarot journal, and the 78-card collection in one app"
+   ],
+   "features": [
+    [
+     "🃏",
+     "Full 78-card deck — card of the day",
+     "Includes all 22 Major Arcana and 56 Minor Arcana (Wands, Cups, Swords, Pentacles). One card a day is chosen by date — the same card all day, and a new one after midnight."
+    ],
+    [
+     "🔄",
+     "Upright & reversed readings, advice in 4 areas",
+     "Each card has its Korean and English name, core meaning upright and reversed, and a message of the day. Reversed cards are shown rotated 180° with the matching reading, plus advice for love, money, work and health."
+    ],
+    [
+     "🔮",
+     "5 tarot spreads",
+     "Beyond the Card of the Day: Three-Card Spread (6 themes), Either/Or (5 cards), Heart to Heart (5 cards), and Celtic Cross (10 cards) — each with position readings, an energy balance and an overall conclusion."
+    ],
+    [
+     "🌙",
+     "Today's fortune — 12 zodiac animals & 12 constellations",
+     "Pick from 12 zodiac animals or 12 constellations to see overall, love, money and health star ratings, advice for each area, a one-line headline, and your lucky color, number and item. Get a morning fortune alarm at 06:00, 07:00, 08:00 or 09:00."
+    ],
+    [
+     "📖",
+     "Tarot journal & 156-slot collection",
+     "Browse daily and monthly history on a calendar and add a one-line memo (up to 200 characters) to each reading. The 78 cards × upright/reversed 156-slot collection fills in as you draw."
+    ]
+   ],
+   "tips": [
+    "Draw the card of the day and read its meaning; if a topic is on your mind, go deeper with the Three-Card Spread or the Celtic Cross.",
+    "Check today's fortune for your zodiac animal or constellation and leave a one-line memo in the tarot journal — you can look back on it in the calendar."
+   ],
+   "diffs": [
+    "A complete 78-card deck — 22 Major Arcana and 56 Minor Arcana.",
+    "5 spreads from the Three-Card Spread to the Celtic Cross, plus today's fortune for 12 zodiac animals and 12 constellations and a morning fortune alarm.",
+    "No sign-up or login; journal, memos, and fortune settings stay on your device only. Readings and fortunes are for entertainment and self-reflection."
+   ],
+   "faqs": [
+    [
+     "How accurate are the tarot readings and fortunes?",
+     "Tarot readings and fortunes in Daily Tarot & Fortune are for entertainment and self-reflection. They do not predict the future with certainty. Card meanings and fortune texts are fixed reference passages chosen by date, zodiac animal and constellation, and may not match your actual situation."
+    ],
+    [
+     "Does it replace medical, legal or financial advice?",
+     "No. Nothing here is a substitute for professional medical, legal or financial advice. For important decisions, consult a qualified professional or rely on your own judgement. If you are struggling or in danger, please contact a professional counselling service or emergency services."
+    ],
+    [
+     "How is the card of the day chosen?",
+     "One card a day is chosen by date, so you see the same card whenever you open the app that day, and a new card after midnight. The Three-Card Spread, Either/Or, Heart to Heart and Celtic Cross spreads are drawn fresh by shuffling."
+    ],
+    [
+     "How does the morning fortune alarm work?",
+     "On the 12 zodiac animals / 12 constellations fortune screen, choose 06:00, 07:00, 08:00 or 09:00 and a local notification arrives at that exact hour every day. Notification permission and Android's Alarms & reminders setting are explained when you turn the alarm on."
+    ],
+    [
+     "Where are my cards and memos stored?",
+     "Tarot journal, memos, collection, fortune and alarm settings are all stored only on your device and are never sent to a server. You can delete them any time in More → Reset journal or by uninstalling the app."
+    ]
+   ],
+   "seoTitle": "Daily Tarot & Fortune — Daily Tarot, 78-Card Deck & Zodiac Fortune | Studio Bomi",
+   "seoDesc": "Draw a tarot card of the day, try 5 spreads like the Three-Card Spread and Celtic Cross, check 12 zodiac animals & 12 constellations fortune, and keep a tarot journal and 78-card collection. Free, records stay on your device.",
+   "keywords": [
+    "Daily Tarot",
+    "tarot card of the day",
+    "tarot reading",
+    "tarot spreads",
+    "three card spread",
+    "celtic cross",
+    "zodiac fortune",
+    "horoscope",
+    "tarot journal",
+    "tarot deck",
+    "Daily Tarot & Fortune",
+    "com.triplej.dailytarot"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハルタロット",
+   "altName": "Daily Tarot & Fortune",
+   "sub": "今日のタロット・タロットスプレッド・干支・星座占い",
+   "tagline": "毎日1枚の今日のタロット、78枚フルデッキと5種のスプレッド、干支・星座占い",
+   "short": "毎日1枚の今日のタロットと5種のスプレッド、12干支・12星座の今日の運勢、タロット日記と78枚図鑑。すべての記録は端末内にのみ保存されます。",
+   "lead": "大アルカナ・小アルカナの正統な78枚タロットで毎日1枚の今日のカードを引き、3枚スプレッドからケルト十字まで5種のスプレッドで深く読んでみましょう。12干支・12星座の今日の運勢と朝の運勢リマインダー、一言メモを残すタロット日記、156枠の収集図鑑まで。会員登録なしで無料で楽しめるタロット・占いアプリです。",
+   "chips": [
+    "正統78枚フルデッキ",
+    "タロットスプレッド5種",
+    "干支・星座占い"
+   ],
+   "problem": "毎日の始まりに、今日の自分の気持ちを少し立ち止まって見つめたいときがあります。ハルタロットは、毎日1枚のタロットカードと12干支・12星座の今日の運勢、5種のスプレッド、タロット日記をひとつにまとめ、気軽に自己対話を始められるようにしました。",
+   "forWhom": [
+    "毎日1枚のタロットカードで今日の気持ちを点検したい方",
+    "3枚スプレッドやケルト十字など、多彩なスプレッドで深く読みたい方",
+    "12干支・12星座の運勢、タロット日記、78枚図鑑をひとつのアプリで楽しみたい方"
+   ],
+   "features": [
+    [
+     "🃏",
+     "正統78枚フルデッキ — 今日のカード",
+     "大アルカナ22枚と小アルカナ56枚（ワンド・カップ・ソード・ペンタクル）を収録。今日のカードは日付で決まり、一日中同じカード、深夜0時を過ぎると新しいカードになります。"
+    ],
+    [
+     "🔄",
+     "正位置・逆位置の読みと4分野のアドバイス",
+     "カードごとに韓国語・英語の名前、正位置と逆位置の核心的な意味、今日のメッセージを収録。逆位置は180度回転して表示し、恋愛・お金・仕事・健康のアドバイスも添えます。"
+    ],
+    [
+     "🔮",
+     "5種のタロットスプレッド",
+     "今日のカードのほかに、3枚スプレッド（6テーマ）、二者択一（5枚）、ハート・トゥ・ハート（5枚）、ケルト十字（10枚）。各位置の読み、エネルギーバランス、総合的な結論を表示します。"
+    ],
+    [
+     "🌙",
+     "今日の運勢 — 12干支・12星座",
+     "12干支または12星座を選ぶと、総合・恋愛・お金・健康の星の評価、各分野のアドバイス、一行見出し、ラッキーカラー・数字・アイテムを表示。朝6・7・8・9時に運勢リマインダーが届きます。"
+    ],
+    [
+     "📖",
+     "タロット日記と156枠のコレクション",
+     "カレンダーで毎日・毎月の履歴を見て、読みごとに一言メモ（最大200文字）を追加できます。78枚×正位置/逆位置の156枠コレクションは引くたびに埋まっていきます。"
+    ]
+   ],
+   "tips": [
+    "今日のカードを引いて意味を読み、気になる分野があれば3枚スプレッドやケルト十字で深く読んでみましょう。",
+    "12干支・12星座から自分の運勢を確認し、一言メモを日記に残しておくと、あとからカレンダーで振り返れます。"
+   ],
+   "diffs": [
+    "大アルカナ22枚・小アルカナ56枚の正統78枚フルデッキを収録しています。",
+    "3枚スプレッドからケルト十字まで5種のスプレッドと、12干支・12星座の今日の運勢・朝のリマインダーを備えています。",
+    "会員登録・ログインなしで、日記・メモ・運勢設定は端末内にのみ保存されます。占い結果は娯楽と自己省察のためのものです。"
+   ],
+   "faqs": [
+    [
+     "タロットの結果や運勢はどのくらい当たりますか？",
+     "ハルタロットのタロットの読みと運勢は、娯楽と自己省察のためのものです。未来を確実に予言するものではありません。カードの意味と運勢の文章は日付・干支・星座で選ばれる固定の参考文で、実際の状況と一致しないことがあります。"
+    ],
+    [
+     "医療・法律・金銭のアドバイスの代わりになりますか？",
+     "いいえ。専門家による医療・法律・金銭のアドバイスの代わりにはなりません。大事な判断は資格ある専門家に相談するか、ご自身で判断してください。"
+    ],
+    [
+     "今日のカードはどのように決まりますか？",
+     "日付で1日1枚が決まり、その日はいつ開いても同じカードで、深夜0時を過ぎると新しいカードになります。3枚スプレッド・二者択一・ハート・トゥ・ハート・ケルト十字はシャッフルして新しく引きます。"
+    ],
+    [
+     "朝の運勢リマインダーはどう動きますか？",
+     "12干支・12星座の運勢画面で6:00・7:00・8:00・9:00のいずれかを選ぶと、毎日その時刻にローカル通知が届きます。リマインダーをオンにすると、通知の許可とAndroidのアラームとリマインダーの設定を案内します。"
+    ],
+    [
+     "カードやメモはどこに保存されますか？",
+     "タロット日記、メモ、コレクション、運勢、リマインダー設定はすべて端末内にのみ保存され、サーバーには送信されません。"
+    ]
+   ],
+   "seoTitle": "ハルタロット — 今日のタロット・78枚フルデッキ・干支と星座の運勢 | Studio Bomi",
+   "seoDesc": "毎日1枚の今日のタロットと3枚スプレッド・ケルト十字など5種のスプレッド、12干支・12星座の今日の運勢、タロット日記と78枚図鑑。記録は端末内にのみ保存される無料タロット・占いアプリ。",
+   "keywords": [
+    "ハルタロット",
+    "今日のタロット",
+    "タロットカード",
+    "タロット占い",
+    "デイリータロット",
+    "今日の運勢",
+    "干支 運勢",
+    "星座占い",
+    "12星座",
+    "3枚スプレッド",
+    "ケルト十字",
+    "タロット日記",
+    "タロット図鑑",
+    "Daily Tarot",
+    "com.triplej.dailytarot"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Tarot Diario",
+   "altName": "Daily Tarot & Fortune",
+   "sub": "Tarot del día · Tiradas de tarot · Fortuna zodiacal",
+   "tagline": "Una carta de tarot al día, baraja completa de 78 cartas, 5 tiradas y fortuna zodiacal",
+   "short": "Saca tu carta de tarot del día, prueba 5 tiradas, consulta la fortuna de hoy para los 12 animales zodiacales y las 12 constelaciones, y guarda un diario de tarot y una colección de 156 casillas. Todo queda en tu dispositivo.",
+   "lead": "Saca una carta de tarot del día de una baraja completa de 78 cartas y profundiza con cinco formas de leer, desde la tirada de tres cartas hasta la Cruz Celta. Consulta tu fortuna de hoy por animal zodiacal o constelación con una alarma matinal, anota memos de una línea en tu diario de tarot y colecciona las 78 cartas al derecho y al revés: una app de tarot y fortuna gratis y sin registro.",
+   "chips": [
+    "Baraja completa de 78 cartas",
+    "5 tiradas de tarot",
+    "Fortuna zodiacal y por constelación"
+   ],
+   "problem": "Al empezar el día apetece detenerse un momento y revisar cómo te sientes. Tarot Diario reúne una carta de tarot al día, la fortuna de 12 animales zodiacales y 12 constelaciones, 5 tiradas y un diario de tarot para empezar con calma una conversación contigo.",
+   "forWhom": [
+    "Quien quiere revisar su ánimo cada mañana con una carta de tarot",
+    "Quien prefiere lecturas más profundas con tiradas como tres cartas o la Cruz Celta",
+    "Quien quiere fortuna zodiacal, diario de tarot y colección de 78 cartas en una sola app"
+   ],
+   "features": [
+    [
+     "🃏",
+     "Baraja completa de 78 cartas — carta del día",
+     "Incluye los 22 arcanos mayores y los 56 arcanos menores (bastos, copas, espadas y oros). La carta del día se elige por fecha: la misma durante todo el día y una nueva después de medianoche."
+    ],
+    [
+     "🔄",
+     "Lecturas al derecho y al revés, consejo en 4 áreas",
+     "Cada carta tiene su nombre en coreano e inglés, su significado al derecho y al revés y un mensaje del día. Las cartas invertidas se muestran giradas 180° con su lectura y consejos para amor, dinero, trabajo y salud."
+    ],
+    [
+     "🔮",
+     "5 tiradas de tarot",
+     "Además de la carta del día: tirada de tres cartas (6 temas), Esto o aquello (5 cartas), Corazón a corazón (5 cartas) y Cruz Celta (10 cartas), con lectura de cada posición, equilibrio de energía y conclusión general."
+    ],
+    [
+     "🌙",
+     "Fortuna de hoy — 12 animales zodiacales y 12 constelaciones",
+     "Elige entre 12 animales zodiacales o 12 constelaciones para ver estrellas en general, amor, dinero y salud, consejos por área, un titular de una línea y tu color, número y objeto de la suerte. Recibe una alarma matinal a las 06:00, 07:00, 08:00 o 09:00."
+    ],
+    [
+     "📖",
+     "Diario de tarot y colección de 156 casillas",
+     "Revisa el historial diario y mensual en un calendario y añade un memo de una línea (hasta 200 caracteres) a cada lectura. La colección de 78 cartas × derecho/revés (156 casillas) se completa a medida que sacas cartas."
+    ]
+   ],
+   "tips": [
+    "Saca la carta de hoy y lee su significado; si algún área te interesa, profundiza con la tirada de tres cartas o la Cruz Celta.",
+    "Consulta tu fortuna entre los 12 animales zodiacales o 12 constelaciones y anota un memo en el diario para revisarlo después en el calendario."
+   ],
+   "diffs": [
+    "Baraja completa de 78 cartas: 22 arcanos mayores y 56 menores.",
+    "5 tiradas —de la de tres cartas a la Cruz Celta—, fortuna de 12 animales zodiacales y 12 constelaciones y alarma matinal.",
+    "Sin registro ni inicio de sesión; el diario, los memos y los ajustes se guardan solo en tu dispositivo. Las lecturas y la fortuna son para entretenimiento y reflexión personal."
+   ],
+   "faqs": [
+    [
+     "¿Qué tan exactas son las lecturas y la fortuna?",
+     "Las lecturas de tarot y la fortuna de Tarot Diario son para entretenimiento y reflexión personal. No predicen el futuro con certeza. Los significados y los textos de fortuna son pasajes de referencia fijos elegidos por fecha, animal zodiacal y constelación, y pueden no coincidir con tu situación real."
+    ],
+    [
+     "¿Sustituye el consejo médico, legal o financiero?",
+     "No. Nada de aquí sustituye el consejo de un profesional médico, legal o financiero. Para decisiones importantes, consulta a un profesional cualificado o confía en tu propio criterio."
+    ],
+    [
+     "¿Cómo se elige la carta del día?",
+     "Se elige una carta por fecha: verás la misma durante todo el día y una nueva después de medianoche. Las tiradas de tres cartas, Esto o aquello, Corazón a corazón y Cruz Celta se sacan al azar al barajar."
+    ],
+    [
+     "¿Cómo funciona la alarma matinal de fortuna?",
+     "En la pantalla de fortuna de 12 animales zodiacales / 12 constelaciones, elige 06:00, 07:00, 08:00 o 09:00 y recibirás una notificación local a esa hora todos los días. Al activar la alarma se explican el permiso de notificaciones y el ajuste Alarmas y recordatorios de Android."
+    ],
+    [
+     "¿Dónde se guardan mis cartas y memos?",
+     "El diario de tarot, los memos, la colección, la fortuna y los ajustes de alarma se guardan solo en tu dispositivo y nunca se envían a un servidor."
+    ]
+   ],
+   "seoTitle": "Tarot Diario — tarot del día, baraja de 78 cartas y fortuna zodiacal | Studio Bomi",
+   "seoDesc": "Saca tu carta de tarot del día, prueba 5 tiradas como la de tres cartas y la Cruz Celta, consulta la fortuna de 12 animales zodiacales y 12 constelaciones y guarda un diario de tarot y una colección de 78 cartas. Gratis; los datos quedan en tu dispositivo.",
+   "keywords": [
+    "Tarot Diario",
+    "tarot del día",
+    "carta de tarot",
+    "lectura de tarot",
+    "tiradas de tarot",
+    "tirada de tres cartas",
+    "Cruz Celta",
+    "horóscopo",
+    "fortuna zodiacal",
+    "diario de tarot",
+    "baraja de tarot",
+    "Daily Tarot",
+    "com.triplej.dailytarot"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

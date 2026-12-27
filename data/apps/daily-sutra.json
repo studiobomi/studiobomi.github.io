@@ -1,0 +1,438 @@
+{
+ "id": "daily-sutra",
+ "slug": "daily-sutra",
+ "package": "com.triplej.dailysutra",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailysutra",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "LifestyleApplication",
+ "colors": [
+  "#2F6A60",
+  "#C07A85"
+ ],
+ "icon": "assets/apps/daily-sutra-icon.png",
+ "og": "assets/og/daily-sutra-{loc}.png",
+ "privacy": "daily-sutra-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-sutra/{loc}/01.webp",
+  "assets/shots/daily-sutra/{loc}/02.webp",
+  "assets/shots/daily-sutra/{loc}/03.webp",
+  "assets/shots/daily-sutra/{loc}/04.webp"
+ ],
+ "categories": [
+  "faith"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-sutra-copy",
+  "daily-prayer",
+  "daily-hymn",
+  "bible-companion"
+ ],
+ "releaseDate": "2026-12-18",
+ "version": "1.0.3",
+ "updatedAt": "2026-12-25",
+ "order": [
+  0,
+  1,
+  3,
+  4,
+  5
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루불경",
+   "altName": "Daily Sutra",
+   "sub": "오늘의 법문 · 전통 경전 · 수행",
+   "tagline": "365일 오늘의 법문과 전통 경전 30종, 매일의 수행",
+   "short": "365일 오늘의 법문과 전통 경전 30종(216절)을 독경·목탁과 함께. 108 염주·108배, 명상 타이머, 불교 퀴즈 122문제.",
+   "lead": "365일 오늘의 법문과 전통 경전 30종(216절)을 독경과 목탁 소리와 함께 듣고, 108 염주·108배 카운터와 명상 타이머로 매일의 수행을 기록하는 불교 수행 앱입니다. 한국어를 비롯한 6개 언어를 지원합니다.",
+   "chips": [
+    "365일 법문",
+    "경전 30종",
+    "6개 언어"
+   ],
+   "problem": "매일 짧게라도 법문과 경전을 가까이하고 싶어도 무엇부터 시작할지 막막하고, 108배·염주·명상 같은 수행은 기록이 이어지지 않기 쉽습니다. 하루불경은 365일 오늘의 법문, 전통 경전 30종, 독경과 목탁 소리, 108 염주·108배 카운터, 명상 타이머를 한곳에 모아 매일의 수행을 꾸준히 이어 가게 돕습니다.",
+   "forWhom": [
+    "매일 짧게라도 법문과 경전을 가까이하고 싶은 분",
+    "108배·염주·명상 타이머로 수행을 꾸준히 기록하고 싶은 분",
+    "경전을 눈과 귀로 함께 듣고 싶은 분"
+   ],
+   "features": [
+    [
+     "📿",
+     "365일 오늘의 법문",
+     "하루 한 편의 오늘의 법문과 마음챙김 글로 하루를 엽니다."
+    ],
+    [
+     "📜",
+     "전통 경전 30종 · 216절",
+     "반야심경·천수경·금강경 게송·자애경 등 전통 경전 30종을 구절별 북마크와 함께 수록했습니다."
+    ],
+    [
+     "🎧",
+     "남성 TTS 독경과 목탁",
+     "구절 단위로 독경을 듣고 일시정지·이어듣기를 하며, 목탁 소리를 켜고 끌 수 있습니다. 명상 타이머에는 사찰 풍경소리와 목탁 소리가 함께합니다."
+    ],
+    [
+     "🙏",
+     "108 염주 · 108배 카운터",
+     "탭으로 횟수를 세고 합장 이펙트로 완료를 축하합니다. 수행 일지도 함께 남깁니다."
+    ],
+    [
+     "🪷",
+     "불교 퀴즈 122문제",
+     "보기 순서가 매번 섞이는 불교 상식 퀴즈로 배운 내용을 확인합니다."
+    ]
+   ],
+   "tips": [
+    "오늘의 법문을 읽고, 상황 필터에서 지금 마음에 맞는 경전을 골라 절마다 독경을 들어 보세요.",
+    "108 염주·108배 카운터로 수행을 세고, 명상 타이머에서 풍경소리와 목탁 소리를 켜 두고 하루를 정리해 보세요."
+   ],
+   "diffs": [
+    "365일 오늘의 법문과 전통 경전 30종(216절)을 독경과 목탁 소리와 함께 담았어요.",
+    "108 염주·108배 카운터, 명상 타이머, 불교 퀴즈 122문제까지 한 앱에서 오늘의 수행을 기록할 수 있어요.",
+    "한국어·English·日本語·繁體中文·ไทย·မြန်မာ 6개 언어를 지원하고, 수행 일지와 북마크는 기기 안에만 저장돼요."
+   ],
+   "faqs": [
+    [
+     "어떤 경전이 들어 있나요?",
+     "반야심경, 천수경, 금강경 게송, 자애경 등 전통 경전 30종 216절을 상황별로 묶어 수록했습니다."
+    ],
+    [
+     "독경 소리와 목탁 소리는 어떻게 듣나요?",
+     "구절을 선택해 TTS 독경을 듣거나 목탁 소리를 켜고 끌 수 있고, 일시정지와 이어듣기를 지원합니다. 명상 타이머에서는 사찰 풍경소리와 목탁 소리를 함께 들을 수 있습니다."
+    ],
+    [
+     "다른 언어로도 볼 수 있나요?",
+     "네. 한국어, 영어, 일본어, 번체중국어, 태국어, 미얀마어까지 6개 언어를 지원합니다."
+    ],
+    [
+     "108배는 어떻게 세나요?",
+     "108 염주·108배 카운터 화면에서 탭하며 횟수를 세고, 완료하면 합장 이펙트가 나타납니다."
+    ],
+    [
+     "수행 기록은 어디에 저장되나요?",
+     "수행 일지와 북마크, 설정은 기기 안에만 저장됩니다."
+    ]
+   ],
+   "seoTitle": "하루불경 — 365일 오늘의 법문·전통 경전 30종·108배 | Studio Bomi",
+   "seoDesc": "365일 오늘의 법문과 전통 경전 30종(216절)을 남성 TTS 독경·목탁과 함께. 108 염주·108배 카운터, 명상 타이머, 불교 퀴즈 122문제를 담은 수행 앱. 6개 언어 지원.",
+   "keywords": [
+    "하루불경",
+    "불경",
+    "불교 앱",
+    "오늘의 법문",
+    "반야심경",
+    "천수경",
+    "금강경",
+    "독경",
+    "목탁",
+    "명상 타이머",
+    "108배",
+    "108 염주",
+    "불교 퀴즈",
+    "Daily Sutra",
+    "com.triplej.dailysutra"
+   ],
+   "langsLabel": "한국어 · English · 日本語 · 繁體中文 · ไทย · မြန်မာ",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Sutra",
+   "altName": "하루불경",
+   "sub": "Today's Dharma · Traditional Scriptures · Practice",
+   "tagline": "365 days of daily Dharma and 30 traditional scriptures, a daily practice",
+   "short": "365 days of daily Dharma and 30 traditional scriptures (216 verses) with chanting and wooden fish sounds, plus a 108-bead/108-bow counter, meditation timer, and 122 Buddhist quizzes.",
+   "lead": "Listen to 365 days of daily Dharma and 30 traditional scriptures (216 verses) with chanting and wooden fish sounds, and record your daily practice with a 108-bead/108-bow counter and meditation timer. A Buddhist practice app available in 6 languages.",
+   "chips": [
+    "365 daily Dharmas",
+    "30 scriptures",
+    "6 languages"
+   ],
+   "problem": "It is hard to know where to start if you want to stay close to Dharma and scriptures every day, and practices like 108 bows, beads, and meditation are easy to drop. Daily Sutra brings together 365 daily Dharmas, 30 traditional scriptures, chanting and wooden fish sounds, a 108-bead/108-bow counter, and a meditation timer so your daily practice keeps going.",
+   "forWhom": [
+    "Anyone who wants to stay close to Dharma and scriptures every day",
+    "Anyone who wants to keep up 108 bows, beads, and meditation with a timer",
+    "Anyone who likes to read and listen to scriptures together"
+   ],
+   "features": [
+    [
+     "📿",
+     "365 days of daily Dharma",
+     "Start each day with one daily Dharma passage and a mindfulness reading."
+    ],
+    [
+     "📜",
+     "30 traditional scriptures · 216 verses",
+     "Includes 30 traditional scriptures — Heart Sutra, Thousand-Hand Sutra, Diamond Sutra verses, Metta Sutta, and more — with verse-by-verse bookmarks."
+    ],
+    [
+     "🎧",
+     "Male TTS chanting & wooden fish",
+     "Listen to chanting verse by verse with pause and resume, and turn the wooden fish sound on or off. The meditation timer includes temple bell and wooden fish sounds."
+    ],
+    [
+     "🙏",
+     "108 beads · 108 bows counter",
+     "Tap to count and celebrate completion with a palms-together effect. A practice journal is also kept."
+    ],
+    [
+     "🪷",
+     "122 Buddhist quizzes",
+     "Check what you've learned with quizzes whose answer choices are shuffled every time."
+    ]
+   ],
+   "tips": [
+    "Read today's Dharma, pick a scripture that fits your mood from the situation filters, and listen to the chanting verse by verse.",
+    "Count your practice with the 108-bead/108-bow counter, then close the day with the meditation timer and its temple bell and wooden fish sounds."
+   ],
+   "diffs": [
+    "365 days of daily Dharma and 30 traditional scriptures (216 verses), with chanting and wooden fish sounds.",
+    "A 108-bead/108-bow counter, meditation timer, and 122 Buddhist quizzes — everything for today's practice in one app.",
+    "Available in 6 languages — Korean, English, Japanese, Traditional Chinese, Thai, and Burmese — and practice journals and bookmarks stay only on your device."
+   ],
+   "faqs": [
+    [
+     "Which scriptures are included?",
+     "30 traditional scriptures with 216 verses — including the Heart Sutra, Thousand-Hand Sutra, Diamond Sutra verses, and Metta Sutta — grouped by situation."
+    ],
+    [
+     "How do I listen to chanting and the wooden fish?",
+     "Select a verse to hear TTS chanting, or turn the wooden fish sound on or off, with pause and resume. The meditation timer can play temple bell and wooden fish sounds."
+    ],
+    [
+     "Is the app available in other languages?",
+     "Yes. It supports 6 languages: Korean, English, Japanese, Traditional Chinese, Thai, and Burmese."
+    ],
+    [
+     "How do I count 108 bows?",
+     "Tap on the 108-bead / 108-bow counter screen to count, and a palms-together effect appears when you finish."
+    ],
+    [
+     "Where is my practice record stored?",
+     "Practice journals, bookmarks, and settings are stored only on your device."
+    ]
+   ],
+   "seoTitle": "Daily Sutra — Daily Dharma, 30 Traditional Scriptures & 108 Bows | Studio Bomi",
+   "seoDesc": "365 days of daily Dharma and 30 traditional scriptures (216 verses) with TTS chanting and wooden fish sounds. 108 beads & bows counter, meditation timer, 122 Buddhist quizzes. 6 languages.",
+   "keywords": [
+    "Daily Sutra",
+    "Buddhist app",
+    "Buddhism",
+    "daily dharma",
+    "Heart Sutra",
+    "traditional scriptures",
+    "Buddhist chanting",
+    "wooden fish",
+    "meditation timer",
+    "108 bows",
+    "108 beads",
+    "Buddhist quiz",
+    "com.triplej.dailysutra"
+   ],
+   "langsLabel": "Korean · English · Japanese · Traditional Chinese · Thai · Burmese",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "Daily Sutra 毎日の仏典",
+   "altName": "Daily Sutra",
+   "sub": "今日の法話・伝統経典・修行",
+   "tagline": "365日の今日の法話と伝統経典30部、毎日の修行",
+   "short": "365日の今日の法話と伝統経典30部（216節）を読経・木魚の音とともに。108念珠・108礼拝カウンター、瞑想タイマー、仏教クイズ122問。",
+   "lead": "365日の今日の法話と伝統経典30部（216節）を読経と木魚の音と一緒に聞き、108念珠・108礼拝カウンターと瞑想タイマーで毎日の修行を記録する仏教修行アプリです。韓国語を含む6言語に対応しています。",
+   "chips": [
+    "365日の法話",
+    "経典30部",
+    "6言語"
+   ],
+   "problem": "毎日ちょっとでも法話と経典にふれ、修行を続けたいのに、何から始めるか迷います。Daily Sutra 毎日の仏典は、365日の今日の法話、伝統経典30部、読経と木魚の音、108念珠・108礼拝カウンター、瞑想タイマーをひとつにまとめ、毎日の修行を無理なく記録できます。",
+   "forWhom": [
+    "毎日少しでも法話と経典にふれていたい方",
+    "108礼拝・念珠・瞑想タイマーで修行を記録したい方",
+    "経典を目と耳の両方で楽しみたい方"
+   ],
+   "features": [
+    [
+     "📿",
+     "365日の今日の法話",
+     "日付に合わせて毎日変わる法話と、マインドフルネスの一節で一日を始めます。"
+    ],
+    [
+     "📜",
+     "伝統経典30部・216節",
+     "般若心経、千手経、金剛経の偈、慈悲経など伝統経典30部を収録し、節ごとにしおりを付けられます。"
+    ],
+    [
+     "🎧",
+     "男性音声TTSの読経と木魚",
+     "節ごとに読経を聞き、一時停止・再開ができます。木魚の音はオン・オフでき、瞑想タイマーには寺の鐘と木魚の音があります。"
+    ],
+    [
+     "🙏",
+     "108念珠・108礼拝カウンター",
+     "タップで数え、終わると合掌の演出でお祝いします。修行ノートも記録できます。"
+    ],
+    [
+     "🪷",
+     "仏教クイズ122問",
+     "選択肢が毎回シャッフルされるクイズで、学んだことを確かめられます。"
+    ]
+   ],
+   "tips": [
+    "今日の法話を読み、気になる経典を選んで節ごとに読経を聞いてみましょう。",
+    "108念珠・108礼拝カウンターで数を数え、終わったら瞑想タイマーで寺の鐘と木魚の音を流しながら一日を整えましょう。"
+   ],
+   "diffs": [
+    "365日の今日の法話と伝統経典30部（216節）を、読経と木魚の音とともに収録しています。",
+    "108念珠・108礼拝カウンター、瞑想タイマー、仏教クイズ122問まで、毎日の修行をひとつのアプリで記録できます。",
+    "韓国語・English・日本語・繁體中文・ไทย・မြန်မာ の6言語に対応し、修行ノートやしおりは端末内にのみ保存されます。"
+   ],
+   "faqs": [
+    [
+     "どんな経典が収録されていますか？",
+     "般若心経、千手経、金剛経の偈、慈悲経など伝統経典30部・216節を、状況別に分類して収録しています。"
+    ],
+    [
+     "読経と木魚の音はどうやって聞けますか？",
+     "節を選ぶとTTSの読経が流れ、木魚の音はオン・オフできます。一時停止・再開も可能で、瞑想タイマーでは寺の鐘と木魚の音を鳴らせます。"
+    ],
+    [
+     "日本語にも対応していますか？",
+     "はい。韓国語・English・日本語・繁體中文・ไทย・မြန်မာ の6言語に対応しています。"
+    ],
+    [
+     "108礼拝はどうやって数えますか？",
+     "108念珠・108礼拝カウンターの画面をタップして数え、終わると合掌の演出が表示されます。"
+    ],
+    [
+     "修行の記録はどこに保存されますか？",
+     "修行ノート、しおり、設定はすべて端末内にのみ保存されます。"
+    ]
+   ],
+   "seoTitle": "Daily Sutra 毎日の仏典 — 365日の法話・伝統経典30部・108礼拝 | Studio Bomi",
+   "seoDesc": "365日の今日の法話と伝統経典30部（216節）を男性音声TTSの読経・木魚とともに。108念珠・108礼拝カウンター、瞑想タイマー、仏教クイズ122問を収録した修行アプリ。6言語対応。",
+   "keywords": [
+    "Daily Sutra",
+    "毎日の仏典",
+    "仏教アプリ",
+    "今日の法話",
+    "般若心経",
+    "千手経",
+    "金剛経",
+    "読経",
+    "木魚",
+    "瞑想タイマー",
+    "108礼拝",
+    "108念珠",
+    "仏教クイズ",
+    "com.triplej.dailysutra"
+   ],
+   "langsLabel": "韓国語 · English · 日本語 · 繁體中文 · ไทย · မြန်မာ",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Daily Sutra",
+   "altName": "Daily Sutra",
+   "sub": "Dharma del día · Sutras tradicionales · Práctica",
+   "tagline": "365 días de dharma diario y 30 sutras tradicionales, una práctica diaria",
+   "short": "365 días de dharma diario y 30 sutras tradicionales (216 versos) con cántico y sonido de madera, contador de 108 cuentas/108 reverencias, temporizador de meditación y 122 preguntas de budismo.",
+   "lead": "Escucha 365 días de dharma diario y 30 sutras tradicionales (216 versos) con cántico y sonido de madera y registra tu práctica diaria con el contador de 108 cuentas/108 reverencias y el temporizador de meditación. Una app de práctica budista disponible en 6 idiomas.",
+   "chips": [
+    "365 dharmas diarios",
+    "30 sutras",
+    "6 idiomas"
+   ],
+   "problem": "Quieres mantenerte cerca del dharma y los sutras cada día, pero cuesta saber por dónde empezar. Daily Sutra reúne en una sola app 365 dharmas diarios, 30 sutras tradicionales, cánticos con sonido de madera, el contador de 108 cuentas y reverencias y un temporizador de meditación.",
+   "forWhom": [
+    "Quien quiere estar cerca del dharma y los sutras cada día",
+    "Quien quiere mantener 108 reverencias, cuentas y meditación con temporizador",
+    "Quien disfruta leyendo y escuchando los sutras a la vez"
+   ],
+   "features": [
+    [
+     "📿",
+     "365 dharmas diarios",
+     "Empieza cada día con un pasaje de dharma y una lectura de atención plena."
+    ],
+    [
+     "📜",
+     "30 sutras tradicionales · 216 versos",
+     "Incluye 30 sutras —Sutra del Corazón, Sutra de las Mil Manos, versos del Sutra del Diamante, Metta Sutta y más— con marcadores por verso."
+    ],
+    [
+     "🎧",
+     "Cántico TTS masculino y sonido de madera",
+     "Escucha el cántico verso a verso con pausa y reanudación y activa o desactiva el sonido de madera. El temporizador de meditación incluye campana y sonido de madera."
+    ],
+    [
+     "🙏",
+     "Contador de 108 cuentas · 108 reverencias",
+     "Toca para contar y celebra el final con un efecto de manos juntas. También guarda un diario de práctica."
+    ],
+    [
+     "🪷",
+     "122 preguntas de budismo",
+     "Comprueba lo aprendido con preguntas cuyas opciones se mezclan cada vez."
+    ]
+   ],
+   "tips": [
+    "Lee el dharma de hoy, elige un sutra que te llame y escucha el cántico verso a verso.",
+    "Cuenta con el contador de 108 cuentas o reverencias y, al terminar, usa el temporizador de meditación con campana y sonido de madera."
+   ],
+   "diffs": [
+    "365 días de dharma diario y 30 sutras tradicionales (216 versos) con cántico y sonido de madera.",
+    "Contador de 108 cuentas y reverencias, temporizador de meditación y 122 preguntas de budismo en una sola app.",
+    "Disponible en 6 idiomas (coreano, inglés, japonés, chino tradicional, tailandés y birmano); el diario y los marcadores se guardan solo en tu dispositivo."
+   ],
+   "faqs": [
+    [
+     "¿Qué sutras incluye?",
+     "30 sutras tradicionales con 216 versos —Sutra del Corazón, Sutra de las Mil Manos, versos del Sutra del Diamante, Metta Sutta y más— agrupados por situación."
+    ],
+    [
+     "¿Cómo escucho el cántico y el sonido de madera?",
+     "Elige un verso para oír el cántico TTS o activa o desactiva el sonido de madera, con pausa y reanudación. El temporizador de meditación puede reproducir campana de templo y sonido de madera."
+    ],
+    [
+     "¿Está disponible en otros idiomas?",
+     "Sí. Admite 6 idiomas: coreano, inglés, japonés, chino tradicional, tailandés y birmano."
+    ],
+    [
+     "¿Cómo cuento las 108 reverencias?",
+     "Toca en la pantalla del contador de 108 cuentas/108 reverencias y al terminar aparece un efecto de manos juntas."
+    ],
+    [
+     "¿Dónde se guarda el registro de práctica?",
+     "El diario de práctica, los marcadores y los ajustes se guardan solo en tu dispositivo."
+    ]
+   ],
+   "seoTitle": "Daily Sutra — dharma diario, 30 sutras tradicionales y 108 reverencias | Studio Bomi",
+   "seoDesc": "365 días de dharma diario y 30 sutras tradicionales (216 versos) con cántico TTS y sonido de madera. Contador de 108 cuentas y reverencias, temporizador de meditación y 122 preguntas. 6 idiomas.",
+   "keywords": [
+    "Daily Sutra",
+    "app budista",
+    "budismo",
+    "dharma diario",
+    "Sutra del Corazón",
+    "sutras tradicionales",
+    "cántico budista",
+    "campana de madera",
+    "temporizador de meditación",
+    "108 reverencias",
+    "108 cuentas",
+    "quiz budista",
+    "com.triplej.dailysutra"
+   ],
+   "langsLabel": "Coreano · English · 日本語 · 繁體中文 · ไทย · မြန်မာ",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

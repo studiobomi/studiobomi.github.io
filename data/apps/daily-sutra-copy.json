@@ -1,0 +1,466 @@
+{
+ "id": "daily-sutra-copy",
+ "slug": "daily-sutra-copy",
+ "package": "com.triplej.dailysutracopy",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailysutracopy",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "LifestyleApplication",
+ "colors": [
+  "#163332",
+  "#B76E79"
+ ],
+ "icon": "assets/apps/daily-sutra-copy-icon.png",
+ "og": "assets/og/daily-sutra-copy-{loc}.png",
+ "privacy": "daily-sutra-copy-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-sutra-copy/{loc}/01.webp",
+  "assets/shots/daily-sutra-copy/{loc}/02.webp",
+  "assets/shots/daily-sutra-copy/{loc}/03.webp",
+  "assets/shots/daily-sutra-copy/{loc}/04.webp"
+ ],
+ "categories": [
+  "faith"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-sutra",
+  "daily-bible-copy",
+  "daily-prayer",
+  "daily-hymn"
+ ],
+ "releaseDate": "2026-12-26",
+ "version": "1.0.4",
+ "updatedAt": "2026-12-26",
+ "order": [
+  0,
+  1,
+  2,
+  4,
+  5
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루불경필사",
+   "altName": "Daily Sutra Copy",
+   "sub": "한 줄 타이핑·손글씨 사경",
+   "tagline": "365일 법문·경전 30종을 한 줄씩 타이핑·손글씨로 사경 — 연꽃 도장·공유 카드·4개국어",
+   "short": "365일 법문과 경전 30종(216절)을 한 줄씩 타이핑과 손글씨로 따라 쓰는 사경 노트. 연꽃 도장 캘린더·스트릭·공유 카드 4테마, 4개국어. 기록은 기기 안에만 저장됩니다.",
+   "lead": "하루불경필사는 매일 한 구절의 법문과 경전 30종을 타이핑과 손글씨로 따라 쓰며 마음을 가라앉히는 무료 사경(필사) 앱입니다. 한 줄 한 줄 나뉜 가이드 위에 따라 쓰고, 한 줄을 마치면 다음 줄로 자동으로 넘어가며, 사경을 마친 날에는 연꽃 도장이 찍힙니다. 사경한 구절은 예쁜 공유 카드로 남겨 가족·친구와 나눠 보세요. 회원가입도 로그인도 없고, 모든 사경 기록은 이 기기에만 저장됩니다.",
+   "chips": [
+    "365일 법문",
+    "경전 30종 216절",
+    "연꽃 도장·공유 카드"
+   ],
+   "problem": "매일 한 구절의 법문과 경전을 읽기만 해서는 마음에 오래 남지 않고, 사경 습관도 꾸준히 이어 가기 어렵습니다. 하루불경필사는 한 줄씩 따라 쓰는 타이핑과 손글씨 캔버스, 365일 법문과 경전 30종, 연꽃 도장 캘린더와 스트릭, 공유 카드로 매일의 사경을 조용히 이어 가게 돕습니다.",
+   "forWhom": [
+    "매일 한 구절을 따라 쓰며 마음을 가라앉히고 싶은 분",
+    "반야심경·천수경 등 전통 경전 30종을 타이핑과 손글씨로 사경하고 싶은 분",
+    "연꽃 도장 캘린더와 연속 사경 스트릭으로 사경 습관을 꾸준히 남기고 싶은 분"
+   ],
+   "features": [
+    [
+     "⌨️",
+     "한 줄 타이핑 사경 — 한자 · 독음 · 입력칸 3단 안내",
+     "구절을 어절 단위의 짧은 한 줄로 나눠, 줄마다 원문 한자 → 흐린 독음 가이드 → 1줄 입력칸 순서로 보여 줍니다. 맞는 글자는 실시간으로 색이 바뀌고 틀린 글자는 바로 표시하며, 정확도(%)·시간·진행 줄 수를 한눈에 보여 줍니다. 한 줄을 정확히 쓰면 다음 줄로 자동 이동하고, 마지막 줄을 마치면 사경 완료와 연꽃 축하 이펙트가 나옵니다. 키보드가 올라오면 마지막 줄과 뜻풀이 카드가 키패드·내비게이션 바에 가리지 않도록 자동 스크롤하고, 상단 절 선택 칩이 선택된 절을 가운데로 맞춰 줍니다. 안내문은 독음(읽기)·뜻풀이·원문(한자) 3종이며 하단에 뜻풀이 카드를 항상 함께 보여 줍니다."
+    ],
+    [
+     "✒️",
+     "손글씨 사경",
+     "흐린 구절 가이드 위에 손가락으로 직접 따라 씁니다. 붓펜·먹펜·형광펜, 굵기 3단계(가늘게·보통·굵게), 색 4종(먹빛·청자·연꽃·금니), 실행취소·지우기·저장을 지원하며 쓴 그림은 앱 내부 저장소에만 보관해 기록 썸네일과 공유 카드에 씁니다. 사진·저장소 권한 없이 동작합니다."
+    ],
+    [
+     "📖",
+     "365일 법문과 경전 30종(216절)",
+     "365일 법문에서 오늘의 한 줄을 매일 사경하고, 반야심경·천수경·금강경·화엄경 게송·법화경 게송·법구경·자애경·신심명·지장경·아미타경·관음경 보문품·약사경·부모은중경·보현행원품·무량수경·열반경 등 전통 경전 30종 216절을 수록했습니다. 경전·절 제목으로 검색하고 분류 칩(반야부·다라니부·화엄부·법화부 …)으로 골라 사경하며, 경전 상세에서 소개·진행률 링·절별 완료 표시를 봅니다."
+    ],
+    [
+     "🪷",
+     "연꽃 도장 캘린더 · 스트릭 · 기록",
+     "연속 사경 일수(스트릭)·누적 사경·연꽃 도장 수를 홈에서 한눈에 보고, 사경을 마친 날에는 월별 캘린더에 연꽃 도장이 찍힙니다. 절별·코스별 진행률(%)과 완료/전체 수를 보여 주며, 사경 기록을 경전·날짜·구절로 검색하고 기록을 눌러 공유 카드를 만듭니다."
+    ],
+    [
+     "🎨",
+     "공유 카드 4테마",
+     "한지·연꽃·먹색 청자·크림 4종 테마를 실시간 미리보기로 고르고, 사경한 구절·출처·날짜·방식/정확도/시간 배지와 앱 아이콘 워터마크를 담아 [공유하기]로 나눕니다. 공유 문구는 클립보드에 자동으로 복사되며, 저장소·사진 권한 없이 앱 임시 캐시로만 이미지를 만듭니다."
+    ]
+   ],
+   "tips": [
+    "오늘의 한 줄 법문으로 시작해 한자 원문과 읽기 가이드를 따라 한 줄씩 입력해 보세요. 줄을 마치면 다음 줄로 자동으로 넘어가요.",
+    "여유로운 날에는 손글씨 캔버스로 사경하거나 반야심경·천수경·30일 경전 여정 코스로 넘어가며 스트릭을 이어 가세요."
+   ],
+   "diffs": [
+    "365일 법문과 전통 경전 30종(216절)을 한 줄 타이핑과 손글씨 두 가지 방식으로 사경할 수 있어요.",
+    "연꽃 도장 캘린더, 스트릭, 공유 카드 4테마, 목탁 배경음, 오늘의 법문·반야심경·천수경·30일 경전 여정 코스를 갖췄어요.",
+    "회원가입·로그인 없이 사경 기록·손글씨 이미지·설정이 기기 안에만 저장돼요. 사진·미디어·저장소·카메라·마이크 권한을 요청하지 않아요."
+   ],
+   "faqs": [
+    [
+     "하루불경필사는 어떤 앱인가요?",
+     "매일 한 구절의 법문과 경전 30종을 타이핑과 손글씨로 따라 쓰며 마음을 가라앉히는 무료 사경(필사) 앱입니다. 한 줄 한 줄 사경, 손글씨 사경, 연꽃 도장 캘린더와 스트릭, 공유 카드 4테마, 목탁 배경음, 매일 사경 알림을 갖췄습니다. 회원가입이나 로그인 없이 바로 쓸 수 있고 모든 기록은 기기 안에만 저장됩니다."
+    ],
+    [
+     "하루불경과 무엇이 다른가요?",
+     "하루불경은 법문과 경전을 듣고 108배·염주·명상으로 수행을 기록하는 앱이고, 하루불경필사는 구절을 타이핑과 손글씨로 따라 쓰는 사경 앱입니다. 두 앱은 서로 별개의 앱이며 함께 쓰면 더 좋습니다."
+    ],
+    [
+     "어떤 경전이 들어 있나요?",
+     "365일 법문과 전통 경전 30종 216절(반야심경, 천수경, 금강경, 화엄경 게송, 법화경 게송, 법구경, 자애경, 신심명, 지장경, 아미타경, 관음경 보문품, 약사경, 부모은중경, 보현행원품, 무량수경, 열반경 등)을 수록했습니다. 경전·절 제목으로 검색하고 분류 칩으로 골라 사경할 수 있습니다."
+    ],
+    [
+     "경전 본문은 어떤 원문을 쓰나요?",
+     "경전 본문은 저작권이 만료된 전통 불교 경전 원문을 바탕으로 사경용으로 정리한 것이며, 독음·뜻풀이·번역은 사경을 돕기 위한 참고 자료입니다."
+    ],
+    [
+     "오프라인에서도 사경할 수 있나요?",
+     "네. 법문과 경전 본문이 앱 안에 내장되어 인터넷에 연결되지 않아도 사경할 수 있습니다. 인터넷은 광고 표시와 앱 업데이트 확인에만 사용합니다."
+    ]
+   ],
+   "seoTitle": "하루불경필사 — 365일 법문·경전 30종 한 줄 타이핑·손글씨 사경 | Studio Bomi",
+   "seoDesc": "365일 법문과 경전 30종(216절)을 한 줄씩 타이핑과 손글씨로 따라 쓰는 무료 사경 노트. 연꽃 도장 캘린더·스트릭·공유 카드 4테마, 목탁 배경음, 4개국어, 기록은 기기 안에만 저장.",
+   "keywords": [
+    "하루불경필사",
+    "불경필사",
+    "불경 필사",
+    "사경",
+    "불경 사경",
+    "한줄사경",
+    "타이핑 사경",
+    "손글씨 사경",
+    "365일 법문",
+    "반야심경",
+    "천수경",
+    "금강경",
+    "법구경",
+    "경전 30종",
+    "연꽃 도장",
+    "연꽃 도장 캘린더",
+    "공유 카드",
+    "목탁",
+    "사경 노트",
+    "스트릭",
+    "4개국어",
+    "Daily Sutra Copy",
+    "sutra copywork",
+    "com.triplej.dailysutracopy"
+   ],
+   "langsLabel": "한국어 · English · 日本語 · Español",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Sutra Copy",
+   "altName": "하루불경필사",
+   "sub": "One-line Typing & Handwriting Sutra Copywork",
+   "tagline": "365 daily teachings and 30 sutras, copied line by line by typing or by hand — lotus stamp, share cards, 4 languages",
+   "short": "A sutra copywork journal: copy 365 daily teachings and 30 sutras (216 sections) line by line, by typing or by hand, with a lotus stamp calendar, streak, 4 share card themes and 4 languages. Records stay on your device.",
+   "lead": "Daily Sutra Copy is a free sutra-copying journal: trace one line of teaching a day by typing or by hand and settle your mind. Each passage is split into short lines — original Hanja, a faint reading guide, and a one-line input. Finish a line and focus moves to the next; finish them all and a lotus celebration marks the day, with a lotus stamp on the calendar. Turn what you copied into a share card. No sign-up or login — every record stays on your device.",
+   "chips": [
+    "365 daily teachings",
+    "30 sutras · 216 sections",
+    "Lotus stamp · share cards"
+   ],
+   "problem": "Reading one passage a day doesn't always leave a mark, and a sutra-copy habit is hard to keep. Daily Sutra Copy pairs a line-by-line typing guide and a handwriting canvas with 365 daily teachings and 30 sutras, a lotus stamp calendar and streak, and share cards so the daily copying stays calm and steady.",
+   "forWhom": [
+    "Anyone who wants to trace one line a day and settle their mind",
+    "Anyone who wants to copy 30 traditional sutras — the Heart Sutra, Thousand-Hand Sutra and more — by typing or by hand",
+    "Anyone who wants a steady copy habit with a lotus stamp calendar and a streak"
+   ],
+   "features": [
+    [
+     "⌨️",
+     "Line-by-line typing copy — Hanja · reading · input",
+     "Each verse is split into short lines, and every line shows the original Hanja, a faint reading guide and a one-line input in that order. Correct characters change color as you type and mistakes are marked at once, with live accuracy (%), time and lines done. Finish a line exactly and focus jumps to the next; finish the last line for a lotus celebration. With the keyboard open, the last line and meaning card scroll above the keys and navigation bar, and the section chips center the active section. Guides: Reading · Meaning · Original text (Hanja), with the meaning card always shown below."
+    ],
+    [
+     "✒️",
+     "Handwriting copy",
+     "Trace the faint guide with your finger. Brush pen, ink pen and highlighter, 3 thicknesses (thin · normal · thick), 4 colors (Ink · Celadon · Lotus · Gold), undo, clear and save are included. Drawings stay only in app-internal storage for record thumbnails and share cards. No photo or storage permission."
+    ],
+    [
+     "📖",
+     "365 daily teachings and 30 sutras (216 sections)",
+     "Copy one line a day from 365 daily teachings, plus 30 traditional sutras in 216 sections — Heart Sutra, Thousand-Hand Sutra, Diamond Sutra, Avatamsaka verses, Lotus Sutra verses, Dhammapada, Metta Sutta, Faith in Mind, Medicine Buddha Sutra, Infinite Life Sutra, Vimalakirti Sutra and more. Search by scripture or section, filter by category (Prajna · Dharani · Avatamsaka · Lotus …), and see an intro, progress ring and per-section completion on each sutra's page."
+    ],
+    [
+     "🪷",
+     "Lotus stamp calendar · streak · records",
+     "See your copy streak, total copies and lotus stamps at a glance on Home, and earn a lotus stamp on the monthly calendar every day you finish copying. Progress (%) and done / total are shown by section and by course, and you can search records by scripture, date or passage and make a share card from any record."
+    ],
+    [
+     "🎨",
+     "Four share card themes",
+     "Pick from Hanji, Lotus, Ink Celadon and Cream with a live preview, and share the passage with source, date, mode / accuracy / time badges and an app icon watermark via [Share]. The share text is copied to the clipboard automatically, and no storage or photo permission is needed — the image is made only in the app's temporary cache."
+    ]
+   ],
+   "tips": [
+    "Start with today's Line of Teaching and type one line at a time along the original Hanja and reading guide — finishing a line moves you on automatically.",
+    "On a roomier day, copy on the handwriting canvas or move on to the Heart Sutra, Thousand-Hand Sutra or the 30-day journey to keep your streak going."
+   ],
+   "diffs": [
+    "365 daily teachings and 30 traditional sutras (216 sections), copyable by one-line typing or by hand.",
+    "Lotus stamp calendar, streak, 4 share card themes, wooden fish background sound, and 4 courses (Today's Line, Heart Sutra, Thousand-Hand Sutra, 30-day journey).",
+    "No sign-up or login; copy records, handwriting images, and settings stay on your device only. No photo, media, storage, camera or microphone permission is requested."
+   ],
+   "faqs": [
+    [
+     "What kind of app is Daily Sutra Copy?",
+     "Daily Sutra Copy is a free sutra-copying journal for tracing one line of teaching a day and 30 sutras by typing or by hand. It includes line-by-line copy, handwriting copy, a lotus stamp calendar and streak, 4 share card themes, a wooden fish background sound and a daily reminder. No sign-up or login, and every record stays on your device."
+    ],
+    [
+     "How is it different from Daily Sutra?",
+     "Daily Sutra is an app for listening to teachings and scriptures and recording practice with 108 bows, beads and a meditation timer, while Daily Sutra Copy is a copywork app for tracing passages by typing or by hand. They are two separate apps and work well together."
+    ],
+    [
+     "Which scriptures are included?",
+     "365 daily teachings and 30 traditional sutras in 216 sections — Heart Sutra, Thousand-Hand Sutra, Diamond Sutra, Avatamsaka verses, Lotus Sutra verses, Dhammapada, Metta Sutta, Faith in Mind, Medicine Buddha Sutra, Infinite Life Sutra, Vimalakirti Sutra and more. You can search by scripture or section and filter by category."
+    ],
+    [
+     "Where does the scripture text come from?",
+     "The text is prepared for copying from traditional Buddhist originals in the public domain, and readings, meanings and translations are reference notes to help your copying."
+    ],
+    [
+     "Does it work offline?",
+     "Yes. The teachings and scriptures are bundled in the app, so you can copy without an internet connection. The internet is used only for ads and the app update check."
+    ]
+   ],
+   "seoTitle": "Daily Sutra Copy — 365 Daily Teachings & 30 Sutras, Line by Line | Studio Bomi",
+   "seoDesc": "A free sutra copywork journal: copy 365 daily teachings and 30 sutras (216 sections) line by line by typing or by hand, with a lotus stamp calendar, streak, 4 share card themes, wooden fish sound and 4 languages. Records stay on your device.",
+   "keywords": [
+    "Daily Sutra Copy",
+    "sutra copywork",
+    "sutra copy",
+    "copy sutra",
+    "Buddhist copywork",
+    "365 daily teachings",
+    "Heart Sutra",
+    "Thousand-Hand Sutra",
+    "Diamond Sutra",
+    "Dhammapada",
+    "30 sutras",
+    "lotus stamp",
+    "lotus stamp calendar",
+    "share card",
+    "wooden fish",
+    "streak",
+    "handwriting copy",
+    "typing copy",
+    "4 languages",
+    "com.triplej.dailysutracopy"
+   ],
+   "langsLabel": "Korean · English · Japanese · Spanish",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハルブルギョン写経",
+   "altName": "Daily Sutra Copy",
+   "sub": "一行タイピング・手書き写経",
+   "tagline": "365日の法話・経典30部を一行ずつタイピングと手書きで写経 — 蓮のスタンプ・共有カード・4言語",
+   "short": "365日の法話と経典30部（216節）を一行ずつタイピングと手書きでなぞって書く写経ノート。蓮のスタンプカレンダー・ストリーク・共有カード4テーマ、4言語。記録は端末内にのみ保存されます。",
+   "lead": "ハルブルギョン写経は、毎日一節の法話と経典30部をタイピングと手書きでなぞり書きしながら心を落ち着ける無料の写経アプリです。一行ずつ分かれたガイドの上をなぞって書き、一行を終えると次の行へ自動で進み、写経を終えた日には蓮のスタンプが押されます。写した一句はきれいな共有カードに残して家族や友人と分かち合えます。会員登録もログインもなく、すべての写経記録はこの端末内にのみ保存されます。",
+   "chips": [
+    "365日の法話",
+    "経典30部216節",
+    "蓮のスタンプ・共有カード"
+   ],
+   "problem": "毎日一節の法話や経典をただ読むだけでは心に残りにくく、写経の習慣も続きにくいものです。ハルブルギョン写経は、一行ずつなぞって書くタイピングと手書きのキャンバス、365日の法話と経典30部、蓮のスタンプカレンダーとストリーク、共有カードで、毎日の写経を静かに続けられるようにしました。",
+   "forWhom": [
+    "毎日一節をなぞって書き、心を落ち着けたい方",
+    "般若心経・千手経など伝統経典30部をタイピングと手書きで写経したい方",
+    "蓮のスタンプカレンダーと連続写経ストリークで写経の習慣を残したい方"
+   ],
+   "features": [
+    [
+     "⌨️",
+     "一行タイピング写経 — 漢文・読み・入力",
+     "節を短い一行に分け、各行に原文の漢文・淡い読みガイド・一行の入力欄をこの順で表示します。正しい文字は色が変わり、間違いはすぐに印が付き、正確率（%）・時間・完了行数がリアルタイムで表示されます。一行を正確に書き終えると次の行へ自動で進み、最後の行を終えると蓮の演出でお祝いします。"
+    ],
+    [
+     "✒️",
+     "手書き写経",
+     "淡いガイドを指でなぞって書きます。筆ペン・ペン・ハイライター、3種の太さ（細い・普通・太い）、4色（墨・青磁・蓮・金）、元に戻す・消去・保存を備え、描いたものは記録サムネイルと共有カードのためアプリ内にのみ保存します。写真・ストレージの権限は不要です。"
+    ],
+    [
+     "📖",
+     "365日の法話と経典30部（216節）",
+     "365日の法話から毎日一行ずつ写し、般若心経・千手経・金剛経・華厳経の偈・法華経の偈・法句経・慈悲経・信心銘・薬師経・無量寿経・維摩経など伝統経典30部216節を写せます。経典名・節で検索し、カテゴリー（般若・陀羅尼・華厳・法華…）で絞り込め、経典ページでは紹介・進捗リング・節ごとの完了が表示されます。"
+    ],
+    [
+     "🪷",
+     "蓮のスタンプカレンダー・ストリーク・記録",
+     "ホームで連続写経日数・累計写経数・蓮のスタンプをひと目で確認でき、写経を終えた日ごとに月間カレンダーへ蓮のスタンプが付きます。節ごと・コースごとの進捗（%）と完了数が表示され、経典・日付・本文で記録を検索して共有カードを作れます。"
+    ],
+    [
+     "🎨",
+     "共有カード4テーマ",
+     "韓紙・蓮・水墨青磁・クリームから選んでライブプレビューで確認し、出典・日付・モード/正確率/時間のバッジ・アプリアイコンの透かしを付けて共有します。共有用テキストは自動でクリップボードにコピーされ、画像はアプリの一時キャッシュにだけ作るのでストレージ・写真の権限は必要ありません。"
+    ]
+   ],
+   "tips": [
+    "今日の一行から始めて、漢文と読みガイドを手本に一行ずつ入力してみましょう。終わると次の行へ自動で進みます。",
+    "余裕がある日は手書きキャンバスで写したり、般若心経・千手経コースや30日経典の旅コースに進んだりしてストリークを伸ばしましょう。"
+   ],
+   "diffs": [
+    "365日の法話と伝統経典30部（216節）を、一行タイピングと手書きの2つの方法で写せます。",
+    "蓮のスタンプカレンダー、ストリーク、共有カード4テーマ、木魚のBGM、4つのコース（今日の一行・般若心経・千手経・30日経典の旅）を備えています。",
+    "会員登録・ログインなしで、写経記録・手書き画像・設定は端末内にのみ保存されます。写真・メディア・ストレージ・カメラ・マイクの権限は求めません。"
+   ],
+   "faqs": [
+    [
+     "ハルブルギョン写経はどんなアプリですか？",
+     "毎日一節の法話と経典30部を一行ずつタイピングと手書きでなぞって書く無料の写経ノートです。一行写経・手書き写経・蓮のスタンプカレンダーとストリーク・共有カード4テーマ・木魚のBGM・毎日のリマインダーを備えています。"
+    ],
+    [
+     "Daily Sutra（毎日の仏典）との違いは何ですか？",
+     "Daily Sutra は法話と経典を聞き、108礼拝・念珠・瞑想タイマーで修行を記録するアプリ、ハルブルギョン写経は節をタイピングと手書きで写す写経アプリです。別々のアプリで、一緒に使うと便利です。"
+    ],
+    [
+     "どんな経典が収録されていますか？",
+     "365日の法話と伝統経典30部216節（般若心経、千手経、金剛経、華厳経の偈、法華経の偈、法句経、慈悲経、信心銘、薬師経、無量寿経、維摩経 など）を収録し、経典名・節で検索しカテゴリーで絞り込めます。"
+    ],
+    [
+     "経典の本文はどこから来ていますか？",
+     "本文はパブリックドメインの伝統的な仏教原典をもとに写経用に整えたもので、読み・意味・現代語訳は写経の助けとなる参考メモです。"
+    ],
+    [
+     "オフラインで使えますか？",
+     "はい。法話と経典はアプリ内に収録されているので、インターネットに接続しなくても写経できます。インターネットは広告とアップデート確認にのみ使います。"
+    ]
+   ],
+   "seoTitle": "ハルブルギョン写経 — 365日の法話・経典30部を一行タイピング・手書き写経 | Studio Bomi",
+   "seoDesc": "365日の法話と経典30部（216節）を一行ずつタイピングと手書きでなぞって書く無料の写経ノート。蓮のスタンプカレンダー・ストリーク・共有カード4テーマ、木魚のBGM、4言語、記録は端末内にのみ保存。",
+   "keywords": [
+    "ハルブルギョン写経",
+    "写経",
+    "仏教 写経",
+    "一行写経",
+    "タイピング 写経",
+    "手書き 写経",
+    "365日の法話",
+    "般若心経",
+    "千手経",
+    "金剛経",
+    "法句経",
+    "経典30部",
+    "蓮のスタンプ",
+    "蓮のスタンプカレンダー",
+    "共有カード",
+    "木魚",
+    "写経ノート",
+    "ストリーク",
+    "4言語",
+    "Daily Sutra Copy",
+    "sutra copywork",
+    "com.triplej.dailysutracopy"
+   ],
+   "langsLabel": "韓国語 · English · 日本語 · Español",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Daily Sutra Copy",
+   "altName": "Daily Sutra Copy",
+   "sub": "Copia de sutras a una línea · Teclado y a mano",
+   "tagline": "365 enseñanzas diarias y 30 sutras, copiados línea a línea escribiendo o a mano — sello de loto, tarjetas para compartir, 4 idiomas",
+   "short": "Un diario de copia de sutras: copia 365 enseñanzas diarias y 30 sutras (216 secciones) línea a línea, escribiendo o a mano, con calendario de sellos de loto, racha, 4 temas de tarjeta y 4 idiomas. Los registros quedan en tu dispositivo.",
+   "lead": "Daily Sutra Copy es un diario gratis de copia de sutras: traza una línea de enseñanza al día escribiendo o a mano y calma la mente. Cada pasaje se divide en líneas cortas — hanja original, guía tenue de lectura y una línea de entrada. Al terminar una línea, el foco pasa a la siguiente; al acabarlas, una celebración de loto marca el día y un sello de loto aparece en el calendario. Convierte lo que copiaste en una tarjeta para compartir. Sin registro ni inicio de sesión: cada registro queda en tu dispositivo.",
+   "chips": [
+    "365 enseñanzas diarias",
+    "30 sutras · 216 secciones",
+    "Sello de loto · tarjetas"
+   ],
+   "problem": "Leer una enseñanza o un sutra al día no siempre deja huella, y el hábito de copiar cuesta mantenerlo. Daily Sutra Copy combina la escritura a una línea y un lienzo a mano con 365 enseñanzas, 30 sutras, un calendario de sellos de loto, racha y tarjetas para compartir, para seguir copiando con calma cada día.",
+   "forWhom": [
+    "Quien quiere trazar una línea al día y calmar la mente",
+    "Quien quiere copiar 30 sutras tradicionales —el Sutra del Corazón, el Sutra de las Mil Manos y más— escribiendo o a mano",
+    "Quien quiere un hábito constante con calendario de sellos de loto y racha"
+   ],
+   "features": [
+    [
+     "⌨️",
+     "Copia a una línea — hanja · lectura · entrada",
+     "Cada verso se divide en líneas cortas y cada línea muestra el hanja original, una guía tenue de lectura y una entrada de una línea en ese orden. Los caracteres correctos cambian de color al escribir y los errores se marcan al instante, con precisión (%), tiempo y líneas hechas en vivo. Al terminar una línea exacta, el foco salta a la siguiente; al acabar la última, llega la celebración de loto."
+    ],
+    [
+     "✒️",
+     "Copia a mano",
+     "Traza la guía tenue con el dedo. Incluye pincel, pluma y resaltador, 3 grosores (fino · normal · grueso), 4 colores (Tinta · Celadón · Loto · Oro), deshacer, limpiar y guardar. Los trazos se quedan solo en el almacenamiento interno de la app para miniaturas y tarjetas; sin permisos de fotos ni almacenamiento."
+    ],
+    [
+     "📖",
+     "365 enseñanzas diarias y 30 sutras (216 secciones)",
+     "Copia una línea al día de las 365 enseñanzas diarias y de 30 sutras tradicionales en 216 secciones —Sutra del Corazón, Sutra de las Mil Manos, Sutra del Diamante, versos del Avatamsaka, versos del Sutra del Loto, Dhammapada, Metta Sutta, Fe en la Mente, Sutra de la Medicina, Sutra de la Vida Infinita, Sutra de Vimalakirti y más—. Busca por escritura o sección, filtra por categoría (Prajna · Dharani · Avatamsaka · Loto…) y mira introducción, anillo de progreso y avance por sección."
+    ],
+    [
+     "🪷",
+     "Calendario de sellos de loto · racha · registros",
+     "Consulta de un vistazo tu racha, total de copias y sellos de loto en Inicio, y gana un sello de loto en el calendario mensual cada día que termines de copiar. Se muestra el progreso (%) y hecho / total por sección y por curso, y puedes buscar registros por escritura, fecha o pasaje y crear una tarjeta para compartir."
+    ],
+    [
+     "🎨",
+     "4 temas de tarjeta para compartir",
+     "Elige entre Hanji, Loto, Tinta Celadón y Crema con vista previa en vivo, y comparte el pasaje con la fuente, la fecha, las insignias de modo / precisión / tiempo y la marca de agua del icono. El texto se copia solo al portapapeles y la imagen se crea solo en la caché temporal de la app, sin permisos de almacenamiento ni fotos."
+    ]
+   ],
+   "tips": [
+    "Empieza por la Línea de enseñanza de hoy y escribe línea a línea siguiendo el hanja y la guía de lectura.",
+    "Si tienes más tiempo, copia en el lienzo a mano o avanza por el Sutra del Corazón, el Sutra de las Mil Manos o el viaje de 30 días para alargar tu racha."
+   ],
+   "diffs": [
+    "365 enseñanzas diarias y 30 sutras tradicionales (216 secciones), copiables escribiendo a una línea o a mano.",
+    "Calendario de sellos de loto, racha, 4 temas de tarjeta, sonido de campana de madera y 4 cursos (Línea de hoy, Sutra del Corazón, Sutra de las Mil Manos, 30 días de sutras).",
+    "Sin registro ni inicio de sesión; registros, trazos y ajustes se guardan solo en tu dispositivo. No pide permisos de fotos, multimedia, almacenamiento, cámara ni micrófono."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipo de app es Daily Sutra Copy?",
+     "Es un diario gratis de copia de sutras para trazar una línea de enseñanza al día y 30 sutras escribiendo o a mano. Incluye copia a una línea, copia a mano, calendario de sellos de loto y racha, 4 temas de tarjeta, sonido de campana de madera y recordatorio diario. Sin registro ni inicio de sesión, y cada registro queda en tu dispositivo."
+    ],
+    [
+     "¿En qué se diferencia de Daily Sutra?",
+     "Daily Sutra es una app para escuchar enseñanzas y escrituras y registrar la práctica con 108 reverencias, cuentas y temporizador de meditación; Daily Sutra Copy es una app de copia para trazar pasajes escribiendo o a mano. Son dos apps separadas que funcionan muy bien juntas."
+    ],
+    [
+     "¿Qué escrituras incluye?",
+     "365 enseñanzas diarias y 30 sutras tradicionales en 216 secciones —Sutra del Corazón, Sutra de las Mil Manos, Sutra del Diamante, versos del Avatamsaka, versos del Sutra del Loto, Dhammapada, Metta Sutta, Fe en la Mente, Sutra de la Medicina, Sutra de la Vida Infinita, Sutra de Vimalakirti y más—. Puedes buscar por escritura o sección y filtrar por categoría."
+    ],
+    [
+     "¿De dónde viene el texto de las escrituras?",
+     "El texto se prepara para copiar a partir de originales budistas tradicionales de dominio público, y las lecturas, significados y traducciones son notas de referencia para ayudar en la copia."
+    ],
+    [
+     "¿Funciona sin conexión?",
+     "Sí. Las enseñanzas y escrituras están incluidas en la app, así que puedes copiar sin conexión a internet. La conexión se usa solo para anuncios y para comprobar actualizaciones."
+    ]
+   ],
+   "seoTitle": "Daily Sutra Copy — 365 enseñanzas diarias y 30 sutras, línea a línea | Studio Bomi",
+   "seoDesc": "Diario gratis de copia de sutras: copia 365 enseñanzas diarias y 30 sutras (216 secciones) línea a línea escribiendo o a mano, con calendario de sellos de loto, racha, 4 temas de tarjeta, sonido de madera y 4 idiomas. Los registros quedan en tu dispositivo.",
+   "keywords": [
+    "Daily Sutra Copy",
+    "copiar sutras",
+    "copia de sutras",
+    "escribir sutras",
+    "sutras budistas",
+    "365 enseñanzas",
+    "Sutra del Corazón",
+    "Sutra de las Mil Manos",
+    "Sutra del Diamante",
+    "Dhammapada",
+    "30 sutras",
+    "sello de loto",
+    "calendario de sellos",
+    "tarjeta para compartir",
+    "campana de madera",
+    "racha",
+    "com.triplej.dailysutracopy"
+   ],
+   "langsLabel": "Coreano · English · 日本語 · Español",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

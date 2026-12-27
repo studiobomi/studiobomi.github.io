@@ -1,0 +1,444 @@
+{
+ "id": "daily-nonogram",
+ "slug": "daily-nonogram",
+ "package": "com.triplej.dailynonogram",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailynonogram",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "GameApplication",
+ "colors": [
+  "#2F7A57",
+  "#D9822B"
+ ],
+ "icon": "assets/apps/daily-nonogram-icon.png",
+ "og": "assets/og/daily-nonogram-{loc}.png",
+ "privacy": "daily-nonogram-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-nonogram/{loc}/01.webp",
+  "assets/shots/daily-nonogram/{loc}/02.webp",
+  "assets/shots/daily-nonogram/{loc}/03.webp",
+  "assets/shots/daily-nonogram/{loc}/04.webp"
+ ],
+ "categories": [
+  "games"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-sudoku",
+  "pixel-art",
+  "daily-quest",
+  "daily-note"
+ ],
+ "releaseDate": "2026-12-26",
+ "version": "1.0.1",
+ "updatedAt": "2026-12-26",
+ "order": [
+  0,
+  1,
+  2,
+  4,
+  5
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루 노노그램",
+   "altName": "Daily Nonogram",
+   "sub": "오늘의 픽셀 그림 두뇌 퍼즐 · 유일해 100종",
+   "tagline": "숫자 힌트만 따라 칠하면 드러나는 귀여운 픽셀 그림 — 유일해 노노그램 100종과 매일 한 장 오늘의 노노그램",
+   "short": "행과 열의 숫자 힌트만 보고 칸을 칠해 숨은 픽셀 그림을 완성하는 유일해 노노그램 100종과 날짜마다 새로 나오는 오늘의 노노그램 10×10. 기록은 기기 안에만 저장됩니다.",
+   "lead": "하루 노노그램은 행과 열의 숫자 힌트만 보고 칸을 칠해 숨은 픽셀 그림을 완성하는 무료 두뇌 퍼즐 게임입니다. 정답이 하나뿐인 유일해 퍼즐 100종(5×5 입문 30 · 10×10 보통 45 · 15×15 도전 25)과 날짜마다 새로 정해지는 오늘의 노노그램 10×10 한 장을 매일 즐길 수 있어요. 완성 전까지 이름과 그림을 숨기는 스포일러 방지, 5칸 도트 예시로 5초 만에 이해하는 '? 시각 규칙 모달', 도장 달력과 연속 풀이, 감성 공유 카드까지 — 회원가입도 로그인도 없고, 모든 기록은 이 기기에만 저장됩니다.",
+   "chips": [
+    "유일해 퍼즐 100종",
+    "오늘의 노노그램 10×10",
+    "? 시각 규칙 · 4개국어"
+   ],
+   "problem": "숫자 힌트만 보고 그림을 추리하는 노노그램은 규칙만 알면 빠져들지만, 처음에는 손을 대기 어렵고 풀이의 길잡이도 필요합니다. 하루 노노그램은 5칸 도트 예시로 규칙을 5초 만에 알려 주는 '? 시각 규칙', 유일해 100종, 오늘의 노노그램 10×10, 스포일러 방지 장치로 처음이든 매일이든 즐겁게 이어 갈 수 있게 합니다.",
+   "forWhom": [
+    "숫자만 보고 그림을 추리하는 노노그램·네모네모로직을 좋아하는 분",
+    "출퇴근길이나 잠깐의 쉬는 시간에 한 판씩 두뇌를 깨우고 싶은 분",
+    "귀여운 픽셀 그림을 모으고 기록을 남기는 재미를 원하는 분"
+   ],
+   "features": [
+    [
+     "🌅",
+     "오늘의 노노그램 — 날짜마다 새로 나오는 10×10",
+     "날짜마다 새로 정해지는 10×10 퍼즐 한 장이 45종을 순환하며 나옵니다. 홈 카드에서 오늘의 비밀 그림 '?' 카드, 이어하기, 기록 보기를 한눈에 보고, 완성한 날마다 도장이 찍히는 도장 달력과 연속 풀이 일수를 확인합니다."
+    ],
+    [
+     "🧩",
+     "정답이 하나뿐인 유일해 퍼즐 100종",
+     "5×5 입문 30종 · 10×10 보통 45종 · 15×15 도전 25종, 총 100종을 노노그램 솔버로 검증해 정답이 하나뿐인 유일해 퍼즐로 수록했습니다. 크기별로 같은 숫자 힌트를 가진 중복 퍼즐은 0건이며, 하트·별·집·고양이·로켓·나비·여우·등대 등 귀여운 컬러 도트 그림 100종을 자유 도감에서 골라 풀 수 있습니다."
+    ],
+    [
+     "🙈",
+     "스포일러 방지 — 완성 전까지는 비밀 그림",
+     "노노그램은 완성 그림을 모르는 채 숫자만 보고 추리하는 게임이에요. 아직 풀지 않은 퍼즐은 홈·게임·도감에서 이름과 그림을 숨기고 '비밀 그림 #01'과 미스터리 '?' 카드로 표시하며, 완성한 뒤에만 컬러 도트 그림과 그림 이름이 공개됩니다."
+    ],
+    [
+     "✏️",
+     "편하고 재미있는 풀이 기능",
+     "칸을 누르거나 꾹 누른 채 드래그해서 여러 칸을 한 번에 칠합니다. 실수 체크는 항상 ON — 정답이 빈 칸인 곳을 칠하면 하트 1개 감소, 하트 3개를 다 잃으면 이어하기 또는 다시하기. 되돌리기 최대 100단계 · 힌트 3번(막히면 광고를 보고 힌트 +1, 하트 소진 시 광고를 보고 이어하기) · 완성된 줄의 남은 빈 칸 자동 X 표시 · 5칸마다 굵은 안내선으로 15×15 보드도 칸을 세기 쉽습니다."
+    ],
+    [
+     "🗂️",
+     "기록 · 도감 · 공유 카드",
+     "크기별 클리어 횟수 · 최고 기록 · 평균 풀이 시간, 최근 클리어 기록 최대 300건, 오늘의 노노그램 도장 달력, 연속 풀이와 최고 연속 기록을 남깁니다. 완성한 그림과 걸린 시간을 담은 공유 카드 이미지와 앱 링크를 시스템 공유 화면으로 보내며, 저장소·사진 권한 없이 임시 파일로만 만듭니다."
+    ]
+   ],
+   "tips": [
+    "먼저 게임 화면의 '? 규칙' 버튼으로 5칸 도트 예시를 보고, 5×5 입문 퍼즐부터 시작해 보세요.",
+    "매일 홈에 나타나는 오늘의 노노그램 10×10을 한 판씩 풀며 도장 달력과 연속 풀이를 늘려 보세요."
+   ],
+   "diffs": [
+    "내장 솔버로 정답이 하나뿐임을 확인한 유일해 퍼즐 100종(5×5·10×10·15×15)을 수록했어요.",
+    "완성 전까지 이름과 그림을 숨기는 스포일러 방지, 5칸 도트 예시의 시각 규칙, 힌트 3개·되돌리기 100회·자동 X까지 처음에도 풀기 쉽게 만들었어요.",
+    "회원가입·로그인 없이 퍼즐 진행·도장 달력·설정이 기기 안에만 저장돼요. 사진·미디어·저장소·카메라·마이크·위치·연락처 권한을 요청하지 않아요."
+   ],
+   "faqs": [
+    [
+     "하루 노노그램은 어떤 앱인가요?",
+     "행과 열의 숫자 힌트만 보고 칸을 칠해 숨은 픽셀 그림을 완성하는 무료 노노그램 두뇌 퍼즐 게임입니다. 정답이 하나뿐인 유일해 퍼즐 100종(5×5 30 · 10×10 45 · 15×15 25)과 날짜마다 새로 나오는 오늘의 노노그램 10×10, 도장 달력과 연속 풀이, 공유 카드를 갖췄습니다. 회원가입이나 로그인 없이 바로 쓸 수 있고 모든 기록은 기기 안에만 저장됩니다."
+    ],
+    [
+     "노노그램을 처음 해 봐도 할 수 있나요?",
+     "네. 게임 화면의 '? 규칙' 버튼을 누르면 5칸 도트 예시로 규칙을 바로 보여 주고, 5×5 입문 30종부터 시작할 수 있습니다. 막히면 되돌리기(최대 100단계)와 힌트 3번을 활용해 보세요."
+    ],
+    [
+     "어떤 퍼즐이 들어 있나요?",
+     "5×5 입문 30종 · 10×10 보통 45종 · 15×15 도전 25종, 총 100종입니다. 모든 퍼즐은 노노그램 솔버로 검증해 정답이 하나뿐인 유일해 퍼즐이며, 크기별로 같은 숫자 힌트를 가진 중복 퍼즐은 0건입니다. 그림과 이름은 모두 이 앱을 위해 직접 만든 자체 제작 콘텐츠입니다."
+    ],
+    [
+     "스포일러 방지가 무엇인가요?",
+     "아직 풀지 않은 퍼즐은 홈·게임·도감에서 이름과 그림을 숨기고 '비밀 그림 #01'과 미스터리 '?' 카드로 표시합니다. 완성한 뒤에만 컬러 도트 그림과 그림 이름이 공개됩니다."
+    ],
+    [
+     "실수하면 어떻게 되나요?",
+     "실수 체크는 항상 ON입니다. 정답이 빈 칸인 곳을 칠하면 하트가 1개 줄어들고, 하트 3개를 다 잃으면 이어하기(광고를 보고 하트 1개 회복) 또는 다시하기를 고릅니다. 되돌리기는 최대 100단계까지, 힌트는 3번까지 쓸 수 있고 다 쓰면 광고를 보고 1개를 더 받을 수 있습니다."
+    ]
+   ],
+   "seoTitle": "하루 노노그램 — 오늘의 픽셀 그림 두뇌 퍼즐 · 유일해 100종 | Studio Bomi",
+   "seoDesc": "행과 열의 숫자 힌트만 보고 귀여운 픽셀 그림을 완성하는 유일해 노노그램 100종(5×5·10×10·15×15)과 날짜마다 새로 나오는 오늘의 노노그램 10×10. 스포일러 방지, ? 시각 규칙, 도장 달력, 4개국어·4테마. 기록은 기기 안에만 저장.",
+   "keywords": [
+    "하루 노노그램",
+    "노노그램",
+    "네모네모로직",
+    "픽셀 퍼즐",
+    "두뇌 퍼즐",
+    "오늘의 노노그램",
+    "픽셀 그림",
+    "숫자 퍼즐",
+    "무료 퍼즐 게임",
+    "10×10 노노그램",
+    "15×15 노노그램",
+    "도장 달력",
+    "Daily Nonogram",
+    "nonogram",
+    "pixel puzzle",
+    "com.triplej.dailynonogram"
+   ],
+   "langsLabel": "한국어 · English · 日本語 · Español",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Nonogram",
+   "altName": "하루 노노그램",
+   "sub": "Today's Pixel Picture Brain Puzzle · 100 Unique Solutions",
+   "tagline": "Follow the number clues to reveal cute pixel pictures — 100 unique-solution nonograms and a new 10×10 Daily Nonogram every day",
+   "short": "Solve 100 unique-solution nonograms by filling cells from row and column number clues, plus a new 10×10 Daily Nonogram for every date. All records stay on your device.",
+   "lead": "Daily Nonogram is a free brain puzzle game: fill cells using only the row and column number clues and reveal a hidden pixel picture. It includes 100 single-solution puzzles (30 5×5 Starter · 45 10×10 Normal · 25 15×15 Challenge) and a new 10×10 Daily Nonogram chosen for every date. Anti-spoiler secrecy until you finish, a '? visual rules modal' that explains the game with 5-cell dot examples in 5 seconds, a stamp calendar and play streak, and share cards — no sign-up, no login, and every record stays on your device.",
+   "chips": [
+    "100 unique puzzles",
+    "Daily Nonogram 10×10",
+    "? visual rules · 4 languages"
+   ],
+   "problem": "Nonograms — pictures worked out from number clues alone — are addictive once you know the rules, but hard to start and in need of a guide. Daily Nonogram offers a '? visual rules' modal that teaches the game with 5-cell dot examples in 5 seconds, 100 unique-solution puzzles, a 10×10 Daily Nonogram, and an anti-spoiler design so it is fun both the first time and every day.",
+   "forWhom": [
+    "Fans of nonograms and picture-cross logic puzzles solved from numbers alone",
+    "Anyone who wants a quick brain warm-up on the commute or in a short break",
+    "Anyone who enjoys collecting cute pixel pictures and keeping their records"
+   ],
+   "features": [
+    [
+     "🌅",
+     "Today's Nonogram — a new 10×10 every date",
+     "One 10×10 puzzle is chosen for each date, rotating through 45 puzzles. See today's secret picture '?' card, continue a puzzle and open records from the Home card, and check the stamp calendar that marks every day you finish the daily along with your play streak."
+    ],
+    [
+     "🧩",
+     "100 puzzles, each with one unique solution",
+     "30 5×5 Starter · 45 10×10 Normal · 25 15×15 Challenge — all 100 checked with the built-in nonogram solver to have a single unique solution, with no duplicate puzzles sharing the same number clues within a size. Choose any of the 100 cute color dot pictures — hearts, stars, houses, cats, rockets, butterflies, foxes and lighthouses — in Free play."
+    ],
+    [
+     "🙈",
+     "Anti-spoiler — secret pictures until you finish",
+     "A nonogram is solved from numbers alone without knowing the picture. Unsolved puzzles hide their name and picture on Home, in game and in the collection, showing 'Secret picture #01' and a mystery '?' card. The color dot picture and its name are revealed only after you complete it."
+    ],
+    [
+     "✏️",
+     "Comfortable, satisfying controls",
+     "Tap a cell or hold and drag to fill several cells at once. Mistake check is always ON — filling a cell that should be empty costs 1 heart, and losing all 3 hearts offers Continue or Retry. Undo up to 100 steps · 3 hints (watch an ad for hint +1 when out, or to continue when hearts run out) · Auto-X for the remaining empty cells of completed lines · bold guide lines every 5 cells so even a 15×15 board is easy to count."
+    ],
+    [
+     "🗂️",
+     "Records · collection · share card",
+     "See clears, best time and average time by size, up to 300 recent clear records, the Daily Nonogram stamp calendar, your play streak and best streak. Send a share card image of your finished picture with time and app link through the system share sheet — made only in the app's temporary file, with no storage or photo permission."
+    ]
+   ],
+   "tips": [
+    "First tap the '? Rules' button on the game screen to see 5-cell dot examples, then start with the 5×5 Starter puzzles.",
+    "Solve the 10×10 Daily Nonogram that appears on Home every day to build your stamp calendar and play streak."
+   ],
+   "diffs": [
+    "100 unique-solution puzzles (5×5, 10×10, 15×15) verified with a built-in solver.",
+    "Anti-spoiler secrecy until you finish, visual rules with 5-cell dot examples, 3 hints, undo up to 100 steps and auto-X to make starting easy.",
+    "No sign-up or login; puzzle progress, stamp calendar, and settings stay on your device only. No photo, media, storage, camera, microphone, location or contacts permission is requested."
+   ],
+   "faqs": [
+    [
+     "What kind of app is Daily Nonogram?",
+     "Daily Nonogram is a free nonogram brain puzzle game: fill cells from row and column number clues to reveal a hidden pixel picture. It includes 100 unique-solution puzzles (30 5×5 · 45 10×10 · 25 15×15), a new 10×10 Daily Nonogram for every date, a stamp calendar and play streak, and share cards. No sign-up or login, and every record stays on your device."
+    ],
+    [
+     "I have never played a nonogram before — can I still play?",
+     "Yes. Tap the '? Rules' button on the game screen to see the rules with 5-cell dot examples, and start with the 30 5×5 Starter puzzles. If you get stuck, use undo (up to 100 steps) and your 3 hints."
+    ],
+    [
+     "Which puzzles are included?",
+     "30 5×5 Starter, 45 10×10 Normal and 25 15×15 Challenge — 100 in total. Every puzzle is verified with a nonogram solver to have a single unique solution, with no duplicates sharing the same number clues within a size. All pictures and names are original content made for this app."
+    ],
+    [
+     "What is the anti-spoiler feature?",
+     "Unsolved puzzles hide their name and picture on Home, in game and in the collection, showing 'Secret picture #01' and a mystery '?' card. The color dot picture and its name are revealed only after you complete it."
+    ],
+    [
+     "What happens if I make a mistake?",
+     "Mistake check is always ON. Filling a cell that should be empty costs 1 heart; lose all 3 hearts and you choose Continue (watch an ad to recover 1 heart) or Retry. Undo goes up to 100 steps, and you have 3 hints — when they run out you can watch an ad for 1 more."
+    ]
+   ],
+   "seoTitle": "Daily Nonogram — Today's Pixel Picture Brain Puzzle · 100 Unique Puzzles | Studio Bomi",
+   "seoDesc": "Fill cells from row and column number clues to reveal cute pixel pictures — 100 unique-solution nonograms (5×5, 10×10, 15×15) and a new 10×10 Daily Nonogram every date. Anti-spoiler, ? visual rules, stamp calendar, 4 languages, 4 themes. Records stay on your device.",
+   "keywords": [
+    "Daily Nonogram",
+    "nonogram",
+    "nonogram puzzle",
+    "picture cross",
+    "pixel puzzle",
+    "brain puzzle",
+    "daily puzzle",
+    "number puzzle",
+    "logic puzzle",
+    "10x10 nonogram",
+    "15x15 nonogram",
+    "stamp calendar",
+    "4 languages",
+    "com.triplej.dailynonogram"
+   ],
+   "langsLabel": "Korean · English · Japanese · Spanish",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハルノノグラム",
+   "altName": "Daily Nonogram",
+   "sub": "今日のピクセル絵 脳トレパズル・唯一解100種",
+   "tagline": "数字のヒントをたどって塗るだけで浮かび上がる可愛いピクセル絵 — 唯一解ノノグラム100種と毎日1枚の今日のノノグラム",
+   "short": "行と列の数字ヒントだけを見てマスを塗り、隠れたピクセル絵を完成させる唯一解ノノグラム100種と、日付ごとに新しく出る今日のノノグラム10×10。記録は端末内にのみ保存されます。",
+   "lead": "ハルノノグラムは、行と列の数字ヒントだけを見てマスを塗り、隠れたピクセル絵を完成させる無料の脳トレパズルゲームです。答えがひとつだけの唯一解パズル100種（5×5入門30・10×10ふつう45・15×15チャレンジ25）と、日付ごとに新しく決まる今日のノノグラム10×10を毎日楽しめます。完成まで名前と絵を隠すネタバレ防止、5マスのドット例で5秒で分かるビジュアルルールモーダル、スタンプカレンダーと連続プレイ、共有カードまで。会員登録もログインもなく、すべての記録はこの端末内にのみ保存されます。",
+   "chips": [
+    "唯一解パズル100種",
+    "今日のノノグラム10×10",
+    "ビジュアルルール・4言語"
+   ],
+   "problem": "数字ヒントだけで絵を推理するノノグラムは、ルールが分かれば夢中になりますが、初めてだと手が出しにくく、解き方の道しるべも必要です。ハルノノグラムは、5マスのドット例でルールを5秒で伝えるビジュアルルール、100種の唯一解パズル、今日のノノグラム10×10、ネタバレ防止の仕掛けで、初めてでも毎日でも楽しく続けられるようにしました。",
+   "forWhom": [
+    "数字だけを見て絵を推理するノノグラム・イラストロジックが好きな方",
+    "通勤・通学やちょっとした休み時間に1問ずつ頭を目覚めさせたい方",
+    "可愛いピクセル絵を集めて記録を残す楽しみがほしい方"
+   ],
+   "features": [
+    [
+     "🌅",
+     "今日のノノグラム — 日付ごとに新しく10×10",
+     "日付ごとに10×10のパズルが1つ決まり、45種を順に巡ります。ホームカードから今日の秘密の絵を見たり、途中のパズルを続けたり記録を開いたりでき、今日のパズルを完成させた日をスタンプカレンダーに記録して連続プレイを確認できます。"
+    ],
+    [
+     "🧩",
+     "唯一解100種パズル",
+     "5×5入門30・10×10ふつう45・15×15チャレンジ25。100種すべてを内蔵ソルバーで答えがひとつだけと確認し、同じサイズ内で数字ヒントが同じパズルはありません。ハート・星・家・ねこ・ロケット・ちょうちょ・きつね・灯台など、可愛いカラードット絵100種をフリープレイで選べます。"
+    ],
+    [
+     "🙈",
+     "ネタバレ防止 — 完成まで秘密の絵",
+     "ノノグラムは絵を知らずに数字だけで解くパズルです。未完成のパズルはホーム・ゲーム中・コレクションで名前と絵を隠し、秘密の絵 #01と謎の?カードを表示。カラードット絵と名前は完成したあとにだけ明かされます。"
+    ],
+    [
+     "✏️",
+     "気持ちよく解ける操作",
+     "マスをタップするか長押しドラッグで連続して塗れます。ミスチェックは常にオン — 塗るべきでないマスを塗るとハートが1つ減り、3つ失うと続けるかやり直すかを選べます。元に戻すは最大100回・ヒント3回（尽きたら広告でヒント+1、ハートが尽きたら続けるために広告）・完成した行の残りは自動X・5マスごとの太いガイド線で15×15でも数えやすくなっています。"
+    ],
+    [
+     "🗂️",
+     "記録・コレクション・共有カード",
+     "サイズ別のクリア数・ベストタイム・平均タイム、直近300件のクリア記録、今日のノノグラムのスタンプカレンダー、連続プレイとベスト連続を確認できます。完成した絵を時間とアプリリンク付きの共有カードにしてシステム共有シートで送れます。画像はアプリの一時ファイルにだけ作るのでストレージ・写真の権限は不要です。"
+    ]
+   ],
+   "tips": [
+    "まずはゲーム画面のルールボタンで5マスのドット例を見て、5×5入門から始めてみましょう。",
+    "毎日ホームに表示される今日のノノグラム10×10を1問ずつ解き、スタンプカレンダーと連続プレイを伸ばしてみましょう。"
+   ],
+   "diffs": [
+    "内蔵ソルバーで答えがひとつだけと確認した唯一解パズル100種（5×5・10×10・15×15）を収録しています。",
+    "完成まで名前と絵を隠すネタバレ防止、5マス例のビジュアルルール、ヒント3回・元に戻す100回・自動Xなど、初めてでも解きやすい工夫を備えています。",
+    "会員登録・ログインなしで、パズル進行・スタンプカレンダー・設定は端末内にのみ保存されます。写真・メディア・ストレージ・カメラ・マイク・位置・連絡先の権限は求めません。"
+   ],
+   "faqs": [
+    [
+     "ハルノノグラムはどんなアプリですか？",
+     "行と列の数字ヒントからマスを塗って隠れたピクセル絵を完成させる無料のノノグラム脳トレパズルゲームです。唯一解パズル100種（5×5が30・10×10が45・15×15が25）、日付ごとに新しい10×10の今日のノノグラム、スタンプカレンダーと連続プレイ、共有カードを備えています。"
+    ],
+    [
+     "ノノグラムは初めてでもできますか？",
+     "はい。ゲーム画面のルールボタンで5マスのドット例のルールを確認し、5×5入門30問から始めてみましょう。行き詰まったら元に戻す（最大100回）とヒント3回を使えます。"
+    ],
+    [
+     "どんなパズルが収録されていますか？",
+     "5×5入門30・10×10ふつう45・15×15チャレンジ25の計100種です。すべて内蔵ソルバーで答えがひとつだけと確認し、同じサイズ内で数字ヒントが重複するパズルはありません。絵と名前はすべてこのアプリのために作ったオリジナルです。"
+    ],
+    [
+     "ネタバレ防止機能とは何ですか？",
+     "未完成のパズルはホーム・ゲーム中・コレクションで名前と絵を隠し、秘密の絵 #01と謎の?カードを表示します。カラードット絵と名前は完成したあとにだけ明かされます。"
+    ],
+    [
+     "間違えるとどうなりますか？",
+     "ミスチェックは常にオンです。塗るべきでないマスを塗るとハートが1つ減り、3つすべて失うと続ける（広告を見てハートを1つ回復）かやり直すを選びます。元に戻すは最大100回、ヒントは3回で、尽きたら広告を見て1回追加できます。"
+    ]
+   ],
+   "seoTitle": "ハルノノグラム — 今日のピクセル絵 脳トレパズル・唯一解100種 | Studio Bomi",
+   "seoDesc": "行と列の数字ヒントだけを見て可愛いピクセル絵を完成させる唯一解ノノグラム100種（5×5・10×10・15×15）と、日付ごとに新しく出る今日のノノグラム10×10。ネタバレ防止、ビジュアルルール、スタンプカレンダー、4言語・4テーマ。記録は端末内にのみ保存。",
+   "keywords": [
+    "ハルノノグラム",
+    "ノノグラム",
+    "イラストロジック",
+    "ピクセル パズル",
+    "脳トレ パズル",
+    "今日のノノグラム",
+    "ピクセル絵",
+    "数字 パズル",
+    "無料 パズルゲーム",
+    "10×10 ノノグラム",
+    "15×15 ノノグラム",
+    "スタンプカレンダー",
+    "Daily Nonogram",
+    "nonogram",
+    "picture cross",
+    "com.triplej.dailynonogram"
+   ],
+   "langsLabel": "韓国語 · English · 日本語 · Español",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Nonograma Diario",
+   "altName": "Daily Nonogram",
+   "sub": "Puzle mental de imagen pixel del día · 100 soluciones únicas",
+   "tagline": "Sigue las pistas numéricas para revelar imágenes pixel adorables — 100 nonogramas de solución única y un Nonograma Diario 10×10 cada día",
+   "short": "Resuelve 100 nonogramas de solución única rellenando casillas con las pistas de fila y columna, más un Nonograma Diario 10×10 nuevo para cada fecha. Todos los registros quedan en tu dispositivo.",
+   "lead": "Nonograma Diario es un puzle mental gratis: rellena casillas usando solo las pistas numéricas de fila y columna y revela una imagen pixel oculta. Incluye 100 puzles de solución única (30 iniciales 5×5 · 45 normales 10×10 · 25 retos 15×15) y un Nonograma Diario 10×10 nuevo para cada fecha. Anti-spoiler hasta terminar, un modal de reglas visuales que explica el juego con ejemplos de 5 casillas en 5 segundos, calendario de sellos y racha de juego, y tarjetas para compartir — sin registro ni inicio de sesión, y cada registro queda en tu dispositivo.",
+   "chips": [
+    "100 puzles únicos",
+    "Nonograma Diario 10×10",
+    "Reglas visuales · 4 idiomas"
+   ],
+   "problem": "Los nonogramas, puzles que se resuelven solo con pistas numéricas, enganchan en cuanto se entienden las reglas, pero al principio cuesta arrancar. Nonograma Diario ofrece un modal de reglas visuales con ejemplos de 5 casillas, 100 puzles de solución única, un Nonograma Diario 10×10 y el anti-spoiler, para que sea fácil empezar y seguir cada día.",
+   "forWhom": [
+    "Fans de nonogramas y puzles lógicos que se resuelven solo con números",
+    "Quien quiere un calentamiento mental rápido en el trayecto o en una pausa",
+    "Quien disfruta coleccionando imágenes pixel adorables y guardando sus registros"
+   ],
+   "features": [
+    [
+     "🌅",
+     "Nonograma Diario — un 10×10 nuevo cada fecha",
+     "Se elige un puzle 10×10 por fecha, rotando entre 45 puzles. En la tarjeta de Inicio mira la imagen secreta de hoy, continúa un puzle o abre los registros, y revisa el calendario de sellos que marca cada día que terminas el diario junto con tu racha de juego."
+    ],
+    [
+     "🧩",
+     "100 puzles, cada uno con solución única",
+     "30 iniciales 5×5 · 45 normales 10×10 · 25 retos 15×15: los 100 verificados con el solucionador integrado para tener una única solución, sin puzles duplicados con las mismas pistas numéricas dentro de un tamaño. Elige cualquiera de las 100 imágenes pixel de puntos de color —corazones, estrellas, casas, gatos, cohetes, mariposas, zorros y faros— en Juego libre."
+    ],
+    [
+     "🙈",
+     "Anti-spoiler — imagen secreta hasta terminar",
+     "Un nonograma se resuelve solo con números, sin conocer la imagen. Los puzles sin terminar ocultan su nombre e imagen en Inicio, en el juego y en la colección, mostrando «Imagen secreta #01» y una tarjeta misteriosa. La imagen de puntos de color y su nombre se revelan solo al completarla."
+    ],
+    [
+     "✏️",
+     "Controles cómodos y satisfactorios",
+     "Toca una casilla o mantén pulsado y arrastra para rellenar varias. La comprobación de errores siempre está activa: rellenar una casilla que debe quedar vacía cuesta 1 corazón, y al perder los 3 eliges Continuar o Reintentar. Deshacer hasta 100 pasos · 3 pistas (mira un anuncio para +1 pista cuando se acaben, o para continuar cuando se acaban los corazones) · X automático para las casillas vacías restantes de líneas completas · líneas guía gruesas cada 5 casillas para contar fácil incluso en 15×15."
+    ],
+    [
+     "🗂️",
+     "Registros · colección · tarjeta para compartir",
+     "Mira puzles resueltos, mejor tiempo y tiempo medio por tamaño, hasta 300 registros recientes, el calendario de sellos del Nonograma Diario, tu racha y mejor racha. Envía una tarjeta de tu imagen terminada con tiempo y enlace de la app mediante el menú de compartir del sistema: se crea solo en el archivo temporal de la app, sin permisos de almacenamiento ni fotos."
+    ]
+   ],
+   "tips": [
+    "Primero pulsa el botón de reglas del juego para ver ejemplos de 5 casillas, y empieza por los puzles iniciales 5×5.",
+    "Resuelve un Nonograma Diario 10×10 cada día desde Inicio y sigue sumando sellos y racha."
+   ],
+   "diffs": [
+    "100 puzles de solución única verificados con el solucionador integrado (5×5, 10×10, 15×15).",
+    "Anti-spoiler hasta terminar, reglas visuales con ejemplos de 5 casillas, 3 pistas, deshacer hasta 100 pasos y X automático para que empezar sea fácil.",
+    "Sin registro ni inicio de sesión; el progreso, el calendario de sellos y los ajustes se guardan solo en tu dispositivo. No pide permisos de fotos, multimedia, almacenamiento, cámara, micrófono, ubicación ni contactos."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipo de app es Nonograma Diario?",
+     "Es un puzle mental gratis: rellena casillas con las pistas numéricas de fila y columna para revelar una imagen pixel oculta. Incluye 100 puzles de solución única (30 5×5 · 45 10×10 · 25 15×15), un Nonograma Diario 10×10 nuevo cada fecha, calendario de sellos y racha, y tarjetas para compartir. Sin registro ni inicio de sesión, y cada registro queda en tu dispositivo."
+    ],
+    [
+     "Nunca he jugado a un nonograma. ¿Puedo jugar?",
+     "Sí. Pulsa el botón de reglas en la pantalla del juego para ver las reglas con ejemplos de 5 casillas, y empieza con los 30 puzles iniciales 5×5. Si te atascas, usa deshacer (hasta 100 pasos) y tus 3 pistas."
+    ],
+    [
+     "¿Qué puzles incluye?",
+     "30 iniciales 5×5, 45 normales 10×10 y 25 retos 15×15, 100 en total. Todos verificados con un solucionador para tener una única solución, sin duplicados con las mismas pistas dentro de un tamaño. Las imágenes y nombres son originales hechos para esta app."
+    ],
+    [
+     "¿Qué es el anti-spoiler?",
+     "Los puzles sin terminar ocultan su nombre e imagen en Inicio, en el juego y en la colección, mostrando «Imagen secreta #01» y una tarjeta misteriosa. La imagen de puntos de color y su nombre se revelan solo al completarla."
+    ],
+    [
+     "¿Qué pasa si me equivoco?",
+     "La comprobación de errores siempre está activa. Rellenar una casilla que debe quedar vacía cuesta 1 corazón; al perder los 3 eliges Continuar (ver un anuncio para recuperar 1 corazón) o Reintentar. Deshacer llega a 100 pasos y tienes 3 pistas; cuando se acaban, puedes ver un anuncio para 1 más."
+    ]
+   ],
+   "seoTitle": "Nonograma Diario — puzle mental de imagen pixel del día · 100 únicos | Studio Bomi",
+   "seoDesc": "Rellena casillas con las pistas numéricas de fila y columna para revelar imágenes pixel adorables — 100 nonogramas de solución única (5×5, 10×10, 15×15) y un Nonograma Diario 10×10 cada fecha. Anti-spoiler, reglas visuales, calendario de sellos, 4 idiomas, 4 temas. Los registros quedan en tu dispositivo.",
+   "keywords": [
+    "Nonograma Diario",
+    "nonograma",
+    "nonogram",
+    "puzle de imagen",
+    "picture cross",
+    "puzle pixel",
+    "puzle mental",
+    "puzle del día",
+    "puzle de números",
+    "puzle lógico",
+    "nonograma 10x10",
+    "nonograma 15x15",
+    "calendario de sellos",
+    "Daily Nonogram",
+    "com.triplej.dailynonogram"
+   ],
+   "langsLabel": "Coreano · English · 日本語 · Español",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

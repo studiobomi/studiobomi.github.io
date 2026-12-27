@@ -1,0 +1,430 @@
+{
+ "id": "daily-english",
+ "slug": "daily-english",
+ "package": "com.triplej.dailyenglish",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyenglish",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "EducationalApplication",
+ "colors": [
+  "#1848A8",
+  "#3FA9F5"
+ ],
+ "icon": "assets/apps/daily-english-icon.png",
+ "og": "assets/og/daily-english-{loc}.png",
+ "privacy": "daily-english-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-english/{loc}/01.webp",
+  "assets/shots/daily-english/{loc}/02.webp",
+  "assets/shots/daily-english/{loc}/03.webp",
+  "assets/shots/daily-english/{loc}/04.webp"
+ ],
+ "categories": [
+  "learning"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-quest",
+  "daily-note",
+  "daily-sudoku",
+  "daily-bible-copy"
+ ],
+ "releaseDate": "2026-12-17",
+ "version": "1.0.2",
+ "updatedAt": "2026-12-23",
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루영어",
+   "altName": "Daily English",
+   "sub": "매일 한 문장 영어회화",
+   "tagline": "하루 한 문장, 실전 영어 회화 1,020문장",
+   "short": "6개 카테고리 1,020문장의 실전 영어 회화를 원어민 TTS로 듣고 빈칸·뜻 퀴즈로 복습하며 매일 한 문장씩 익힙니다.",
+   "lead": "6개 카테고리 1,020문장의 실전 영어 회화를 듣고, 빈칸·뜻 퀴즈로 복습하며 매일 한 문장씩 익히는 영어 학습 앱입니다. 한국어 사용자를 위해 뜻·뉘앙스 팁·핵심 단어·대화 해설을 모두 한국어로 담았습니다.",
+   "chips": [
+    "1,020문장",
+    "원어민 TTS",
+    "빈칸·뜻 퀴즈"
+   ],
+   "problem": "영어 공부를 다시 시작하고 싶어도 무엇부터 해야 할지 막막하고, 하루에 몇 문장씩 꾸준히 이어 가기가 어렵습니다. 하루영어는 실생활에서 바로 쓰는 1,020문장을 매일 한 문장씩 듣고·풀고·복습하는 흐름으로 만들어 부담 없이 이어 갈 수 있게 합니다.",
+   "forWhom": [
+    "영어 회화를 다시 시작하고 싶은 직장인",
+    "여행·일상에서 바로 쓸 문장을 외우고 싶은 분",
+    "매일 짧게라도 꾸준히 영어를 공부하고 싶은 분"
+   ],
+   "features": [
+    [
+     "💬",
+     "6개 카테고리 1,020문장",
+     "각 카테고리 170문장씩, 뜻·뉘앙스 팁·핵심 단어와 A/B 대화로 구성된 실전 회화 문장을 담았습니다."
+    ],
+    [
+     "🔊",
+     "원어민 TTS 듣기",
+     "0.8·1.0·1.2배속 조절, 반복 재생, 대화별 듣기로 문장을 귀에 붙입니다."
+    ],
+    [
+     "✍️",
+     "빈칸 채우기 · 뜻 맞추기 퀴즈",
+     "배운 문장을 퀴즈로 확인하고, 틀리면 다시 시도하며 복습합니다."
+    ],
+    [
+     "🗓️",
+     "나의 여정 캘린더",
+     "출석과 기분을 캘린더에 기록하며 학습 습관을 이어 갑니다."
+    ],
+    [
+     "🇰🇷",
+     "한국어 전용 UI",
+     "한국어 사용자가 뜻과 해설을 빠르게 이해할 수 있도록 화면과 설명을 한국어로 구성했습니다."
+    ]
+   ],
+   "tips": [
+    "오늘의 문장을 듣고 따라 말한 뒤, 빈칸·뜻 퀴즈로 이해도를 확인해 보세요.",
+    "출퇴근길에는 0.8배속으로 다시 듣고, 여정 캘린더에 출석과 기분을 기록해 학습 습관을 이어 가세요."
+   ],
+   "diffs": [
+    "6개 카테고리 1,020문장의 실전 회화를 뜻·뉘앙스 팁·핵심 단어·A/B 대화 해설과 함께 담았어요.",
+    "0.8·1.0·1.2배속 TTS와 반복 재생, 빈칸·뜻 퀴즈로 듣기·풀이·복습을 한 앱에서 끝낼 수 있어요.",
+    "회원가입·로그인 없이 사용하고, 학습 기록은 기기 안에만 저장돼요."
+   ],
+   "faqs": [
+    [
+     "영어를 거의 못 해도 공부할 수 있나요?",
+     "네. 모든 문장에 한국어 뜻과 뉘앙스 팁, 핵심 단어, 대화 해설이 함께 있어 기초 단계부터 시작할 수 있습니다."
+    ],
+    [
+     "문장은 어떻게 들나요?",
+     "기기의 TTS 음성으로 문장을 듣고, 0.8배속·1.0배속·1.2배속과 반복 재생을 선택할 수 있습니다."
+    ],
+    [
+     "어떤 상황의 문장이 들어 있나요?",
+     "일상에서 바로 쓰는 회화를 6개 카테고리, 총 1,020문장으로 나누어 담았습니다."
+    ],
+    [
+     "매일 얼마나 공부하면 되나요?",
+     "하루 한 문장씩 듣고 따라 하는 것을 목표로 만들어졌습니다. 여유가 있으면 여러 문장을 이어서 학습해도 좋습니다."
+    ],
+    [
+     "개인정보를 수집하나요?",
+     "학습 기록은 기기 안에만 저장되며, 광고는 Google AdMob을 통해 제공됩니다. 자세한 내용은 개인정보처리방침에서 확인할 수 있습니다."
+    ]
+   ],
+   "seoTitle": "하루영어 — 매일 한 문장 실전 영어 회화 1,020문장 | Studio Bomi",
+   "seoDesc": "6개 카테고리 1,020문장의 실전 영어 회화를 원어민 TTS와 빈칸·뜻 퀴즈로 매일 한 문장씩 익히는 한국어 사용자 전용 영어 학습 앱.",
+   "keywords": [
+    "하루영어",
+    "영어 회화",
+    "영어 공부 앱",
+    "기초 영어",
+    "생활 영어",
+    "여행 영어",
+    "매일 영어",
+    "영어 문장 암기",
+    "영어 퀴즈",
+    "영어 듣기",
+    "Daily English",
+    "com.triplej.dailyenglish"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily English",
+   "altName": "하루영어",
+   "sub": "One sentence a day · Practical English conversation",
+   "tagline": "One sentence a day — 1,020 real-life English conversation sentences",
+   "short": "Listen to 1,020 practical English sentences across 6 categories with TTS, review with fill-in-the-blank and meaning quizzes, and learn one sentence a day.",
+   "lead": "Listen to 1,020 practical English conversation sentences across 6 categories, review them with fill-in-the-blank and meaning quizzes, and learn one sentence a day. Built for Korean speakers: meanings, nuance tips, key words, and dialogue explanations are all in Korean.",
+   "chips": [
+    "1,020 sentences",
+    "TTS listening",
+    "Fill-in-the-blank & meaning quizzes"
+   ],
+   "problem": "Getting back into English is hard when you don't know where to begin, and keeping up a daily habit is harder still. Daily English turns 1,020 sentences you can use right away into a simple routine: listen to one sentence a day, solve the quiz, and review.",
+   "forWhom": [
+    "Office workers who want to get back into English conversation",
+    "Travelers who want to memorize sentences they can use right away",
+    "Anyone who wants to study a little English every day"
+   ],
+   "features": [
+    [
+     "💬",
+     "6 categories, 1,020 sentences",
+     "170 sentences per category, each with a meaning, nuance tips, key words, and an A/B dialogue."
+    ],
+    [
+     "🔊",
+     "TTS listening",
+     "0.8×, 1.0×, and 1.2× speed, repeat playback, and dialogue-by-dialogue listening help sentences stick."
+    ],
+    [
+     "✍️",
+     "Fill-in-the-blank & meaning quizzes",
+     "Check what you learned with quizzes and retry until you get it right."
+    ],
+    [
+     "🗓️",
+     "My journey calendar",
+     "Record attendance and mood on a calendar to keep your study habit going."
+    ],
+    [
+     "🇰🇷",
+     "Korean-first UI",
+     "Screens and explanations are in Korean so you can grasp meanings and notes quickly."
+    ]
+   ],
+   "tips": [
+    "Listen to today's sentence, repeat it out loud, then check your understanding with the fill-in-the-blank and meaning quizzes.",
+    "On your commute, listen again at 0.8× speed and record attendance and mood on the journey calendar to keep the habit going."
+   ],
+   "diffs": [
+    "1,020 practical conversation sentences in 6 categories, each with a meaning, nuance tips, key words, and an A/B dialogue.",
+    "0.8×, 1.0×, and 1.2× TTS with repeat playback, plus fill-in-the-blank and meaning quizzes — listening, solving, and reviewing in one app.",
+    "No sign-up or login; your study records stay only on your device."
+   ],
+   "faqs": [
+    [
+     "Can I study even if I barely know English?",
+     "Yes. Every sentence comes with a Korean meaning, nuance tips, key words, and dialogue explanations, so you can start from the basics."
+    ],
+    [
+     "How do I listen to the sentences?",
+     "Sentences are played with your device's TTS voice. You can choose 0.8×, 1.0×, or 1.2× speed and repeat playback."
+    ],
+    [
+     "What kinds of sentences are included?",
+     "Everyday conversation sentences arranged in 6 categories, 1,020 sentences in total."
+    ],
+    [
+     "How much should I study each day?",
+     "The app is designed for one sentence a day: listen and repeat. If you have more time, feel free to study several sentences in a row."
+    ],
+    [
+     "Does it collect personal information?",
+     "Study records are stored only on your device, and ads are provided through Google AdMob. See the privacy policy for details."
+    ]
+   ],
+   "seoTitle": "Daily English — 1,020 Practical English Conversation Sentences | Studio Bomi",
+   "seoDesc": "Learn one sentence a day: 1,020 practical English conversation sentences in 6 categories with TTS listening and fill-in-the-blank & meaning quizzes. Korean-first English learning app.",
+   "keywords": [
+    "Daily English",
+    "English conversation",
+    "English learning app",
+    "basic English",
+    "everyday English",
+    "travel English",
+    "daily English practice",
+    "English sentence memorization",
+    "English quiz",
+    "English listening",
+    "com.triplej.dailyenglish"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハル英語",
+   "altName": "Daily English",
+   "sub": "毎日一文の英会話",
+   "tagline": "1日1文、実践的な英会話1,020文",
+   "short": "6カテゴリー1,020文の実践的な英語フレーズをネイティブ音声TTSで聞き、穴埋め・意味クイズで復習しながら毎日1文ずつ覚えます。",
+   "lead": "6カテゴリー1,020文の実践的な英会話を聞き、穴埋め・意味クイズで復習しながら、毎日1文ずつ身につける英語学習アプリです。韓国語話者のために、意味・ニュアンスのヒント・重要単語・会話の解説をすべて韓国語で収録しています。",
+   "chips": [
+    "1,020文",
+    "音声読み上げ（TTS）",
+    "穴埋め・意味クイズ"
+   ],
+   "problem": "英語の勉強をやり直したいけれど、何から始めればいいか分からないときがあります。ハル英語は、実生活ですぐ使える1,020文を1日1文ずつ、聞いて・解いて・復習する流れにして、無理なく続けられるようにしています。",
+   "forWhom": [
+    "英語の勉強をまた始めたい社会人の方",
+    "旅行や日常でそのまま使えるフレーズを覚えたい方",
+    "毎日少しでも英語を続けたい方"
+   ],
+   "features": [
+    [
+     "💬",
+     "6カテゴリー・1,020文",
+     "カテゴリーごとに170文、それぞれに意味・ニュアンスのヒント・重要単語・A/B会話が付いています。"
+    ],
+    [
+     "🔊",
+     "音声読み上げ（TTS）",
+     "0.8倍・1.0倍・1.2倍の速度、リピート再生、会話ごとの再生でフレーズを耳に残します。"
+    ],
+    [
+     "✍️",
+     "穴埋め・意味クイズ",
+     "クイズで覚えたかを確かめ、正解するまで何度でもやり直せます。"
+    ],
+    [
+     "🗓️",
+     "旅のカレンダー",
+     "カレンダーに出席と気分を記録して、学習の習慣を続けます。"
+    ],
+    [
+     "🇰🇷",
+     "韓国語ベースのUI",
+     "画面と解説が韓国語なので、意味や補足をすぐに理解できます。"
+    ]
+   ],
+   "tips": [
+    "今日の文を聞いて声に出して真似し、穴埋め・意味クイズで理解を確かめてみましょう。",
+    "通勤・通学の道中は0.8倍速でもう一度聞き、旅のカレンダーに出席と気分を記録して学習を続けましょう。"
+   ],
+   "diffs": [
+    "6カテゴリー1,020文の実践的な英会話を、意味・ニュアンスのヒント・重要単語・A/B会話の解説付きで収録しています。",
+    "0.8倍・1.0倍・1.2倍の音声読み上げとリピート再生、穴埋め・意味クイズで聞く・解く・復習までひとつにまとめています。",
+    "会員登録・ログイン不要で、学習記録は端末内にのみ保存されます。"
+   ],
+   "faqs": [
+    [
+     "英語がほとんどできなくても勉強できますか？",
+     "はい。すべての文に韓国語の意味・ニュアンスのヒント・重要単語・会話の解説が付いているので、基礎から始められます。"
+    ],
+    [
+     "文はどうやって聞けますか？",
+     "端末のTTS音声で再生します。0.8倍・1.0倍・1.2倍の速度を選び、リピート再生もできます。"
+    ],
+    [
+     "どんな文が収録されていますか？",
+     "6カテゴリーに分かれた日常会話文で、合計1,020文です。"
+    ],
+    [
+     "毎日どのくらい勉強すればいいですか？",
+     "1日1文を聞いてまねする設計です。時間がある日は続けて何文か学習しても構いません。"
+    ],
+    [
+     "個人情報を収集しますか？",
+     "学習記録は端末内にのみ保存され、広告は Google AdMob を通じて配信されます。詳しくはプライバシーポリシーをご覧ください。"
+    ]
+   ],
+   "seoTitle": "ハル英語 — 毎日1文・実践英会話1,020文 | Studio Bomi",
+   "seoDesc": "6カテゴリー1,020文の実践的な英会話を音声TTSと穴埋め・意味クイズで毎日1文ずつ学ぶ、韓国語話者向けの英語学習アプリ。",
+   "keywords": [
+    "ハル英語",
+    "英会話",
+    "英語学習アプリ",
+    "基礎英語",
+    "日常英会話",
+    "旅行英語",
+    "毎日英語",
+    "英語フレーズ暗記",
+    "英語クイズ",
+    "英語リスニング",
+    "Daily English",
+    "com.triplej.dailyenglish"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Inglés Diario",
+   "altName": "Daily English",
+   "sub": "Una frase al día · Inglés conversacional práctico",
+   "tagline": "Una frase al día: 1.020 frases de inglés real",
+   "short": "Escucha 1.020 frases prácticas de inglés conversacional en 6 categorías con TTS, repasa con ejercicios de completar y de significado y aprende una frase al día.",
+   "lead": "Escucha 1.020 frases prácticas de inglés conversacional en 6 categorías, repásalas con ejercicios de completar y de significado y aprende una frase al día. Está pensada para hablantes de coreano: significados, matices, palabras clave y explicaciones del diálogo están en coreano.",
+   "chips": [
+    "1.020 frases",
+    "Escucha con TTS",
+    "Ejercicios de completar y significado"
+   ],
+   "problem": "Volver a estudiar inglés cuesta cuando no sabes por dónde empezar. Inglés Diario convierte 1.020 frases útiles de la vida real en una rutina de una frase al día: escuchar, resolver y repasar.",
+   "forWhom": [
+    "Personas que quieren retomar la conversación en inglés",
+    "Viajeros que quieren memorizar frases listas para usar",
+    "Quien quiere practicar un poco de inglés cada día"
+   ],
+   "features": [
+    [
+     "💬",
+     "6 categorías, 1.020 frases",
+     "170 frases por categoría, cada una con significado, consejos de matiz, palabras clave y un diálogo A/B."
+    ],
+    [
+     "🔊",
+     "Escucha con TTS",
+     "Velocidad de 0,8×, 1,0× y 1,2×, repetición y escucha diálogo por diálogo para fijar las frases."
+    ],
+    [
+     "✍️",
+     "Ejercicios de completar y de significado",
+     "Comprueba lo aprendido con ejercicios y repítelos hasta acertar."
+    ],
+    [
+     "🗓️",
+     "Calendario personal",
+     "Registra tu asistencia y tu ánimo en el calendario para mantener el hábito de estudio."
+    ],
+    [
+     "🇰🇷",
+     "Interfaz en coreano",
+     "Pantallas y explicaciones en coreano para entender rápido los significados y las notas."
+    ]
+   ],
+   "tips": [
+    "Escucha la frase del día, repítela en voz alta y comprueba lo aprendido con los ejercicios de completar y de significado.",
+    "En el trayecto, vuelve a escucharla a 0,8× y anota tu sesión y tu ánimo en el calendario para mantener el hábito."
+   ],
+   "diffs": [
+    "1.020 frases prácticas en 6 categorías con significado, consejos de matiz, palabras clave y diálogo A/B.",
+    "Escucha a 0,8×, 1,0× y 1,2× con repetición, más ejercicios de completar y de significado en una sola app.",
+    "Sin registro ni inicio de sesión; los registros de estudio se guardan solo en tu dispositivo."
+   ],
+   "faqs": [
+    [
+     "¿Puedo estudiar si casi no sé inglés?",
+     "Sí. Cada frase incluye significado en coreano, consejos de matiz, palabras clave y explicación del diálogo, así que puedes empezar desde lo básico."
+    ],
+    [
+     "¿Cómo escucho las frases?",
+     "Se reproducen con la voz TTS del dispositivo. Puedes elegir 0,8×, 1,0× o 1,2× y activar la repetición."
+    ],
+    [
+     "¿Qué tipo de frases incluye?",
+     "Frases de conversación cotidiana organizadas en 6 categorías, 1.020 en total."
+    ],
+    [
+     "¿Cuánto debo estudiar al día?",
+     "La app está pensada para una frase al día: escuchar y repetir. Si tienes más tiempo, puedes estudiar varias seguidas."
+    ],
+    [
+     "¿Recopila información personal?",
+     "Los registros de estudio se guardan solo en tu dispositivo y los anuncios se muestran a través de Google AdMob. Consulta la política de privacidad."
+    ]
+   ],
+   "seoTitle": "Inglés Diario — 1.020 frases de inglés conversacional | Studio Bomi",
+   "seoDesc": "Aprende una frase al día: 1.020 frases prácticas de inglés en 6 categorías con TTS y ejercicios de completar y de significado. App de inglés con interfaz en coreano.",
+   "keywords": [
+    "Inglés Diario",
+    "inglés conversacional",
+    "app para aprender inglés",
+    "inglés básico",
+    "inglés cotidiano",
+    "inglés para viajar",
+    "práctica diaria de inglés",
+    "memorizar frases en inglés",
+    "cuestionario de inglés",
+    "comprensión auditiva",
+    "Daily English",
+    "com.triplej.dailyenglish"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

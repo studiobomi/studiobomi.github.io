@@ -1,0 +1,456 @@
+{
+ "id": "daily-note",
+ "slug": "daily-note",
+ "package": "com.triplej.dailynote",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailynote",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "ProductivityApplication",
+ "colors": [
+  "#F28B82",
+  "#2E5CFF"
+ ],
+ "icon": "assets/apps/daily-note-icon.png",
+ "og": "assets/og/daily-note-{loc}.png",
+ "privacy": "daily-note-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-note/{loc}/01.webp",
+  "assets/shots/daily-note/{loc}/02.webp",
+  "assets/shots/daily-note/{loc}/03.webp",
+  "assets/shots/daily-note/{loc}/04.webp"
+ ],
+ "categories": [
+  "productivity"
+ ],
+ "popular": true,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-diary",
+  "daily-quest",
+  "daily-greetings",
+  "pet-diary"
+ ],
+ "releaseDate": "2026-12-25",
+ "version": "1.0.3",
+ "updatedAt": "2026-12-25",
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  6
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루노트",
+   "altName": "Daily Note",
+   "sub": "심플 메모·체크리스트·폴더 정리",
+   "tagline": "생각나는 순간 바로 적는 심플 노트 — 빠른 메모·체크리스트·폴더 정리",
+   "short": "빠른 메모와 체크리스트, 폴더·태그 정리, 파스텔 컬러 카드 6종, 검색·휴지통·JSON 백업까지. 모든 노트는 기기 안에만 저장됩니다.",
+   "lead": "하루노트는 생각나는 순간 바로 적을 수 있는 심플한 무료 메모·체크리스트 노트 앱입니다. 오른쪽 아래 + 버튼으로 바로 쓰고 입력하는 대로 자동 저장되며, 텍스트를 체크리스트로 바꿔 할 일을 한 화면에서 체크할 수 있습니다. 폴더와 태그로 정리하고 파스텔 컬러 카드 6종과 상단 고정으로 중요한 노트를 구분해 보세요. 회원가입도 로그인도 없고, 모든 노트는 기기 안에만 저장됩니다.",
+   "chips": [
+    "빠른 메모",
+    "체크리스트",
+    "폴더·태그"
+   ],
+   "problem": "아이디어나 장 볼 목록을 떠올린 순간 앱을 열어 적기까지 여러 단계가 필요하면 그냥 잊어버리게 됩니다. 하루노트는 오른쪽 아래 + 버튼으로 바로 쓰고 입력하는 대로 자동 저장되어, 떠오른 순간의 빠른 메모부터 폴더·태그로 정리하는 체크리스트까지 가볍게 이어 갈 수 있습니다.",
+   "forWhom": [
+    "생각나는 순간 떠오른 아이디어를 빠르게 적어 두고 싶은 분",
+    "할 일을 체크리스트로 남기고 폴더별로 깔끔하게 정리하고 싶은 분",
+    "계정·클라우드 없이 기기 안에만 노트를 보관하고 싶은 분"
+   ],
+   "features": [
+    [
+     "✍️",
+     "빠른 메모 — 생각나는 순간 바로",
+     "오른쪽 아래 + 버튼으로 바로 쓰고 입력하는 대로 자동 저장합니다. 우측 상단 ✓ 저장 버튼을 누르면 기다림 없이 즉시 저장되고, 제목(선택)·본문·글자 수·수정 시각을 보여 줍니다. 비어 있는 메모는 나갈 때 자동으로 정리됩니다."
+    ],
+    [
+     "✅",
+     "체크리스트 — 할 일은 한 화면에서",
+     "텍스트를 체크리스트 모드로 바꿔 항목을 추가·체크·삭제합니다. 체크한 항목은 자동으로 아래로 내려가 남은 할 일이 한눈에 보이고, 카드와 편집기에 \"2/5 완료\"처럼 진행률을 표시합니다."
+    ],
+    [
+     "📁",
+     "폴더와 태그로 정리",
+     "기본 폴더 3종(일상·아이디어·할 일)에 나만의 폴더를 더하고 이름을 바꾸거나 삭제할 수 있습니다. 폴더를 삭제하면 안의 노트는 지워지지 않고 미분류로 옮겨지며, 태그를 붙여 검색을 더 쉽게 합니다."
+    ],
+    [
+     "🔍",
+     "찾기와 보기",
+     "제목·본문·체크리스트 항목까지 한 번에 검색하고, 수정순·작성순·제목순으로 정렬합니다. 리스트 보기와 그리드(2열) 보기를 오가며 볼 수 있습니다."
+    ],
+    [
+     "🗂️",
+     "JSON 백업 · 텍스트 공유",
+     "모든 노트와 폴더를 JSON 백업으로 공유·복사·복원합니다. 별도의 저장소 권한 없이 동작하며, 노트는 텍스트로 바로 공유할 수 있습니다."
+    ]
+   ],
+   "tips": [
+    "오른쪽 아래 + 버튼으로 떠오른 내용을 바로 적고, 제목과 파스텔 색을 입혀 폴더에 넣어 보세요.",
+    "할 일은 체크리스트 모드로 바꿔 하나씩 체크하고, 검색과 태그로 나중에 쉽게 찾아보세요."
+   ],
+   "diffs": [
+    "오른쪽 아래 + 버튼으로 바로 쓰고 입력하는 대로 자동 저장되며, 텍스트를 체크리스트로 바꿀 수 있는 심플한 구조예요.",
+    "폴더·태그, 파스텔 컬러 카드 6종, 상단 고정, 검색·정렬, 휴지통, JSON 백업을 갖췄어요.",
+    "회원가입·로그인 없이 노트·폴더·설정이 기기 안에만 저장돼요. 사진·저장소·카메라·마이크·알림 권한을 요청하지 않아요."
+   ],
+   "faqs": [
+    [
+     "하루노트는 어떤 앱인가요?",
+     "생각나는 순간 바로 적는 빠른 메모, 체크리스트, 폴더·태그 정리, 파스텔 컬러 카드, 검색, 휴지통, JSON 백업을 담은 무료 노트 앱입니다. 회원가입이나 로그인 없이 바로 쓸 수 있고, 모든 노트는 기기 안에만 저장됩니다."
+    ],
+    [
+     "하루일기와 무엇이 다른가요?",
+     "하루일기는 감정 스티커와 데코로 꾸미는 일기 앱이고, 하루노트는 빠른 메모와 체크리스트, 폴더 정리에 집중한 노트 앱입니다. 두 앱은 서로 별개의 앱이며 함께 쓰면 더 좋습니다."
+    ],
+    [
+     "노트는 자동으로 저장되나요?",
+     "네. 입력하는 대로 자동 저장되고, 우측 상단 ✓ 저장 버튼을 누르면 기다림 없이 바로 저장됩니다. 앱을 백그라운드로 보낼 때도 즉시 저장하며, 비어 있는 메모는 나갈 때 자동으로 정리됩니다."
+    ],
+    [
+     "체크리스트는 어떻게 쓰나요?",
+     "편집기에서 텍스트를 체크리스트 모드로 바꾸고 항목을 추가·체크·삭제합니다. 체크한 항목은 자동으로 아래로 내려가 남은 할 일이 한눈에 보이고, 카드와 편집기에 2/5 완료처럼 진행률이 표시됩니다."
+    ],
+    [
+     "폴더를 지우면 안의 노트는 어떻게 되나요?",
+     "폴더를 삭제해도 안의 노트는 지워지지 않고 미분류로 옮겨집니다. 기본 폴더 3종(일상·아이디어·할 일) 외에 나만의 폴더를 더하고 이름을 바꾸거나 삭제할 수 있습니다."
+    ]
+   ],
+   "seoTitle": "하루노트 — 심플 메모·체크리스트·폴더 정리 | Studio Bomi",
+   "seoDesc": "빠른 메모와 체크리스트, 폴더·태그 정리, 파스텔 컬러 카드 6종, 검색·휴지통·JSON 백업까지. 모든 노트는 기기 안에만 저장되는 무료 노트 앱.",
+   "keywords": [
+    "하루노트",
+    "메모 앱",
+    "메모장",
+    "심플 메모",
+    "체크리스트",
+    "할 일 목록",
+    "투두리스트",
+    "노트 앱",
+    "폴더 정리",
+    "컬러 메모",
+    "태그 메모",
+    "JSON 백업",
+    "오프라인 메모",
+    "다크 모드 메모",
+    "무료 메모장",
+    "Daily Note",
+    "notes app",
+    "memo app",
+    "com.triplej.dailynote"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Note",
+   "altName": "하루노트",
+   "sub": "Notes · Checklists · Folders",
+   "tagline": "Quick notes, checklists and folders — a simple notebook for the moment a thought hits",
+   "short": "Quick notes, checklists, folders and tags, 6 pastel note colors, search, Trash and JSON backup. Every note stays on your device.",
+   "lead": "Daily Note is a simple, free notes and checklist app you can write in the moment a thought hits. Tap + at the bottom right to start writing — everything saves automatically as you type — and switch a note to Checklist mode to tick off to-dos on one screen. Organize with folders and tags, tell important notes apart with 6 pastel card colors, and pin them to the top. No sign-up, no login, and every note stays on your device.",
+   "chips": [
+    "Quick notes",
+    "Checklists",
+    "Folders & tags"
+   ],
+   "problem": "If jotting down an idea or a shopping list takes several steps, it gets forgotten. Daily Note opens + at the bottom right so you can write the moment it hits and saves as you type — from a quick memo to checklists sorted into folders and tags, it stays light to use.",
+   "forWhom": [
+    "Anyone who wants to jot down an idea the moment it hits",
+    "Anyone who wants to-dos as checklists, tidied into folders",
+    "Anyone who wants notes kept only on their device — no account, no cloud"
+   ],
+   "features": [
+    [
+     "✍️",
+     "Quick notes — write the moment it hits",
+     "Tap + at the bottom right to start writing; everything saves automatically as you type. Tap the ✓ Save button at the top to save right away, and see the optional title, body, character count and edited time. Empty notes are cleaned up when you leave."
+    ],
+    [
+     "✅",
+     "Checklists — to-dos on one screen",
+     "Switch a note to Checklist mode and add, check or remove items. Checked items move to the bottom so the remaining to-dos stand out, and the card and editor show progress like 2/5 done."
+    ],
+    [
+     "📁",
+     "Organize with folders and tags",
+     "Start with 3 default folders (Daily, Ideas, To-do) and add your own — rename or delete any folder. Deleting a folder does not delete its notes; they move to Uncategorized. Tags make searching easier."
+    ],
+    [
+     "🔍",
+     "Find and view",
+     "Search titles, body text and checklist items at once, and sort by Edited, Created or Title. Switch between list view and a 2-column grid."
+    ],
+    [
+     "🗂️",
+     "JSON backup · text share",
+     "Share, copy and restore a JSON backup of all notes and folders. It works without any storage permission, and any note can be shared as text."
+    ]
+   ],
+   "tips": [
+    "Tap + at the bottom right to write it down, then give it a title and a pastel color and file it in a folder.",
+    "Switch to-dos to Checklist mode to tick them off one by one, and use search and tags to find them later."
+   ],
+   "diffs": [
+    "A + button at the bottom right starts a note instantly, saves as you type, and can switch the text to a checklist.",
+    "Folders and tags, 6 pastel card colors, pin to top, search and sort, Trash, and JSON backup.",
+    "No sign-up or login; notes, folders, and settings stay on your device only. No photo, storage, camera, microphone or notification permission is requested."
+   ],
+   "faqs": [
+    [
+     "What kind of app is Daily Note?",
+     "Daily Note is a free notes app with quick memos, checklists, folder and tag organization, pastel color cards, search, Trash and JSON backup. No sign-up or login, and every note stays on your device."
+    ],
+    [
+     "How is it different from Daily Diary?",
+     "Daily Diary is a journal app you decorate with mood stickers and deco; Daily Note focuses on quick notes, checklists and folder organization. They are two separate apps and work well together."
+    ],
+    [
+     "Do notes save automatically?",
+     "Yes. Everything saves automatically as you type, and the ✓ Save button at the top saves right away. Notes are also saved immediately when the app goes to the background, and empty notes are cleaned up when you leave."
+    ],
+    [
+     "How do checklists work?",
+     "In the editor, switch text to Checklist mode and add, check or remove items. Checked items move to the bottom so remaining to-dos stand out, and the card and editor show progress like 2/5 done."
+    ],
+    [
+     "What happens to notes in a folder I delete?",
+     "Deleting a folder does not delete its notes — they move to Uncategorized. Besides the 3 default folders (Daily, Ideas, To-do), you can add your own folders and rename or delete them."
+    ]
+   ],
+   "seoTitle": "Daily Note — Simple Notes, Checklists & Folders | Studio Bomi",
+   "seoDesc": "Quick notes, checklists, folders and tags, 6 pastel card colors, search, Trash and JSON backup. A free notes app where every note stays on your device.",
+   "keywords": [
+    "Daily Note",
+    "notes app",
+    "memo app",
+    "notepad",
+    "checklist",
+    "to-do list",
+    "simple notes",
+    "color notes",
+    "folder notes",
+    "tag notes",
+    "offline notes",
+    "note taking",
+    "JSON backup",
+    "dark mode notes",
+    "free notepad",
+    "com.triplej.dailynote"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハルノート",
+   "altName": "Daily Note",
+   "sub": "シンプルメモ・チェックリスト・フォルダ整理",
+   "tagline": "思いついた瞬間にすぐ書くシンプルノート — クイックメモ・チェックリスト・フォルダ整理",
+   "short": "クイックメモとチェックリスト、フォルダ・タグ整理、パステルカラーのカード6種、検索・ゴミ箱・JSONバックアップまで。すべてのノートは端末内にのみ保存されます。",
+   "lead": "ハルノートは、思いついた瞬間にすぐ書けるシンプルな無料のメモ・チェックリストアプリです。右下の＋ボタンですぐ書き始められ、入力と同時に自動保存。テキストをチェックリストに切り替えて、やることを1画面でチェックできます。フォルダとタグで整理し、パステルカラーカード6種と上部固定で大切なノートを見分けましょう。会員登録もログインもなく、すべてのノートは端末内にのみ保存されます。",
+   "chips": [
+    "クイックメモ",
+    "チェックリスト",
+    "フォルダ・タグ"
+   ],
+   "problem": "思いついたアイデアや買い物リストを、アプリを開いてから記録するまでが面倒だと、そのまま忘れてしまいます。ハルノートは右下の＋ですぐ書けて入力と同時に自動保存されるので、思いついた瞬間のメモから、フォルダ・タグで整理するチェックリストまで、ひとつのアプリで軽やかに続けられます。",
+   "forWhom": [
+    "思いついた瞬間にアイデアをすぐ書き留めたい方",
+    "やることをチェックリストにしてフォルダ別にきれいに整理したい方",
+    "アカウント・クラウドなしでノートを端末内だけに保管したい方"
+   ],
+   "features": [
+    [
+     "✍️",
+     "クイックメモ — 思いついた瞬間に書く",
+     "右下の＋をタップしてすぐ書き始めると、入力と同時に自動保存されます。上部の保存ボタンですぐ保存でき、任意のタイトル・本文・文字数・編集時刻も表示。空のノートは離れるときに片付けられます。"
+    ],
+    [
+     "✅",
+     "チェックリスト — やることを1画面で",
+     "ノートをチェックリストモードに切り替えて項目を追加・チェック・削除。チェックした項目は下へ移動して残りのやることが目立ち、カードとエディターに 2/5 のような進捗が表示されます。"
+    ],
+    [
+     "📁",
+     "フォルダとタグで整理",
+     "毎日・アイデア・やることの3つの既定フォルダから始められ、自分のフォルダを追加して名前変更・削除もできます。フォルダを削除してもノートは消えず、未分類へ移動します。タグは検索を便利にします。"
+    ],
+    [
+     "🔍",
+     "検索と表示",
+     "タイトル・本文・チェックリストの項目をまとめて検索し、編集日・作成日・タイトルで並べ替えできます。リスト表示と2列グリッドを切り替えられます。"
+    ],
+    [
+     "🗂️",
+     "JSONバックアップ・テキスト共有",
+     "すべてのノートとフォルダのJSONバックアップを共有・コピー・復元でき、ストレージの権限は不要です。ノートはテキストとしても共有できます。"
+    ]
+   ],
+   "tips": [
+    "右下の＋で思いついた内容をすぐ書き、タイトルと色を付けてフォルダに入れてみましょう。",
+    "やることはチェックリストモードに切り替えてチェックし、検索やタグで後から見つけやすくしておきましょう。"
+   ],
+   "diffs": [
+    "右下の＋ですぐ書けて入力と同時に自動保存、テキストをチェックリストに切り替えられるシンプル設計です。",
+    "フォルダ・タグ、パステルカラーカード6種、上部固定、検索・並べ替え・ゴミ箱・JSONバックアップを備えています。",
+    "会員登録・ログインなしで、ノート・フォルダ・設定は端末内にのみ保存されます。写真・ストレージ・カメラ・マイク・通知の権限は求めません。"
+   ],
+   "faqs": [
+    [
+     "ハルノートはどんなアプリですか？",
+     "クイックメモ、チェックリスト、フォルダ・タグ整理、パステルカラーのカード、検索、ゴミ箱、JSONバックアップを備えた無料のメモアプリです。会員登録・ログインなしで、すべてのノートは端末内にのみ保存されます。"
+    ],
+    [
+     "ハル日記との違いは何ですか？",
+     "ハル日記は感情スタンプとデコで飾る日記アプリ、ハルノートはクイックメモ・チェックリスト・フォルダ整理に焦点を当てています。別々のアプリで、一緒に使うと便利です。"
+    ],
+    [
+     "ノートは自動保存されますか？",
+     "はい。入力と同時に自動保存され、上部の保存ボタンですぐ保存することもできます。アプリがバックグラウンドに回ったときもすぐ保存され、空のノートは離れるときに片付けられます。"
+    ],
+    [
+     "チェックリストはどう使いますか？",
+     "エディターでテキストをチェックリストモードに切り替え、項目を追加・チェック・削除します。チェックした項目は下へ移動し、カードとエディターに 2/5 のような進捗が表示されます。"
+    ],
+    [
+     "バックアップはできますか？",
+     "はい。JSONバックアップを共有・コピーしてすべてのノートとフォルダをテキストとして保管でき、復元も可能です。ストレージの権限は必要ありません。"
+    ]
+   ],
+   "seoTitle": "ハルノート — シンプルメモ・チェックリスト・フォルダ整理 | Studio Bomi",
+   "seoDesc": "クイックメモとチェックリスト、フォルダ・タグ整理、パステルカラーのカード6種、検索・ゴミ箱・JSONバックアップまで。すべてのノートは端末内にのみ保存される無料のノートアプリ。",
+   "keywords": [
+    "ハルノート",
+    "メモアプリ",
+    "メモ帳",
+    "シンプルメモ",
+    "チェックリスト",
+    "やることリスト",
+    "ToDoリスト",
+    "ノートアプリ",
+    "フォルダ整理",
+    "カラーメモ",
+    "タグメモ",
+    "JSONバックアップ",
+    "オフラインメモ",
+    "ダークモード メモ",
+    "無料メモ帳",
+    "Daily Note",
+    "notes app",
+    "memo app",
+    "com.triplej.dailynote"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Notas Diarias",
+   "altName": "Daily Note",
+   "sub": "Notas rápidas · Listas de tareas · Carpetas",
+   "tagline": "Notas rápidas, listas de tareas y carpetas: un cuaderno simple para cuando llega la idea",
+   "short": "Notas rápidas, listas de tareas, carpetas y etiquetas, 6 colores pastel, búsqueda, Papelera y copia de seguridad JSON. Cada nota queda en tu dispositivo.",
+   "lead": "Notas Diarias es una app de notas y listas de tareas sencilla y gratis para escribir en el momento en que llega la idea. Toca + abajo a la derecha para escribir: todo se guarda automáticamente mientras escribes, y puedes cambiar una nota a modo Lista para marcar pendientes en una sola pantalla. Organiza con carpetas y etiquetas, distingue las notas importantes con 6 colores pastel y fíjalas arriba. Sin registro ni inicio de sesión, y cada nota queda en tu dispositivo.",
+   "chips": [
+    "Notas rápidas",
+    "Listas de tareas",
+    "Carpetas y etiquetas"
+   ],
+   "problem": "Si apuntar una idea o una lista de la compra cuesta varios pasos, acabas olvidándola. Notas Diarias abre un + en la esquina que permite escribir al instante y guarda mientras escribes, para que la nota rápida y la lista con carpetas y etiquetas se manejen con soltura en una sola app.",
+   "forWhom": [
+    "Quien quiere apuntar una idea en el momento en que aparece",
+    "Quien quiere sus pendientes como listas de tareas ordenadas en carpetas",
+    "Quien quiere guardar sus notas solo en su dispositivo, sin cuenta ni nube"
+   ],
+   "features": [
+    [
+     "✍️",
+     "Notas rápidas — escribe al instante",
+     "Toca + abajo a la derecha para empezar a escribir; todo se guarda automáticamente mientras escribes. El botón Guardar de arriba guarda al momento y ves el título opcional, el cuerpo, el contador de caracteres y la hora de edición. Las notas vacías se limpian al salir."
+    ],
+    [
+     "✅",
+     "Listas de tareas — pendientes en una pantalla",
+     "Cambia una nota a modo Lista y añade, marca o quita elementos. Los marcados bajan al final para que destaquen los pendientes, y la tarjeta y el editor muestran el progreso, por ejemplo 2/5."
+    ],
+    [
+     "📁",
+     "Organiza con carpetas y etiquetas",
+     "Empieza con 3 carpetas predeterminadas (Diario, Ideas, Tareas) y añade las tuyas: renombra o borra cualquiera. Borrar una carpeta no borra sus notas; pasan a Sin categoría. Las etiquetas facilitan la búsqueda."
+    ],
+    [
+     "🔍",
+     "Buscar y ver",
+     "Busca a la vez en títulos, cuerpo y elementos de la lista, y ordena por Editado, Creado o Título. Cambia entre vista de lista y cuadrícula de 2 columnas."
+    ],
+    [
+     "🗂️",
+     "Copia de seguridad JSON · compartir texto",
+     "Comparte, copia y restaura una copia JSON de todas las notas y carpetas sin ningún permiso de almacenamiento, y comparte cualquier nota como texto."
+    ]
+   ],
+   "tips": [
+    "Escribe lo que se te ocurra con el + de la esquina, ponle título y color e insértalo en una carpeta.",
+    "Cambia las tareas a modo Lista para marcarlas y usa búsqueda y etiquetas para encontrarlas después."
+   ],
+   "diffs": [
+    "El + de la esquina permite escribir al instante, guarda mientras escribes y convierte el texto en lista de tareas.",
+    "Carpetas y etiquetas, 6 colores pastel, fijar arriba, búsqueda, orden, Papelera y copia de seguridad JSON.",
+    "Sin registro ni inicio de sesión; notas, carpetas y ajustes se guardan solo en tu dispositivo. No pide permisos de fotos, almacenamiento, cámara, micrófono ni notificaciones."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipo de app es Notas Diarias?",
+     "Es una app de notas gratis con notas rápidas, listas de tareas, carpetas y etiquetas, tarjetas de color pastel, búsqueda, Papelera y copia de seguridad JSON. Sin registro ni inicio de sesión, y cada nota queda en tu dispositivo."
+    ],
+    [
+     "¿En qué se diferencia de Diario de Emociones?",
+     "Diario de Emociones es una app de diario que se decora con stickers de ánimo; Notas Diarias se centra en notas rápidas, listas de tareas y organización por carpetas. Son dos apps separadas que funcionan muy bien juntas."
+    ],
+    [
+     "¿Las notas se guardan solas?",
+     "Sí. Todo se guarda automáticamente mientras escribes, y el botón Guardar de arriba guarda al momento. También se guarda al pasar la app a segundo plano y las notas vacías se limpian al salir."
+    ],
+    [
+     "¿Cómo funcionan las listas de tareas?",
+     "En el editor, cambia el texto a modo Lista y añade, marca o quita elementos. Los marcados bajan al final y la tarjeta y el editor muestran el progreso, por ejemplo 2/5."
+    ],
+    [
+     "¿Puedo hacer copias de seguridad?",
+     "Sí. Usa Compartir copia JSON / Copiar copia JSON para guardar todas las notas y carpetas como texto y Restaurar copia JSON para recuperarlas. No hace falta permiso de almacenamiento."
+    ]
+   ],
+   "seoTitle": "Notas Diarias — notas simples, listas de tareas y carpetas | Studio Bomi",
+   "seoDesc": "Notas rápidas, listas de tareas, carpetas y etiquetas, 6 colores pastel, búsqueda, Papelera y copia de seguridad JSON. App de notas gratis donde cada nota queda en tu dispositivo.",
+   "keywords": [
+    "Notas Diarias",
+    "app de notas",
+    "app de memo",
+    "bloc de notas",
+    "lista de tareas",
+    "lista de pendientes",
+    "notas simples",
+    "notas de colores",
+    "notas por carpetas",
+    "notas con etiquetas",
+    "notas sin conexión",
+    "tomar notas",
+    "copia de seguridad JSON",
+    "modo oscuro",
+    "bloc gratis",
+    "Daily Note",
+    "notes app",
+    "memo app",
+    "com.triplej.dailynote"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

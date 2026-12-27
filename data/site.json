@@ -1,0 +1,1714 @@
+{
+ "brand": "Studio Bomi",
+ "baseUrl": "https://studiobomi.github.io",
+ "email": "esizjh@gmail.com",
+ "playDeveloperUrl": "https://play.google.com/store/apps/dev?id=5362761562822940420",
+ "updated": "2026-12-27",
+ "locales": [
+  "ko",
+  "en",
+  "ja",
+  "es"
+ ],
+ "defaultLocale": "ko",
+ "localeNames": {
+  "ko": "한국어",
+  "en": "English",
+  "ja": "日本語",
+  "es": "Español"
+ },
+ "htmlLang": {
+  "ko": "ko-KR",
+  "en": "en",
+  "ja": "ja",
+  "es": "es"
+ },
+ "ogLocale": {
+  "ko": "ko_KR",
+  "en": "en_US",
+  "ja": "ja_JP",
+  "es": "es_ES"
+ },
+ "categories": [
+  {
+   "slug": "faith",
+   "emoji": "🕊️",
+   "colors": [
+    "#9A6B3C",
+    "#E0AC4A"
+   ],
+   "order": 1,
+   "i18n": {
+    "ko": {
+     "name": "신앙·묵상",
+     "tagline": "성경·불경·찬송·기도로 하루를 채우는 앱",
+     "desc": "매일의 말씀과 법문, 오르간 반주 클래식 찬송, 상황별 기도문, 성경·불경 필사까지 — 신앙의 시간을 돕는 6개 앱."
+    },
+    "en": {
+     "name": "Faith & Devotion",
+     "tagline": "Bible, sutra, hymn and prayer apps for a centered day",
+     "desc": "Daily scripture and teachings, classic hymns with organ, prayers for every moment, and Bible and sutra copywork — 6 apps for time in faith."
+    },
+    "ja": {
+     "name": "信仰・黙想",
+     "tagline": "聖書・仏典・讃美歌・祈りで一日を満たすアプリ",
+     "desc": "毎日の御言葉と法話、オルガン伴奏のクラシック讃美歌、場面ごとの祈り、聖書・仏典の写経まで — 信仰の時間を助ける6つのアプリ。"
+    },
+    "es": {
+     "name": "Fe y devoción",
+     "tagline": "Apps de Biblia, sutras, himnos y oración para un día con calma",
+     "desc": "Escritura y enseñanzas diarias, himnos clásicos con órgano, oraciones para cada momento y copia de la Biblia y los sutras: 6 apps para el tiempo de fe."
+    }
+   }
+  },
+  {
+   "slug": "learning",
+   "emoji": "📚",
+   "colors": [
+    "#3B6FFF",
+    "#4FC3FF"
+   ],
+   "order": 2,
+   "i18n": {
+    "ko": {
+     "name": "학습·교육",
+     "tagline": "영어 회화와 종이접기, 매일 조금씩 늘리는 배움",
+     "desc": "실생활 영어 회화 1,020문장과 198단계 무기 종이접기 도안까지 — 배우고 만들어 보는 2개 앱."
+    },
+    "en": {
+     "name": "Learning & Kids",
+     "tagline": "English conversation and origami — a little learning every day",
+     "desc": "1,020 practical English sentences and 198 origami folding steps — 2 apps to learn and make."
+    },
+    "ja": {
+     "name": "学習・教育",
+     "tagline": "英会話とおりがみ、毎日少しずつ増やす学び",
+     "desc": "実践的な英会話1,020文と198ステップの武器おりがみ — 学んで作る2つのアプリ。"
+    },
+    "es": {
+     "name": "Aprendizaje y niños",
+     "tagline": "Inglés conversacional y origami: aprender un poco cada día",
+     "desc": "1.020 frases prácticas de inglés y 198 pasos de origami: 2 apps para aprender y crear."
+    }
+   }
+  },
+  {
+   "slug": "games",
+   "emoji": "🎮",
+   "colors": [
+    "#C26A1C",
+    "#E0A23A"
+   ],
+   "order": 3,
+   "i18n": {
+    "ko": {
+     "name": "게임·퍼즐",
+     "tagline": "스도쿠·노노그램·픽셀 색칠, 두뇌를 깨우는 무한 퍼즐",
+     "desc": "매일 새로 나오는 오늘의 스도쿠와 유일해 노노그램 100종, 25종 픽셀아트 색칠까지 — 오프라인에서도 즐기는 3개 퍼즐 앱."
+    },
+    "en": {
+     "name": "Games & Puzzles",
+     "tagline": "Sudoku, nonogram and pixel coloring — endless brain puzzles",
+     "desc": "A fresh Daily Sudoku, 100 unique nonograms and 25 pixel-art designs — 3 offline-friendly puzzle apps."
+    },
+    "ja": {
+     "name": "ゲーム・パズル",
+     "tagline": "数独・ノノグラム・ピクセルぬりえ、脳を起こす無限パズル",
+     "desc": "毎日新しい今日の数独と唯一解ノノグラム100種、25種のピクセルアートぬりえ — オフラインでも楽しめる3つのパズルアプリ。"
+    },
+    "es": {
+     "name": "Juegos y puzles",
+     "tagline": "Sudoku, nonogramas y pixel art: puzles infinitos para la mente",
+     "desc": "Un Sudoku del día nuevo, 100 nonogramas únicos y 25 diseños pixel art: 3 apps de puzles para jugar también sin conexión."
+    }
+   }
+  },
+  {
+   "slug": "pets",
+   "emoji": "🐾",
+   "colors": [
+    "#1F7A64",
+    "#F29A7C"
+   ],
+   "order": 4,
+   "i18n": {
+    "ko": {
+     "name": "반려동물",
+     "tagline": "예방접종부터 산책·사진 일기까지, 우리 아이의 기록",
+     "desc": "접종·약·체중·진료비를 담는 건강수첩과 원터치 체크·산책 타이머·사진 일기 — 반려동물 보호자를 위한 2개 앱."
+    },
+    "en": {
+     "name": "Pets",
+     "tagline": "From vaccinations to walks and photo diaries — records for your pet",
+     "desc": "A health passport for vaccines, meds, weight and vet costs, plus one-touch checks, a walk timer and a photo diary — 2 apps for pet owners."
+    },
+    "ja": {
+     "name": "ペット",
+     "tagline": "予防接種から散歩・写真日記まで、うちの子の記録",
+     "desc": "予防接種・薬・体重・診療費の健康手帳と、ワンタッチチェック・散歩タイマー・写真日記 — ペットの保護者のための2つのアプリ。"
+    },
+    "es": {
+     "name": "Mascotas",
+     "tagline": "De las vacunas a los paseos y el diario con fotos: registros para tu mascota",
+     "desc": "Un pasaporte de salud con vacunas, medicación, peso y gastos veterinarios, y marcas con un toque, temporizador de paseo y diario con fotos: 2 apps para dueños de mascotas."
+    }
+   }
+  },
+  {
+   "slug": "productivity",
+   "emoji": "✅",
+   "colors": [
+    "#E06A6A",
+    "#2E5CFF"
+   ],
+   "order": 5,
+   "i18n": {
+    "ko": {
+     "name": "생산성·노트",
+     "tagline": "빠른 메모·체크리스트와 게임형 할 일 퀘스트",
+     "desc": "메모·체크리스트·폴더 정리 노트와 캐릭터를 키우는 게임형 투두리스트 — 할 일을 가볍게 끝내는 2개 앱."
+    },
+    "en": {
+     "name": "Productivity & Notes",
+     "tagline": "Quick notes, checklists and a gamified to-do RPG",
+     "desc": "A simple notes and checklist app and a gamified to-do list with characters to raise — 2 apps to get things done lightly."
+    },
+    "ja": {
+     "name": "生産性・ノート",
+     "tagline": "クイックメモ・チェックリストとゲーム型のやることクエスト",
+     "desc": "メモ・チェックリスト・フォルダ整理のノートと、キャラクターを育てるゲーム型ToDoリスト — やることを軽やかに終える2つのアプリ。"
+    },
+    "es": {
+     "name": "Productividad y notas",
+     "tagline": "Notas rápidas, listas de tareas y un to-do RPG",
+     "desc": "Una app de notas y listas de tareas y una lista de tareas gamificada con personajes que criar: 2 apps para resolver las tareas con ligereza."
+    }
+   }
+  },
+  {
+   "slug": "daily",
+   "emoji": "🌿",
+   "colors": [
+    "#C76D5C",
+    "#6C9A8B"
+   ],
+   "order": 6,
+   "i18n": {
+    "ko": {
+     "name": "일상·기록",
+     "tagline": "건강 기록·감정 일기·인사 카드·운세까지 매일의 작은 습관",
+     "desc": "혈압·혈당 기록, 감정 스티커 일기, 인사 카드 메이커, 오늘의 타로와 운세 — 일상을 기록하고 나누는 4개 앱."
+    },
+    "en": {
+     "name": "Everyday & Lifestyle",
+     "tagline": "Health logs, mood diary, greeting cards and daily tarot",
+     "desc": "A blood pressure and glucose log, a mood sticker diary, a greeting card maker, and daily tarot and fortune — 4 apps to record and share everyday life."
+    },
+    "ja": {
+     "name": "暮らし・記録",
+     "tagline": "健康記録・感情日記・挨拶カード・占いまで、毎日の小さな習慣",
+     "desc": "血圧・血糖の記録、感情スタンプ日記、挨拶カードメーカー、今日のタロットと運勢 — 暮らしを記録して分かち合う4つのアプリ。"
+    },
+    "es": {
+     "name": "Vida diaria y bienestar",
+     "tagline": "Registro de salud, diario de ánimo, tarjetas de saludo y tarot diario",
+     "desc": "Registro de presión y glucosa, diario con stickers de ánimo, creador de tarjetas de saludo y tarot y fortuna del día: 4 apps para registrar y compartir el día a día."
+    }
+   }
+  }
+ ],
+ "ui": {
+  "ko": {
+   "skip": "본문으로 건너뛰기",
+   "home": "홈",
+   "apps": "앱",
+   "categories": "카테고리",
+   "about": "소개",
+   "contact": "문의",
+   "search": "검색",
+   "menu": "메뉴",
+   "language": "언어",
+   "brandTagline": "일상을 가볍게 만드는 안드로이드 앱",
+   "brandPill": "앱 포털",
+   "viewAll": "전체 보기",
+   "allApps": "전체 앱",
+   "detail": "자세히 보기",
+   "download": "Google Play에서 다운로드",
+   "viewOnPlay": "Google Play에서 보기",
+   "liveShort": "출시 완료",
+   "reviewShort": "심사 중",
+   "liveLong": "Google Play 출시 완료",
+   "reviewLong": "Google Play 심사 중",
+   "reviewNote": "Play 스토어 심사가 끝나면 이 버튼으로 바로 설치할 수 있어요.",
+   "developer": "개발자",
+   "privacy": "개인정보처리방침",
+   "terms": "이용약관",
+   "category": "카테고리",
+   "age": "이용 연령",
+   "langs": "지원 언어",
+   "price": "가격",
+   "package": "패키지",
+   "status": "스토어 상태",
+   "version": "버전",
+   "updated": "업데이트",
+   "added": "등록",
+   "iconAlt": "{name} 앱 아이콘",
+   "shotAlt": "{name} 스크린샷 {n}",
+   "quickNav": "이 페이지에서",
+   "problem": "해결하는 문제",
+   "audience": "주요 사용 대상",
+   "features": "주요 기능",
+   "howto": "사용 방법",
+   "strengths": "장점과 특징",
+   "diff": "유사 앱과의 차이점",
+   "install": "설치 방법",
+   "faq": "자주 묻는 질문",
+   "related": "관련 앱 추천",
+   "info": "앱 정보",
+   "screenshots": "앱 스크린샷",
+   "heroScreenshots": "스크린샷 보기",
+   "ctaTitle": "{name}, 지금 시작해 보세요",
+   "ctaText": "Google Play에서 최신 버전을 확인할 수 있어요.",
+   "midCtaTitle": "마음에 드셨나요? 지금 내려받아 보세요",
+   "midCtaText": "앱을 설치하고 바로 사용해 보세요.",
+   "infoPrivacy": "개인정보처리방침 보기",
+   "backAll": "전체 앱 보기",
+   "installSteps": [
+    "이 페이지의 Google Play 버튼을 누르거나 Play 스토어에서 ‘{name}’을(를) 검색합니다.",
+    "Google Play 페이지에서 ‘설치’를 누르고 설치가 끝날 때까지 기다립니다.",
+    "앱을 열고 첫 화면의 안내를 따라 시작합니다. 기록과 설정은 기기 안에만 저장됩니다."
+   ],
+   "appsH1": "전체 앱",
+   "appsLead": "Studio Bomi가 만든 앱을 한곳에서 살펴보세요. 이름·기능·키워드로 검색하거나 카테고리와 출시 상태로 걸러 볼 수 있습니다.",
+   "searchPlaceholder": "앱 이름, 기능, 키워드로 검색",
+   "filterAll": "전체",
+   "filterLive": "출시 완료",
+   "filterReview": "심사 중",
+   "countApps": "앱 {n}개",
+   "emptySearch": "검색 결과가 없어요. 다른 검색어로 찾아보세요.",
+   "otherCats": "다른 카테고리",
+   "browseCats": "카테고리별로 찾아보기",
+   "catLead": "이 카테고리에 속한 Studio Bomi 앱을 모았습니다.",
+   "searchH1": "앱 검색",
+   "searchLead": "찾고 싶은 앱 이름이나 기능을 입력해 보세요.",
+   "searchResults": "‘{q}’ 검색 결과 {n}개",
+   "searchEmpty": "‘{q}’에 맞는 앱을 찾지 못했어요. 다른 검색어로 찾아보거나 전체 앱을 둘러보세요.",
+   "searchStart": "앱 이름이나 기능을 검색해 보세요. 예: 스도쿠, 성경, 반려동물",
+   "homeH1": "일상을 가볍게 만드는 **Studio Bomi** 안드로이드 앱 포털",
+   "homeLead": "습관·신앙·반려동물·건강·메모·퍼즐까지, Studio Bomi가 직접 만드는 19개의 작은 Android 앱을 한곳에서 소개합니다. 앱별 기능과 사용 방법을 살펴보고 Google Play에서 바로 설치해 보세요.",
+   "homeSearchButton": "검색",
+   "homeSearchHint": "예: 스도쿠, 성경, 반려동물",
+   "statApps": "소개된 앱",
+   "statLive": "Google Play 출시",
+   "statLangs": "지원 언어",
+   "popularTitle": "인기 앱",
+   "popularSub": "지금 많은 분이 찾아보는 Studio Bomi 앱",
+   "latestTitle": "최신 등록 앱",
+   "latestSub": "새로 더해진 앱과 최신 업데이트를 만나 보세요",
+   "catTitle": "카테고리별로 찾아보기",
+   "catSub": "6개 카테고리에서 원하는 앱을 골라 보세요",
+   "recTitle": "추천 앱",
+   "recSub": "처음 오셨다면 이 앱부터 써 보세요",
+   "searchTitle": "앱 검색",
+   "searchSub": "앱 이름이나 기능으로 빠르게 찾아보세요",
+   "aboutTitle": "Studio Bomi 소개",
+   "aboutText": "Studio Bomi는 일상에서 매일 쓰기 좋은 작은 Android 앱을 만드는 개인 개발 스튜디오입니다. 회원가입 없이 쓰고 기기 안에만 기록을 남기는 앱, 오프라인에서도 핵심 기능이 동작하는 앱을 하나씩 만들고 있습니다.",
+   "aboutMore": "사이트 소개 보기",
+   "faqTitle": "자주 묻는 질문",
+   "quickTitle": "바로가기",
+   "viewAllApps": "전체 앱 보기",
+   "highlights": [
+    [
+     "🔒",
+     "계정 없이 안심",
+     "모든 Studio Bomi 앱은 회원가입·로그인 없이 사용하고, 기록은 기기 안에만 저장됩니다."
+    ],
+    [
+     "🌐",
+     "4개국어 지원",
+     "최신 앱은 한국어·English·日本語·Español 4개국어 UI를 지원합니다."
+    ],
+    [
+     "▶️",
+     "Google Play에서 바로 설치",
+     "지금 {live}개 앱을 Google Play에서 바로 설치할 수 있고, {review}개 앱은 심사 중입니다."
+    ]
+   ],
+   "faqHome": [
+    [
+     "Studio Bomi는 어떤 앱을 만드나요?",
+     "신앙·묵상, 학습·교육, 게임·퍼즐, 반려동물, 생산성·노트, 일상·기록까지 6개 카테고리에서 {total}개 Android 앱을 만들었습니다. 모든 앱은 Google Play에 출시되었거나 심사를 받고 있습니다."
+    ],
+    [
+     "앱은 무료인가요?",
+     "네. 모든 앱은 무료로 내려받아 사용할 수 있고, 앱마다 Google AdMob 광고가 표시됩니다."
+    ],
+    [
+     "회원가입이나 로그인이 필요한가요?",
+     "아니요. Studio Bomi 앱은 회원가입·로그인 없이 사용할 수 있으며, 앱 안에 기록한 내용은 기기 안에만 저장됩니다."
+    ],
+    [
+     "어떤 언어를 지원하나요?",
+     "앱마다 다르지만 최신 앱은 한국어·English·日本語·Español 4개국어를 지원합니다. 각 앱 소개 페이지의 ‘지원 언어’에서 확인할 수 있습니다."
+    ],
+    [
+     "개인정보처리방침은 어디에서 볼 수 있나요?",
+     "모든 앱의 개인정보처리방침을 개인정보처리방침 페이지에 모아 두었습니다. 각 앱 상세 페이지에서도 바로 연결됩니다."
+    ],
+    [
+     "문의는 어떻게 하나요?",
+     "esizjh@gmail.com으로 문의해 주시면 확인하는 대로 답장드립니다."
+    ]
+   ],
+   "footerExplore": "앱 둘러보기",
+   "footerSite": "사이트",
+   "footerLegal": "법적 안내",
+   "footerPrivacyAll": "앱별 개인정보처리방침",
+   "footerDisclaimer": "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Android는 Google LLC의 상표입니다.",
+   "copyright": "© 2026 Studio Bomi. All rights reserved.",
+   "updatedLabel": "최종 업데이트",
+   "emailBtn": "메일 보내기",
+   "emailLabel": "이메일",
+   "notFoundTitle": "페이지를 찾을 수 없습니다",
+   "notFoundText": "요청하신 페이지가 없거나 주소가 바뀌었어요. 홈으로 돌아가 앱을 둘러보세요.",
+   "backHome": "홈으로 돌아가기",
+   "goApps": "전체 앱 보기"
+  },
+  "en": {
+   "skip": "Skip to content",
+   "home": "Home",
+   "apps": "Apps",
+   "categories": "Categories",
+   "about": "About",
+   "contact": "Contact",
+   "search": "Search",
+   "menu": "Menu",
+   "language": "Language",
+   "brandTagline": "Thoughtful Android apps for everyday life",
+   "brandPill": "App Portal",
+   "viewAll": "View all",
+   "allApps": "All apps",
+   "detail": "Learn more",
+   "download": "Get it on Google Play",
+   "viewOnPlay": "View on Google Play",
+   "liveShort": "Live",
+   "reviewShort": "In review",
+   "liveLong": "Available on Google Play",
+   "reviewLong": "In review on Google Play",
+   "reviewNote": "Once the Play Store review is complete, you can install the app right from this button.",
+   "developer": "Developer",
+   "privacy": "Privacy Policy",
+   "terms": "Terms of Use",
+   "category": "Category",
+   "age": "Age rating",
+   "langs": "Languages",
+   "price": "Price",
+   "package": "Package",
+   "status": "Store status",
+   "version": "Version",
+   "updated": "Updated",
+   "added": "Added",
+   "iconAlt": "{name} app icon",
+   "shotAlt": "{name} screenshot {n}",
+   "quickNav": "On this page",
+   "problem": "The problem it solves",
+   "audience": "Who it's for",
+   "features": "Key features",
+   "howto": "How to use",
+   "strengths": "Strengths",
+   "diff": "How it differs from similar apps",
+   "install": "How to install",
+   "faq": "Frequently asked questions",
+   "related": "Related apps",
+   "info": "App info",
+   "screenshots": "Screenshots",
+   "heroScreenshots": "See screenshots",
+   "ctaTitle": "Try {name} today",
+   "ctaText": "The latest version is available on Google Play.",
+   "midCtaTitle": "Like what you see? Download it now",
+   "midCtaText": "Install the app and start right away.",
+   "infoPrivacy": "View privacy policy",
+   "backAll": "See all apps",
+   "installSteps": [
+    "Tap the Google Play button on this page, or search for “{name}” in the Play Store.",
+    "Tap “Install” on the Google Play page and wait for the download to finish.",
+    "Open the app and follow the first-screen guide. Records and settings stay on your device only."
+   ],
+   "appsH1": "All apps",
+   "appsLead": "Explore every app made by Studio Bomi in one place. Search by name, feature or keyword, or filter by category and store status.",
+   "searchPlaceholder": "Search by name, feature or keyword",
+   "filterAll": "All",
+   "filterLive": "Live",
+   "filterReview": "In review",
+   "countApps": "{n} apps",
+   "emptySearch": "No apps found. Try a different keyword.",
+   "otherCats": "Other categories",
+   "browseCats": "Browse by category",
+   "catLead": "The Studio Bomi apps in this category.",
+   "searchH1": "Search apps",
+   "searchLead": "Type an app name or a feature to look for.",
+   "searchResults": "{n} results for “{q}”",
+   "searchEmpty": "No app matches “{q}”. Try another keyword or browse all apps.",
+   "searchStart": "Search by app name or feature. e.g. sudoku, bible, pets",
+   "homeH1": "**Studio Bomi** — thoughtful Android apps for everyday life",
+   "homeLead": "From faith and habits to pets, health, notes and puzzles — explore the 19 small Android apps made by Studio Bomi. See what each app does, how to use it, and install it from Google Play.",
+   "homeSearchButton": "Search",
+   "homeSearchHint": "e.g. sudoku, bible, pets",
+   "statApps": "Apps",
+   "statLive": "Live on Google Play",
+   "statLangs": "Languages",
+   "popularTitle": "Popular apps",
+   "popularSub": "The Studio Bomi apps people look for right now",
+   "latestTitle": "Newly added",
+   "latestSub": "New apps and the latest updates",
+   "catTitle": "Browse by category",
+   "catSub": "Pick an app from 6 categories",
+   "recTitle": "Recommended",
+   "recSub": "First time here? Start with these",
+   "searchTitle": "Search apps",
+   "searchSub": "Find an app fast by name or feature",
+   "aboutTitle": "About Studio Bomi",
+   "aboutText": "Studio Bomi is an independent studio making small Android apps that are a pleasure to use every day. We build apps that work without sign-up, keep your records on your device, and still do their core job offline.",
+   "aboutMore": "More about the site",
+   "faqTitle": "Frequently asked questions",
+   "quickTitle": "Quick links",
+   "viewAllApps": "View all apps",
+   "highlights": [
+    [
+     "🔒",
+     "No account needed",
+     "Every Studio Bomi app works without sign-up or login, and records stay on your device only."
+    ],
+    [
+     "🌐",
+     "4 languages",
+     "The latest apps support Korean · English · 日本語 · Español in the app UI."
+    ],
+    [
+     "▶️",
+     "Install from Google Play",
+     "{live} apps are live on Google Play right now, and {review} are in review."
+    ]
+   ],
+   "faqHome": [
+    [
+     "What kind of apps does Studio Bomi make?",
+     "Studio Bomi makes {total} Android apps across 6 categories — Faith & Devotion, Learning & Kids, Games & Puzzles, Pets, Productivity & Notes, and Everyday & Lifestyle. Every app is live on Google Play or in review."
+    ],
+    [
+     "Are the apps free?",
+     "Yes. Every app is free to download and use, and each app shows Google AdMob ads."
+    ],
+    [
+     "Do I need to sign up or log in?",
+     "No. Studio Bomi apps work without sign-up or login, and anything you record stays on your device only."
+    ],
+    [
+     "Which languages are supported?",
+     "It varies by app, but the latest apps support Korean, English, Japanese and Spanish. Check “Languages” on each app page."
+    ],
+    [
+     "Where can I find the privacy policies?",
+     "All app privacy policies are collected on the Privacy Policy page, and each app page links to its own."
+    ],
+    [
+     "How do I get in touch?",
+     "Email esizjh@gmail.com and we will reply as soon as we can."
+    ]
+   ],
+   "footerExplore": "Explore apps",
+   "footerSite": "Site",
+   "footerLegal": "Legal",
+   "footerPrivacyAll": "App privacy policies",
+   "footerDisclaimer": "Google Play and the Google Play logo are trademarks of Google LLC. Android is a trademark of Google LLC.",
+   "copyright": "© 2026 Studio Bomi. All rights reserved.",
+   "updatedLabel": "Last updated",
+   "emailBtn": "Send an email",
+   "emailLabel": "Email",
+   "notFoundTitle": "Page not found",
+   "notFoundText": "The page you asked for doesn't exist or has moved. Go back home and browse the apps.",
+   "backHome": "Back to home",
+   "goApps": "See all apps"
+  },
+  "ja": {
+   "skip": "本文へスキップ",
+   "home": "ホーム",
+   "apps": "アプリ",
+   "categories": "カテゴリー",
+   "about": "紹介",
+   "contact": "お問い合わせ",
+   "search": "検索",
+   "menu": "メニュー",
+   "language": "言語",
+   "brandTagline": "毎日を軽やかにするAndroidアプリ",
+   "brandPill": "アプリポータル",
+   "viewAll": "すべて見る",
+   "allApps": "すべてのアプリ",
+   "detail": "詳しく見る",
+   "download": "Google Play で入手",
+   "viewOnPlay": "Google Play で見る",
+   "liveShort": "配信中",
+   "reviewShort": "審査中",
+   "liveLong": "Google Play で配信中",
+   "reviewLong": "Google Play で審査中",
+   "reviewNote": "Play ストアの審査が完了すると、このボタンからすぐにインストールできます。",
+   "developer": "開発元",
+   "privacy": "プライバシーポリシー",
+   "terms": "利用規約",
+   "category": "カテゴリー",
+   "age": "対象年齢",
+   "langs": "対応言語",
+   "price": "価格",
+   "package": "パッケージ",
+   "status": "ストア状況",
+   "version": "バージョン",
+   "updated": "更新日",
+   "added": "登録",
+   "iconAlt": "{name} アプリアイコン",
+   "shotAlt": "{name} のスクリーンショット {n}",
+   "quickNav": "このページの内容",
+   "problem": "解決する課題",
+   "audience": "こんな人におすすめ",
+   "features": "主な機能",
+   "howto": "使い方",
+   "strengths": "強みと特徴",
+   "diff": "類似アプリとの違い",
+   "install": "インストール方法",
+   "faq": "よくある質問",
+   "related": "関連アプリ",
+   "info": "アプリ情報",
+   "screenshots": "スクリーンショット",
+   "heroScreenshots": "スクリーンショットを見る",
+   "ctaTitle": "「{name}」を今すぐ",
+   "ctaText": "最新版は Google Play で確認できます。",
+   "midCtaTitle": "気に入りましたか？今すぐダウンロード",
+   "midCtaText": "アプリをインストールしてすぐに使ってみましょう。",
+   "infoPrivacy": "プライバシーポリシーを見る",
+   "backAll": "すべてのアプリを見る",
+   "installSteps": [
+    "このページの Google Play ボタンを押すか、Play ストアで「{name}」を検索します。",
+    "Google Play ページのインストールを押し、完了まで待ちます。",
+    "アプリを開き、最初の画面の案内に沿って始めましょう。記録と設定は端末内にのみ保存されます。"
+   ],
+   "appsH1": "すべてのアプリ",
+   "appsLead": "Studio Bomi のアプリをひとつの場所でご紹介します。名前・機能・キーワードで検索したり、カテゴリーや配信状況で絞り込んだりできます。",
+   "searchPlaceholder": "アプリ名・機能・キーワードで検索",
+   "filterAll": "すべて",
+   "filterLive": "配信中",
+   "filterReview": "審査中",
+   "countApps": "アプリ {n}個",
+   "emptySearch": "見つかりませんでした。別のキーワードで検索してください。",
+   "otherCats": "他のカテゴリー",
+   "browseCats": "カテゴリーから探す",
+   "catLead": "このカテゴリーの Studio Bomi アプリです。",
+   "searchH1": "アプリ検索",
+   "searchLead": "探したいアプリ名や機能を入力してください。",
+   "searchResults": "「{q}」の検索結果 {n}件",
+   "searchEmpty": "「{q}」に合うアプリが見つかりませんでした。別のキーワードで検索するか、すべてのアプリをご覧ください。",
+   "searchStart": "アプリ名や機能で検索してみましょう。例：数独、聖書、ペット",
+   "homeH1": "毎日を軽やかにする **Studio Bomi** のAndroidアプリポータル",
+   "homeLead": "習慣・信仰・ペット・健康・メモ・パズルまで。Studio Bomi がつくる19個の小さなAndroidアプリをひとつの場所でご紹介します。機能や使い方を確かめて、Google Play からすぐにインストール。",
+   "homeSearchButton": "検索",
+   "homeSearchHint": "例：数独、聖書、ペット",
+   "statApps": "アプリ",
+   "statLive": "Google Play 配信中",
+   "statLangs": "対応言語",
+   "popularTitle": "人気のアプリ",
+   "popularSub": "いま注目されている Studio Bomi のアプリ",
+   "latestTitle": "新着アプリ",
+   "latestSub": "新しく加わったアプリと最新アップデート",
+   "catTitle": "カテゴリーから探す",
+   "catSub": "6つのカテゴリーから好きなアプリを選びましょう",
+   "recTitle": "おすすめ",
+   "recSub": "はじめての方はこちらから",
+   "searchTitle": "アプリ検索",
+   "searchSub": "アプリ名や機能ですばやく探せます",
+   "aboutTitle": "Studio Bomi について",
+   "aboutText": "Studio Bomi は、毎日使いたくなる小さなAndroidアプリをつくる個人開発スタジオです。会員登録なしで使えて記録は端末内にのみ残るアプリ、オフラインでも中心機能が動くアプリを一つずつつくっています。",
+   "aboutMore": "サイトについて詳しく",
+   "faqTitle": "よくある質問",
+   "quickTitle": "クイックリンク",
+   "viewAllApps": "すべてのアプリを見る",
+   "highlights": [
+    [
+     "🔒",
+     "アカウントなしで安心",
+     "Studio Bomi のアプリはすべて会員登録・ログインなしで使え、記録は端末内にのみ保存されます。"
+    ],
+    [
+     "🌐",
+     "4言語対応",
+     "最新のアプリは韓国語・English・日本語・Español の4言語UIに対応しています。"
+    ],
+    [
+     "▶️",
+     "Google Play からすぐに",
+     "{live}個のアプリを Google Play で配信中、{review}個のアプリは審査中です。"
+    ]
+   ],
+   "faqHome": [
+    [
+     "Studio Bomi はどんなアプリをつくっていますか？",
+     "信仰・黙想、学習・教育、ゲーム・パズル、ペット、生産性・ノート、暮らし・記録の6カテゴリーで{total}個のAndroidアプリをつくっています。すべて Google Play で配信中か審査中です。"
+    ],
+    [
+     "アプリは無料ですか？",
+     "はい。すべてのアプリを無料でダウンロードして使えます。アプリごとに Google AdMob の広告が表示されます。"
+    ],
+    [
+     "会員登録やログインは必要ですか？",
+     "いいえ。Studio Bomi のアプリは会員登録・ログインなしで使え、アプリ内に記録した内容は端末内にのみ保存されます。"
+    ],
+    [
+     "どの言語に対応していますか？",
+     "アプリによって異なりますが、最新のアプリは韓国語・English・日本語・Español の4言語に対応しています。各アプリページの対応言語で確認できます。"
+    ],
+    [
+     "プライバシーポリシーはどこで見られますか？",
+     "すべてのアプリのプライバシーポリシーをプライバシーポリシーページにまとめています。各アプリのページからも直接リンクしています。"
+    ],
+    [
+     "お問い合わせはどうすればいいですか？",
+     "esizjh@gmail.com までご連絡ください。確認でき次第お返事します。"
+    ]
+   ],
+   "footerExplore": "アプリを見る",
+   "footerSite": "サイト",
+   "footerLegal": "法的情報",
+   "footerPrivacyAll": "アプリ別プライバシーポリシー",
+   "footerDisclaimer": "Google Play および Google Play ロゴは Google LLC の商標です。Android は Google LLC の商標です。",
+   "copyright": "© 2026 Studio Bomi. All rights reserved.",
+   "updatedLabel": "最終更新",
+   "emailBtn": "メールを送る",
+   "emailLabel": "メール",
+   "notFoundTitle": "ページが見つかりません",
+   "notFoundText": "お探しのページは存在しないか、移動しました。ホームに戻ってアプリをご覧ください。",
+   "backHome": "ホームへ戻る",
+   "goApps": "すべてのアプリを見る"
+  },
+  "es": {
+   "skip": "Saltar al contenido",
+   "home": "Inicio",
+   "apps": "Apps",
+   "categories": "Categorías",
+   "about": "Acerca de",
+   "contact": "Contacto",
+   "search": "Buscar",
+   "menu": "Menú",
+   "language": "Idioma",
+   "brandTagline": "Apps de Android para el día a día",
+   "brandPill": "Portal de apps",
+   "viewAll": "Ver todo",
+   "allApps": "Todas las apps",
+   "detail": "Ver más",
+   "download": "Obtener en Google Play",
+   "viewOnPlay": "Ver en Google Play",
+   "liveShort": "Disponible",
+   "reviewShort": "En revisión",
+   "liveLong": "Disponible en Google Play",
+   "reviewLong": "En revisión en Google Play",
+   "reviewNote": "Cuando termine la revisión de Play Store, podrás instalar la app directamente desde este botón.",
+   "developer": "Desarrollador",
+   "privacy": "Política de privacidad",
+   "terms": "Términos de uso",
+   "category": "Categoría",
+   "age": "Edad recomendada",
+   "langs": "Idiomas",
+   "price": "Precio",
+   "package": "Paquete",
+   "status": "Estado en la tienda",
+   "version": "Versión",
+   "updated": "Actualizado",
+   "added": "Añadida",
+   "iconAlt": "Icono de {name}",
+   "shotAlt": "{name}, captura {n}",
+   "quickNav": "En esta página",
+   "problem": "El problema que resuelve",
+   "audience": "Para quién es",
+   "features": "Funciones principales",
+   "howto": "Cómo se usa",
+   "strengths": "Ventajas y características",
+   "diff": "Diferencias con apps similares",
+   "install": "Cómo instalarla",
+   "faq": "Preguntas frecuentes",
+   "related": "Apps relacionadas",
+   "info": "Información de la app",
+   "screenshots": "Capturas de pantalla",
+   "heroScreenshots": "Ver capturas",
+   "ctaTitle": "Prueba {name} hoy",
+   "ctaText": "La última versión está disponible en Google Play.",
+   "midCtaTitle": "¿Te gusta lo que ves? Descárgala ahora",
+   "midCtaText": "Instala la app y empieza al momento.",
+   "infoPrivacy": "Ver política de privacidad",
+   "backAll": "Ver todas las apps",
+   "installSteps": [
+    "Pulsa el botón de Google Play en esta página o busca «{name}» en Play Store.",
+    "Pulsa «Instalar» en la página de Google Play y espera a que termine la descarga.",
+    "Abre la app y sigue la guía de la primera pantalla. Los registros y ajustes se guardan solo en tu dispositivo."
+   ],
+   "appsH1": "Todas las apps",
+   "appsLead": "Explora en un solo lugar todas las apps de Studio Bomi. Busca por nombre, función o palabra clave, o filtra por categoría y estado en la tienda.",
+   "searchPlaceholder": "Busca por nombre, función o palabra clave",
+   "filterAll": "Todas",
+   "filterLive": "Disponibles",
+   "filterReview": "En revisión",
+   "countApps": "{n} apps",
+   "emptySearch": "No se encontraron apps. Prueba con otra palabra clave.",
+   "otherCats": "Otras categorías",
+   "browseCats": "Explora por categoría",
+   "catLead": "Las apps de Studio Bomi en esta categoría.",
+   "searchH1": "Buscar apps",
+   "searchLead": "Escribe el nombre de una app o una función.",
+   "searchResults": "{n} resultados para «{q}»",
+   "searchEmpty": "Ninguna app coincide con «{q}». Prueba otra palabra clave o explora todas las apps.",
+   "searchStart": "Busca por nombre de app o función. Ej.: sudoku, biblia, mascotas",
+   "homeH1": "**Studio Bomi** — apps de Android para el día a día",
+   "homeLead": "De la fe y los hábitos a las mascotas, la salud, las notas y los puzles: descubre las 19 pequeñas apps de Android creadas por Studio Bomi. Conoce qué hace cada app, cómo usarla e instálala desde Google Play.",
+   "homeSearchButton": "Buscar",
+   "homeSearchHint": "Ej.: sudoku, biblia, mascotas",
+   "statApps": "Apps",
+   "statLive": "En Google Play",
+   "statLangs": "Idiomas",
+   "popularTitle": "Apps populares",
+   "popularSub": "Las apps de Studio Bomi más buscadas ahora",
+   "latestTitle": "Novedades",
+   "latestSub": "Apps recién añadidas y últimas actualizaciones",
+   "catTitle": "Explora por categoría",
+   "catSub": "Elige una app entre 6 categorías",
+   "recTitle": "Recomendadas",
+   "recSub": "¿Es tu primera vez? Empieza por estas",
+   "searchTitle": "Buscar apps",
+   "searchSub": "Encuentra una app rápido por nombre o función",
+   "aboutTitle": "Acerca de Studio Bomi",
+   "aboutText": "Studio Bomi es un estudio independiente que crea pequeñas apps de Android agradables de usar cada día. Hacemos apps que funcionan sin registro, guardan tus datos solo en tu dispositivo y mantienen su función principal sin conexión.",
+   "aboutMore": "Más sobre el sitio",
+   "faqTitle": "Preguntas frecuentes",
+   "quickTitle": "Enlaces rápidos",
+   "viewAllApps": "Ver todas las apps",
+   "highlights": [
+    [
+     "🔒",
+     "Sin cuenta, con tranquilidad",
+     "Todas las apps de Studio Bomi funcionan sin registro ni inicio de sesión, y los registros se guardan solo en tu dispositivo."
+    ],
+    [
+     "🌐",
+     "4 idiomas",
+     "Las apps más recientes admiten coreano · English · 日本語 · Español en la interfaz."
+    ],
+    [
+     "▶️",
+     "Instala desde Google Play",
+     "Ahora mismo hay {live} apps en Google Play y {review} en revisión."
+    ]
+   ],
+   "faqHome": [
+    [
+     "¿Qué tipo de apps hace Studio Bomi?",
+     "Studio Bomi crea {total} apps de Android en 6 categorías: Fe y devoción, Aprendizaje y niños, Juegos y puzles, Mascotas, Productividad y notas, y Vida diaria y bienestar. Todas están disponibles en Google Play o en revisión."
+    ],
+    [
+     "¿Las apps son gratis?",
+     "Sí. Todas se pueden descargar y usar gratis, y cada app muestra anuncios de Google AdMob."
+    ],
+    [
+     "¿Necesito registrarme o iniciar sesión?",
+     "No. Las apps de Studio Bomi funcionan sin registro ni inicio de sesión, y lo que registras queda solo en tu dispositivo."
+    ],
+    [
+     "¿Qué idiomas admiten?",
+     "Depende de la app, pero las más recientes admiten coreano, inglés, japonés y español. Consulta «Idiomas» en la página de cada app."
+    ],
+    [
+     "¿Dónde puedo ver las políticas de privacidad?",
+     "Todas las políticas de privacidad están reunidas en la página de Política de privacidad, y cada app enlaza a la suya."
+    ],
+    [
+     "¿Cómo me pongo en contacto?",
+     "Escribe a esizjh@gmail.com y te responderemos lo antes posible."
+    ]
+   ],
+   "footerExplore": "Explorar apps",
+   "footerSite": "Sitio",
+   "footerLegal": "Legal",
+   "footerPrivacyAll": "Políticas de privacidad de las apps",
+   "footerDisclaimer": "Google Play y el logotipo de Google Play son marcas registradas de Google LLC. Android es una marca registrada de Google LLC.",
+   "copyright": "© 2026 Studio Bomi. All rights reserved.",
+   "updatedLabel": "Última actualización",
+   "emailBtn": "Enviar un correo",
+   "emailLabel": "Correo",
+   "notFoundTitle": "Página no encontrada",
+   "notFoundText": "La página que buscas no existe o se ha movido. Vuelve al inicio y explora las apps.",
+   "backHome": "Volver al inicio",
+   "goApps": "Ver todas las apps"
+  }
+ },
+ "home": {
+  "ko": {
+   "seoTitle": "Studio Bomi — 일상을 가볍게 만드는 안드로이드 앱 포털 | 19개 앱",
+   "seoDesc": "Studio Bomi가 만드는 19개 안드로이드 앱을 한곳에서. 하루성경·하루불경·하루기도·하루찬송·하루 스도쿠·하루 노노그램·하루노트·하루 펫로그 등 앱별 기능, 사용 방법, Google Play 다운로드 링크와 개인정보처리방침을 확인하세요.",
+   "keywords": [
+    "Studio Bomi",
+    "안드로이드 앱",
+    "앱 포털",
+    "무료 앱 추천",
+    "하루 스도쿠",
+    "하루 노노그램",
+    "하루성경",
+    "하루불경",
+    "하루기도",
+    "하루찬송",
+    "하루노트",
+    "하루 펫로그",
+    "하루 성경필사",
+    "픽셀아트 색칠하기",
+    "무기 종이접기",
+    "Google Play"
+   ]
+  },
+  "en": {
+   "seoTitle": "Studio Bomi — Thoughtful Android Apps & App Portal | 19 Apps",
+   "seoDesc": "Explore 19 small Android apps by Studio Bomi in one place — Daily Bible, Daily Sutra, Daily Prayer, Daily Hymn, Daily Sudoku, Daily Nonogram, Daily Note, Daily Pet Log and more. Features, how-to guides, Google Play links and privacy policies.",
+   "keywords": [
+    "Studio Bomi",
+    "Android apps",
+    "app portal",
+    "free Android apps",
+    "Daily Sudoku",
+    "Daily Nonogram",
+    "Daily Bible",
+    "Daily Sutra",
+    "Daily Prayer",
+    "Daily Hymn",
+    "Daily Note",
+    "Daily Pet Log",
+    "Daily Bible Copy",
+    "Pixel Art Coloring",
+    "Weapon Origami",
+    "Google Play"
+   ]
+  },
+  "ja": {
+   "seoTitle": "Studio Bomi — 毎日を軽やかにするAndroidアプリポータル | 19アプリ",
+   "seoDesc": "Studio Bomi がつくる19個のAndroidアプリをひとつの場所で。ハル聖書・Daily Sutra・ハル祈り・ハル讃美・ハル数独・ハルノノグラム・ハルノート・ハルペットログ などの機能、使い方、Google Play ダウンロードリンク、プライバシーポリシーを確認できます。",
+   "keywords": [
+    "Studio Bomi",
+    "Androidアプリ",
+    "アプリポータル",
+    "無料アプリ",
+    "ハル数独",
+    "ハルノノグラム",
+    "ハル聖書",
+    "ハル祈り",
+    "ハル讃美",
+    "ハルノート",
+    "ハルペットログ",
+    "ピクセルアート 数字で色ぬり",
+    "武器おりがみ",
+    "Google Play"
+   ]
+  },
+  "es": {
+   "seoTitle": "Studio Bomi — apps de Android para el día a día | Portal con 19 apps",
+   "seoDesc": "Descubre en un solo lugar las 19 pequeñas apps de Android de Studio Bomi: Biblia Diaria, Daily Sutra, Oración Diaria, Himno Diario, Sudoku Diario, Nonograma Diario, Notas Diarias, Registro de Mascotas y más. Funciones, guías de uso, enlaces de Google Play y políticas de privacidad.",
+   "keywords": [
+    "Studio Bomi",
+    "apps de Android",
+    "portal de apps",
+    "apps gratis",
+    "Sudoku Diario",
+    "Nonograma Diario",
+    "Biblia Diaria",
+    "Oración Diaria",
+    "Himno Diario",
+    "Notas Diarias",
+    "Registro de Mascotas",
+    "Pixel Art colorear",
+    "Origami de armas",
+    "Google Play"
+   ]
+  }
+ },
+ "pages": {
+  "about": {
+   "ko": {
+    "seoTitle": "Studio Bomi 소개 — 일상을 가볍게 만드는 안드로이드 앱 스튜디오 | Studio Bomi",
+    "seoDesc": "Studio Bomi는 신앙·학습·퍼즐·반려동물·생산성·일상까지 19개 작은 Android 앱을 만드는 개인 개발 스튜디오입니다. 앱 철학과 원칙, 사이트 소개를 확인하세요.",
+    "h1": "Studio Bomi 소개",
+    "lead": "Studio Bomi는 매일 쓰기 좋은 작은 Android 앱을 만드는 개인 개발 스튜디오입니다. 습관·신앙·반려동물·건강·메모·퍼즐까지, 일상에 조용히 스며드는 앱을 하나씩 만들고 있습니다.",
+    "sections": [
+     {
+      "h2": "어떤 앱을 만드나요",
+      "paras": [
+       "Studio Bomi의 앱은 6개 카테고리로 나뉩니다. 신앙·묵상, 학습·교육, 게임·퍼즐, 반려동물, 생산성·노트, 일상·기록입니다.",
+       "성경과 불경을 읽고 필사하는 앱, 오르간 반주 클래식 찬송과 상황별 기도문, 영어 회화와 종이접기, 픽셀아트 색칠과 스도쿠·노노그램, 반려동물의 건강수첩과 산책 일기, 메모·체크리스트·할 일 퀘스트, 감정 일기와 인사 카드까지 — 모두 직접 기획하고 만든 앱입니다."
+      ]
+     },
+     {
+      "h2": "앱을 만들 때 지키는 것",
+      "paras": [],
+      "list": [
+       "회원가입과 로그인 없이 바로 쓸 수 있게 합니다.",
+       "앱 안에 남긴 기록과 사진은 기기 안에만 저장하고, 개발자 서버로 보내지 않습니다.",
+       "광고는 Google AdMob으로만 표시하며, 꼭 필요한 자리에만 둡니다.",
+       "가능한 한 오프라인에서도 핵심 기능을 쓸 수 있게 합니다.",
+       "최신 앱은 한국어·English·日本語·Español 4개국어 UI를 지원합니다."
+      ]
+     },
+     {
+      "h2": "이 웹사이트에 대하여",
+      "paras": [
+       "studiobomi.github.io는 Studio Bomi의 공식 앱 포털입니다. 각 앱의 실제 기능을 기준으로 소개 페이지를 만들고, Google Play 다운로드 링크와 개인정보처리방침을 한곳에서 안내합니다.",
+       "소개하는 내용은 실제 앱 기능과 Google Play 등록 정보를 바탕으로 하며, 리뷰·평점 등 확인되지 않은 정보는 넣지 않습니다. 앱 정보는 업데이트에 따라 달라질 수 있습니다."
+      ]
+     }
+    ],
+    "links": [
+     [
+      "전체 앱 보기",
+      "apps/"
+     ],
+     [
+      "카테고리별로 찾아보기",
+      "categories/"
+     ],
+     [
+      "문의하기",
+      "contact/"
+     ],
+     [
+      "Google Play 개발자 페이지",
+      "@developer"
+     ],
+     [
+      "개인정보처리방침",
+      "privacy-policy/"
+     ],
+     [
+      "이용약관",
+      "terms/"
+     ]
+    ]
+   },
+   "en": {
+    "seoTitle": "About Studio Bomi — an independent Android app studio | Studio Bomi",
+    "seoDesc": "Studio Bomi is an independent studio making 19 small Android apps across faith, learning, puzzles, pets, productivity and everyday life. Learn about our apps and principles.",
+    "h1": "About Studio Bomi",
+    "lead": "Studio Bomi is an independent studio making small Android apps that are a pleasure to use every day. From habits and faith to pets, health, notes and puzzles, we keep making apps that slip quietly into everyday life.",
+    "sections": [
+     {
+      "h2": "What we make",
+      "paras": [
+       "Studio Bomi apps fall into 6 categories: Faith & Devotion, Learning & Kids, Games & Puzzles, Pets, Productivity & Notes, and Everyday & Lifestyle.",
+       "Apps for reading and copying the Bible and sutras, classic hymns with organ and prayers for every moment, English conversation and origami, pixel-art coloring with sudoku and nonogram, a pet health passport and walk diary, notes, checklists and a gamified to-do list, a mood diary and a greeting card maker — all planned and built in-house."
+      ]
+     },
+     {
+      "h2": "What we keep to when building",
+      "paras": [],
+      "list": [
+       "Every app works right away without sign-up or login.",
+       "Records and photos stay on your device and are never sent to a developer server.",
+       "Ads come only from Google AdMob, placed only where they are truly needed.",
+       "Core features work offline whenever possible.",
+       "The latest apps support Korean, English, Japanese and Spanish in the UI."
+      ]
+     },
+     {
+      "h2": "About this website",
+      "paras": [
+       "studiobomi.github.io is the official app portal of Studio Bomi. Each app page is written from what the app actually does and points to its Google Play download link and privacy policy in one place.",
+       "Descriptions are based on real app features and Google Play listings; we do not invent reviews or ratings. App details may change as apps are updated."
+      ]
+     }
+    ],
+    "links": [
+     [
+      "See all apps",
+      "apps/"
+     ],
+     [
+      "Browse by category",
+      "categories/"
+     ],
+     [
+      "Contact us",
+      "contact/"
+     ],
+     [
+      "Google Play developer page",
+      "@developer"
+     ],
+     [
+      "Privacy Policy",
+      "privacy-policy/"
+     ],
+     [
+      "Terms of Use",
+      "terms/"
+     ]
+    ]
+   },
+   "ja": {
+    "seoTitle": "Studio Bomi について — 毎日を軽やかにするAndroidアプリスタジオ | Studio Bomi",
+    "seoDesc": "Studio Bomi は信仰・学習・パズル・ペット・生産性・暮らしまで19個の小さなAndroidアプリをつくる個人開発スタジオです。アプリの考え方とサイトのご紹介。",
+    "h1": "Studio Bomi について",
+    "lead": "Studio Bomi は、毎日使いたくなる小さなAndroidアプリをつくる個人開発スタジオです。習慣・信仰・ペット・健康・メモ・パズルまで、暮らしにそっと寄り添うアプリを一つずつつくっています。",
+    "sections": [
+     {
+      "h2": "どんなアプリをつくっていますか",
+      "paras": [
+       "Studio Bomi のアプリは6つのカテゴリーに分かれます。信仰・黙想、学習・教育、ゲーム・パズル、ペット、生産性・ノート、暮らし・記録です。",
+       "聖書と仏典を読み写経するアプリ、オルガン伴奏のクラシック讃美歌と場面ごとの祈り、英会話とおりがみ、ピクセルアートぬりえと数独・ノノグラム、ペットの健康手帳と散歩日記、メモ・チェックリスト・やることクエスト、感情日記と挨拶カードまで — すべて自分で企画してつくったアプリです。"
+      ]
+     },
+     {
+      "h2": "アプリづくりで大切にしていること",
+      "paras": [],
+      "list": [
+       "会員登録・ログインなしで、すぐに使えるようにします。",
+       "アプリ内に残した記録と写真は端末内にのみ保存し、開発者のサーバーには送りません。",
+       "広告は Google AdMob のみで表示し、本当に必要な場所にだけ置きます。",
+       "できるだけオフラインでも中心機能を使えるようにします。",
+       "最新のアプリは韓国語・English・日本語・Español の4言語UIに対応します。"
+      ]
+     },
+     {
+      "h2": "このウェブサイトについて",
+      "paras": [
+       "studiobomi.github.io は Studio Bomi の公式アプリポータルです。各アプリの実際の機能をもとに紹介ページをつくり、Google Play のダウンロードリンクとプライバシーポリシーをひとつの場所で案内しています。",
+       "紹介内容は実際のアプリ機能と Google Play の登録情報にもとづいており、レビューや評価など確認できない情報は載せていません。アプリの情報は更新により変わることがあります。"
+      ]
+     }
+    ],
+    "links": [
+     [
+      "すべてのアプリを見る",
+      "apps/"
+     ],
+     [
+      "カテゴリーから探す",
+      "categories/"
+     ],
+     [
+      "お問い合わせ",
+      "contact/"
+     ],
+     [
+      "Google Play 開発者ページ",
+      "@developer"
+     ],
+     [
+      "プライバシーポリシー",
+      "privacy-policy/"
+     ],
+     [
+      "利用規約",
+      "terms/"
+     ]
+    ]
+   },
+   "es": {
+    "seoTitle": "Acerca de Studio Bomi — estudio independiente de apps de Android | Studio Bomi",
+    "seoDesc": "Studio Bomi es un estudio independiente que crea 19 pequeñas apps de Android para fe, aprendizaje, puzles, mascotas, productividad y vida diaria. Conoce nuestras apps y principios.",
+    "h1": "Acerca de Studio Bomi",
+    "lead": "Studio Bomi es un estudio independiente que crea pequeñas apps de Android agradables de usar cada día. De los hábitos y la fe a las mascotas, la salud, las notas y los puzles, seguimos haciendo apps que se integran con calma en el día a día.",
+    "sections": [
+     {
+      "h2": "Qué hacemos",
+      "paras": [
+       "Las apps de Studio Bomi se dividen en 6 categorías: Fe y devoción, Aprendizaje y niños, Juegos y puzles, Mascotas, Productividad y notas, y Vida diaria y bienestar.",
+       "Apps para leer y copiar la Biblia y los sutras, himnos clásicos con órgano y oraciones para cada momento, inglés conversacional y origami, pixel art con sudoku y nonogramas, un pasaporte de salud y diario de paseos para mascotas, notas, listas de tareas y una lista gamificada, un diario de emociones y un creador de tarjetas de saludo: todo ideado y hecho en casa."
+      ]
+     },
+     {
+      "h2": "Lo que cuidamos al crear cada app",
+      "paras": [],
+      "list": [
+       "Todas las apps se usan al momento, sin registro ni inicio de sesión.",
+       "Los registros y fotos se guardan solo en tu dispositivo y nunca se envían a un servidor del desarrollador.",
+       "Los anuncios solo vienen de Google AdMob y se colocan únicamente donde de verdad hacen falta.",
+       "Las funciones principales funcionan sin conexión siempre que es posible.",
+       "Las apps más recientes admiten coreano, inglés, japonés y español en la interfaz."
+      ]
+     },
+     {
+      "h2": "Acerca de este sitio",
+      "paras": [
+       "studiobomi.github.io es el portal oficial de apps de Studio Bomi. Cada página de app se escribe a partir de lo que la app hace de verdad y reúne su enlace de descarga de Google Play y su política de privacidad en un solo lugar.",
+       "Las descripciones se basan en funciones reales y en las fichas de Google Play; no inventamos reseñas ni valoraciones. Los detalles pueden cambiar con las actualizaciones."
+      ]
+     }
+    ],
+    "links": [
+     [
+      "Ver todas las apps",
+      "apps/"
+     ],
+     [
+      "Explorar por categoría",
+      "categories/"
+     ],
+     [
+      "Contacto",
+      "contact/"
+     ],
+     [
+      "Página del desarrollador en Google Play",
+      "@developer"
+     ],
+     [
+      "Política de privacidad",
+      "privacy-policy/"
+     ],
+     [
+      "Términos de uso",
+      "terms/"
+     ]
+    ]
+   }
+  },
+  "contact": {
+   "ko": {
+    "seoTitle": "문의하기 — Studio Bomi | 앱 문의와 버그 제보",
+    "seoDesc": "Studio Bomi 앱 사용 중 궁금한 점, 버그 제보, 기능 제안을 이메일 esizjh@gmail.com으로 보내 주세요. 결제·환불은 Google Play 고객센터를 이용해 주세요.",
+    "h1": "문의하기",
+    "lead": "앱 사용 중 궁금한 점, 버그 제보, 기능 제안을 이메일로 보내 주세요. esizjh@gmail.com으로 연락하실 수 있습니다.",
+    "sections": [
+     {
+      "h2": "이런 내용을 함께 적어 주세요",
+      "paras": [],
+      "list": [
+       "앱 이름과 버전 (예: 하루 스도쿠 v1.0.1)",
+       "사용 중인 기기 모델과 Android 버전",
+       "문제가 생긴 상황이나 단계별 설명",
+       "가능하다면 스크린샷"
+      ]
+     },
+     {
+      "h2": "응답 안내",
+      "paras": [
+       "확인하는 대로 순서대로 답장드립니다."
+      ]
+     },
+     {
+      "h2": "결제 관련 문의",
+      "paras": [
+       "Google Play에서 결제한 항목의 환불은 Google Play 고객센터를 통해 처리됩니다. 앱의 기능이나 사용에 관한 문의는 위 이메일로 보내 주세요."
+      ]
+     },
+     {
+      "h2": "개인정보 관련 문의",
+      "paras": [
+       "앱이 저장하는 정보와 사용 권한은 개인정보처리방침에서 확인할 수 있습니다. 기록 삭제나 추가 문의도 이메일로 보내 주세요."
+      ]
+     }
+    ],
+    "links": [
+     [
+      "개인정보처리방침",
+      "privacy-policy/"
+     ],
+     [
+      "전체 앱 보기",
+      "apps/"
+     ]
+    ]
+   },
+   "en": {
+    "seoTitle": "Contact — Studio Bomi | App questions and bug reports",
+    "seoDesc": "Questions about a Studio Bomi app, bug reports and feature ideas: email esizjh@gmail.com. For payments and refunds, use Google Play support.",
+    "h1": "Contact",
+    "lead": "Questions about an app, bug reports and feature ideas are welcome by email at esizjh@gmail.com.",
+    "sections": [
+     {
+      "h2": "What to include",
+      "paras": [],
+      "list": [
+       "App name and version (e.g. Daily Sudoku v1.0.1)",
+       "Device model and Android version",
+       "What happened, step by step",
+       "A screenshot if you can"
+      ]
+     },
+     {
+      "h2": "Replies",
+      "paras": [
+       "We reply in order as soon as we check the inbox."
+      ]
+     },
+     {
+      "h2": "Payments and refunds",
+      "paras": [
+       "Refunds for purchases made on Google Play are handled by Google Play support. For questions about an app's features or use, email us at the address above."
+      ]
+     },
+     {
+      "h2": "Privacy questions",
+      "paras": [
+       "See the privacy policy for what each app stores and which permissions it uses. For deletion requests or anything else, email us."
+      ]
+     }
+    ],
+    "links": [
+     [
+      "Privacy Policy",
+      "privacy-policy/"
+     ],
+     [
+      "See all apps",
+      "apps/"
+     ]
+    ]
+   },
+   "ja": {
+    "seoTitle": "お問い合わせ — Studio Bomi | アプリのご質問・不具合のご連絡",
+    "seoDesc": "Studio Bomi のアプリについてのご質問、不具合のご連絡、ご提案は esizjh@gmail.com まで。お支払い・返金は Google Play サポートをご利用ください。",
+    "h1": "お問い合わせ",
+    "lead": "アプリについてのご質問、不具合のご連絡、機能のご提案をメールでお受けしています。esizjh@gmail.com までご連絡ください。",
+    "sections": [
+     {
+      "h2": "あわせてお書きいただきたいこと",
+      "paras": [],
+      "list": [
+       "アプリ名とバージョン（例：ハル数独 v1.0.1）",
+       "お使いの端末の機種と Android のバージョン",
+       "問題が起きた状況や手順",
+       "可能であればスクリーンショット"
+      ]
+     },
+     {
+      "h2": "返信について",
+      "paras": [
+       "確認でき次第、順番にお返事します。"
+      ]
+     },
+     {
+      "h2": "お支払いについて",
+      "paras": [
+       "Google Play でお支払いいただいた項目の返金は Google Play サポートで処理されます。アプリの機能や使い方についてのご質問は上記のメールまでお送りください。"
+      ]
+     },
+     {
+      "h2": "個人情報について",
+      "paras": [
+       "アプリが保存する情報と使う権限はプライバシーポリシーで確認できます。記録の削除やその他のご質問もメールでお送りください。"
+      ]
+     }
+    ],
+    "links": [
+     [
+      "プライバシーポリシー",
+      "privacy-policy/"
+     ],
+     [
+      "すべてのアプリを見る",
+      "apps/"
+     ]
+    ]
+   },
+   "es": {
+    "seoTitle": "Contacto — Studio Bomi | Dudas sobre apps y reportes de errores",
+    "seoDesc": "Dudas sobre una app de Studio Bomi, reportes de errores e ideas: escribe a esizjh@gmail.com. Para pagos y reembolsos, usa el soporte de Google Play.",
+    "h1": "Contacto",
+    "lead": "Las dudas sobre una app, los reportes de errores y las ideas de funciones son bienvenidos por correo en esizjh@gmail.com.",
+    "sections": [
+     {
+      "h2": "Qué incluir",
+      "paras": [],
+      "list": [
+       "Nombre y versión de la app (p. ej. Sudoku Diario v1.0.1)",
+       "Modelo del dispositivo y versión de Android",
+       "Qué ocurrió, paso a paso",
+       "Una captura de pantalla si puedes"
+      ]
+     },
+     {
+      "h2": "Respuestas",
+      "paras": [
+       "Respondemos por orden en cuanto revisamos el correo."
+      ]
+     },
+     {
+      "h2": "Pagos y reembolsos",
+      "paras": [
+       "Los reembolsos de compras hechas en Google Play los gestiona el soporte de Google Play. Para preguntas sobre las funciones o el uso de una app, escríbenos al correo de arriba."
+      ]
+     },
+     {
+      "h2": "Privacidad",
+      "paras": [
+       "Consulta la política de privacidad para ver qué guarda cada app y qué permisos usa. Para solicitudes de borrado o cualquier otra duda, escríbenos."
+      ]
+     }
+    ],
+    "links": [
+     [
+      "Política de privacidad",
+      "privacy-policy/"
+     ],
+     [
+      "Ver todas las apps",
+      "apps/"
+     ]
+    ]
+   }
+  },
+  "privacy": {
+   "ko": {
+    "seoTitle": "개인정보처리방침 — Studio Bomi 앱과 웹사이트",
+    "seoDesc": "Studio Bomi 앱과 studiobomi.github.io 웹사이트의 개인정보처리방침을 한곳에 모았습니다. 앱별 방침 링크와 공통 안내를 확인하세요.",
+    "h1": "개인정보처리방침",
+    "lead": "Studio Bomi 앱과 이 웹사이트의 개인정보처리방침을 한곳에 모았습니다.",
+    "sections": [
+     {
+      "h2": "이 웹사이트",
+      "paras": [
+       "studiobomi.github.io는 회원가입·로그인 없이 이용할 수 있으며, 방문자의 이름·전화번호·위치 등 개인정보를 수집하지 않습니다.",
+       "이 웹사이트는 자체적으로 쿠키를 설정하거나 외부 광고·분석 스크립트를 불러오지 않습니다. 사이트에는 Google Play로 연결되는 외부 링크가 있으며, 그곳에서의 활동에는 Google의 개인정보처리방침이 적용됩니다."
+      ]
+     },
+     {
+      "h2": "앱 공통 안내",
+      "paras": [
+       "Studio Bomi 앱은 회원가입·로그인 없이 사용할 수 있고, 앱 안에 기록한 내용은 기기 안에만 저장됩니다. 앱이 표시하는 광고는 Google AdMob을 통해 제공되며 Google의 광고 정책에 따라 처리됩니다.",
+       "앱마다 저장하는 정보와 사용 권한이 다르므로, 아래 목록에서 해당 앱의 개인정보처리방침을 확인해 주세요."
+      ]
+     },
+     {
+      "h2": "앱별 개인정보처리방침",
+      "paras": [],
+      "appList": true
+     },
+     {
+      "h2": "문의",
+      "paras": [
+       "개인정보 처리에 관한 문의는 esizjh@gmail.com으로 보내 주세요."
+      ]
+     }
+    ],
+    "links": []
+   },
+   "en": {
+    "seoTitle": "Privacy Policy — Studio Bomi apps and website",
+    "seoDesc": "Privacy policies for Studio Bomi apps and the studiobomi.github.io website in one place. Per-app policy links and shared notes.",
+    "h1": "Privacy Policy",
+    "lead": "Privacy policies for Studio Bomi apps and this website, collected in one place.",
+    "sections": [
+     {
+      "h2": "This website",
+      "paras": [
+       "studiobomi.github.io can be used without sign-up or login and does not collect visitors' personal information such as name, phone number or location.",
+       "This website does not set its own cookies or load external advertising or analytics scripts. It links out to Google Play, and activity there is covered by Google's privacy policy."
+      ]
+     },
+     {
+      "h2": "About the apps",
+      "paras": [
+       "Studio Bomi apps work without sign-up or login, and what you record in an app stays on your device only. Ads shown in the apps are provided through Google AdMob and handled under Google's advertising policies.",
+       "Each app stores different information and uses different permissions — open the app's own privacy policy in the list below."
+      ]
+     },
+     {
+      "h2": "App privacy policies",
+      "paras": [],
+      "appList": true
+     },
+     {
+      "h2": "Contact",
+      "paras": [
+       "For privacy questions, email esizjh@gmail.com."
+      ]
+     }
+    ],
+    "links": []
+   },
+   "ja": {
+    "seoTitle": "プライバシーポリシー — Studio Bomi のアプリとウェブサイト",
+    "seoDesc": "Studio Bomi のアプリと studiobomi.github.io のプライバシーポリシーをひとつの場所にまとめました。アプリ別のリンクと共通の案内。",
+    "h1": "プライバシーポリシー",
+    "lead": "Studio Bomi のアプリとこのウェブサイトのプライバシーポリシーをひとつの場所にまとめました。",
+    "sections": [
+     {
+      "h2": "このウェブサイト",
+      "paras": [
+       "studiobomi.github.io は会員登録・ログインなしで利用でき、訪問者の名前・電話番号・位置などの個人情報を収集しません。",
+       "このウェブサイトは独自のクッキーを設定せず、外部の広告・分析スクリプトも読み込みません。Google Play への外部リンクがあり、その先での活動には Google のプライバシーポリシーが適用されます。"
+      ]
+     },
+     {
+      "h2": "アプリ共通のご案内",
+      "paras": [
+       "Studio Bomi のアプリは会員登録・ログインなしで使え、アプリ内に記録した内容は端末内にのみ保存されます。アプリに表示される広告は Google AdMob を通じて提供され、Google の広告ポリシーに従って処理されます。",
+       "アプリごとに保存する情報と使う権限が異なります。下の一覧から該当するアプリのプライバシーポリシーをご確認ください。"
+      ]
+     },
+     {
+      "h2": "アプリ別プライバシーポリシー",
+      "paras": [],
+      "appList": true
+     },
+     {
+      "h2": "お問い合わせ",
+      "paras": [
+       "個人情報の取り扱いについてのご質問は esizjh@gmail.com までお送りください。"
+      ]
+     }
+    ],
+    "links": []
+   },
+   "es": {
+    "seoTitle": "Política de privacidad — apps de Studio Bomi y sitio web",
+    "seoDesc": "Las políticas de privacidad de las apps de Studio Bomi y del sitio studiobomi.github.io en un solo lugar. Enlaces por app y notas comunes.",
+    "h1": "Política de privacidad",
+    "lead": "Las políticas de privacidad de las apps de Studio Bomi y de este sitio web, reunidas en un solo lugar.",
+    "sections": [
+     {
+      "h2": "Este sitio web",
+      "paras": [
+       "studiobomi.github.io se puede usar sin registro ni inicio de sesión y no recopila datos personales de los visitantes como nombre, teléfono o ubicación.",
+       "Este sitio no establece cookies propias ni carga scripts externos de publicidad o analítica. Incluye enlaces a Google Play, y la actividad allí se rige por la política de privacidad de Google."
+      ]
+     },
+     {
+      "h2": "Sobre las apps",
+      "paras": [
+       "Las apps de Studio Bomi funcionan sin registro ni inicio de sesión, y lo que registras en una app queda solo en tu dispositivo. Los anuncios que muestran se ofrecen a través de Google AdMob y se gestionan según las políticas de publicidad de Google.",
+       "Cada app guarda información distinta y usa permisos distintos: abre su propia política de privacidad en la lista de abajo."
+      ]
+     },
+     {
+      "h2": "Políticas de privacidad por app",
+      "paras": [],
+      "appList": true
+     },
+     {
+      "h2": "Contacto",
+      "paras": [
+       "Para consultas sobre privacidad, escribe a esizjh@gmail.com."
+      ]
+     }
+    ],
+    "links": []
+   }
+  },
+  "terms": {
+   "ko": {
+    "seoTitle": "이용약관 — Studio Bomi 웹사이트와 앱",
+    "seoDesc": "Studio Bomi가 운영하는 studiobomi.github.io 웹사이트와 Studio Bomi 앱 이용에 적용되는 이용약관입니다.",
+    "h1": "이용약관",
+    "lead": "이 약관은 Studio Bomi가 운영하는 studiobomi.github.io 웹사이트와 Studio Bomi 앱의 이용에 적용됩니다.",
+    "sections": [
+     {
+      "h2": "1. 목적과 적용",
+      "paras": [
+       "이 약관은 Studio Bomi(이하 ‘운영자’)가 제공하는 웹사이트 studiobomi.github.io와 Studio Bomi 앱(이하 ‘서비스’)의 이용 조건을 정합니다. 서비스를 이용하면 이 약관에 동의한 것으로 봅니다."
+      ]
+     },
+     {
+      "h2": "2. 앱의 이용",
+      "paras": [
+       "Studio Bomi 앱은 Google Play를 통해 배포되며, 앱의 설치와 이용에는 Google Play 서비스 약관이 함께 적용됩니다.",
+       "각 앱의 기능과 화면은 업데이트에 따라 달라질 수 있으며, 이 웹사이트의 소개 내용은 앱 업데이트보다 늦게 반영될 수 있습니다."
+      ]
+     },
+     {
+      "h2": "3. 지식재산권",
+      "paras": [
+       "웹사이트와 앱에 포함된 텍스트, 이미지, 아이콘, 일러스트, 음원 등의 저작권은 Studio Bomi 또는 해당 권리자에게 있습니다. 권리자의 허락 없이 복제·배포·수정하지 마세요.",
+       "성경·불경·찬송 등 퍼블릭 도메인 자료의 출처와 권리는 각 앱의 소개 화면과 개인정보처리방침에 안내합니다."
+      ]
+     },
+     {
+      "h2": "4. 외부 링크",
+      "paras": [
+       "이 웹사이트에는 Google Play 등 외부 서비스로 연결되는 링크가 있습니다. 외부 서비스의 내용과 정책은 해당 서비스의 약관에 따릅니다."
+      ]
+     },
+     {
+      "h2": "5. 책임의 한계",
+      "paras": [
+       "운영자는 앱 정보를 최선을 다해 정확하게 제공하지만, 앱의 기능·스토어 상태·버전은 변경될 수 있으므로 최신 정보는 Google Play에서 확인해 주세요.",
+       "건강 기록, 운세, 종교적 내용 등 일부 앱의 정보는 참고용이며, 전문가의 의학·법률·재무적 조언을 대신하지 않습니다."
+      ]
+     },
+     {
+      "h2": "6. 약관의 변경",
+      "paras": [
+       "이 약관은 필요에 따라 변경될 수 있으며, 변경된 내용은 이 페이지에 공지합니다."
+      ]
+     },
+     {
+      "h2": "7. 문의",
+      "paras": [
+       "약관에 관한 문의는 esizjh@gmail.com으로 보내 주세요."
+      ]
+     }
+    ],
+    "links": []
+   },
+   "en": {
+    "seoTitle": "Terms of Use — Studio Bomi website and apps",
+    "seoDesc": "Terms of use for the studiobomi.github.io website and Studio Bomi apps operated by Studio Bomi.",
+    "h1": "Terms of Use",
+    "lead": "These terms apply to the studiobomi.github.io website and Studio Bomi apps operated by Studio Bomi.",
+    "sections": [
+     {
+      "h2": "1. Purpose and scope",
+      "paras": [
+       "These terms set the conditions for using the studiobomi.github.io website and Studio Bomi apps (the “Service”) provided by Studio Bomi (the “Operator”). By using the Service you agree to these terms."
+      ]
+     },
+     {
+      "h2": "2. Using the apps",
+      "paras": [
+       "Studio Bomi apps are distributed through Google Play, and Google Play's terms of service also apply to installing and using them.",
+       "App features and screens may change with updates, and descriptions on this website may lag behind app updates."
+      ]
+     },
+     {
+      "h2": "3. Intellectual property",
+      "paras": [
+       "Copyright in the text, images, icons, illustrations and audio on this website and in the apps belongs to Studio Bomi or the respective rights holders. Do not copy, distribute or modify them without permission.",
+       "Sources and rights for public-domain material such as the Bible, sutras and hymns are listed in each app's info screen and privacy policy."
+      ]
+     },
+     {
+      "h2": "4. External links",
+      "paras": [
+       "This website links to external services such as Google Play. The content and policies of those services are governed by their own terms."
+      ]
+     },
+     {
+      "h2": "5. Limitation of liability",
+      "paras": [
+       "We aim to keep app information accurate, but features, store status and versions can change — check Google Play for the latest.",
+       "Information in some apps — health logs, fortune readings, religious content — is for reference only and does not replace professional medical, legal or financial advice."
+      ]
+     },
+     {
+      "h2": "6. Changes to these terms",
+      "paras": [
+       "These terms may be revised as needed, and changes will be posted on this page."
+      ]
+     },
+     {
+      "h2": "7. Contact",
+      "paras": [
+       "Questions about these terms: esizjh@gmail.com."
+      ]
+     }
+    ],
+    "links": []
+   },
+   "ja": {
+    "seoTitle": "利用規約 — Studio Bomi のウェブサイトとアプリ",
+    "seoDesc": "Studio Bomi が運営する studiobomi.github.io と Studio Bomi アプリに適用される利用規約です。",
+    "h1": "利用規約",
+    "lead": "この規約は、Studio Bomi が運営する studiobomi.github.io と Studio Bomi アプリの利用に適用されます。",
+    "sections": [
+     {
+      "h2": "1. 目的と適用",
+      "paras": [
+       "この規約は、Studio Bomi（以下「運営者」）が提供するウェブサイト studiobomi.github.io と Studio Bomi アプリ（以下「サービス」）の利用条件を定めます。サービスを利用すると、この規約に同意したものとみなします。"
+      ]
+     },
+     {
+      "h2": "2. アプリの利用",
+      "paras": [
+       "Studio Bomi のアプリは Google Play を通じて配布され、アプリのインストールと利用には Google Play の利用規約も適用されます。",
+       "各アプリの機能と画面はアップデートにより変わることがあり、このウェブサイトの紹介内容は更新より遅れて反映されることがあります。"
+      ]
+     },
+     {
+      "h2": "3. 知的財産権",
+      "paras": [
+       "ウェブサイトとアプリに含まれるテキスト・画像・アイコン・イラスト・音源などの著作権は Studio Bomi または権利者にあります。許諾なく複製・配布・改変しないでください。",
+       "聖書・仏典・讃美歌などパブリックドメイン資料の出典と権利は、各アプリの紹介画面とプライバシーポリシーに記載しています。"
+      ]
+     },
+     {
+      "h2": "4. 外部リンク",
+      "paras": [
+       "このウェブサイトには Google Play など外部サービスへのリンクがあります。外部サービスの内容とポリシーは、そのサービスの規約に従います。"
+      ]
+     },
+     {
+      "h2": "5. 責任の範囲",
+      "paras": [
+       "運営者はアプリ情報をできるだけ正確に提供するよう努めますが、機能・ストア状況・バージョンは変わることがあるため、最新の情報は Google Play で確認してください。",
+       "健康記録、占い、宗教的な内容など一部アプリの情報は参考程度のもので、専門家による医学・法律・財務の助言の代わりにはなりません。"
+      ]
+     },
+     {
+      "h2": "6. 規約の変更",
+      "paras": [
+       "この規約は必要に応じて変更されます。変更内容はこのページでお知らせします。"
+      ]
+     },
+     {
+      "h2": "7. お問い合わせ",
+      "paras": [
+       "規約についてのご質問は esizjh@gmail.com までお送りください。"
+      ]
+     }
+    ],
+    "links": []
+   },
+   "es": {
+    "seoTitle": "Términos de uso — sitio web y apps de Studio Bomi",
+    "seoDesc": "Términos de uso del sitio studiobomi.github.io y de las apps de Studio Bomi operadas por Studio Bomi.",
+    "h1": "Términos de uso",
+    "lead": "Estos términos se aplican al sitio studiobomi.github.io y a las apps de Studio Bomi operadas por Studio Bomi.",
+    "sections": [
+     {
+      "h2": "1. Objeto y alcance",
+      "paras": [
+       "Estos términos fijan las condiciones de uso del sitio studiobomi.github.io y de las apps de Studio Bomi (el «Servicio») ofrecidos por Studio Bomi (el «Operador»). Al usar el Servicio aceptas estos términos."
+      ]
+     },
+     {
+      "h2": "2. Uso de las apps",
+      "paras": [
+       "Las apps de Studio Bomi se distribuyen a través de Google Play y a su instalación y uso se aplican también los términos de servicio de Google Play.",
+       "Las funciones y pantallas de las apps pueden cambiar con las actualizaciones, y las descripciones de este sitio pueden ir algo por detrás."
+      ]
+     },
+     {
+      "h2": "3. Propiedad intelectual",
+      "paras": [
+       "Los derechos de autor de los textos, imágenes, iconos, ilustraciones y audios de este sitio y de las apps pertenecen a Studio Bomi o a sus titulares. No los copies, distribuyas ni modifiques sin permiso.",
+       "Las fuentes y derechos de materiales de dominio público como la Biblia, los sutras y los himnos se indican en la pantalla de información de cada app y en su política de privacidad."
+      ]
+     },
+     {
+      "h2": "4. Enlaces externos",
+      "paras": [
+       "Este sitio enlaza a servicios externos como Google Play. El contenido y las políticas de esos servicios se rigen por sus propios términos."
+      ]
+     },
+     {
+      "h2": "5. Limitación de responsabilidad",
+      "paras": [
+       "Procuramos que la información de las apps sea correcta, pero las funciones, el estado en la tienda y las versiones pueden cambiar: consulta Google Play para lo más reciente.",
+       "La información de algunas apps —registros de salud, lecturas de tarot, contenidos religiosos— es solo orientativa y no sustituye el consejo profesional médico, legal o financiero."
+      ]
+     },
+     {
+      "h2": "6. Cambios en los términos",
+      "paras": [
+       "Estos términos pueden revisarse cuando sea necesario y los cambios se publicarán en esta página."
+      ]
+     },
+     {
+      "h2": "7. Contacto",
+      "paras": [
+       "Preguntas sobre estos términos: esizjh@gmail.com."
+      ]
+     }
+    ],
+    "links": []
+   }
+  }
+ }
+}

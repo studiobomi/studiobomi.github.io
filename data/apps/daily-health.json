@@ -1,0 +1,438 @@
+{
+ "id": "daily-health",
+ "slug": "daily-health",
+ "package": "com.triplej.dailyhealth",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyhealth",
+ "status": "review",
+ "isPublished": false,
+ "minAge": 13,
+ "schemaCategory": "HealthApplication",
+ "colors": [
+  "#0A47A0",
+  "#1288A6"
+ ],
+ "icon": "assets/apps/daily-health-icon.png",
+ "og": "assets/og/daily-health-{loc}.png",
+ "privacy": "daily-health-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-health/{loc}/01.webp",
+  "assets/shots/daily-health/{loc}/02.webp",
+  "assets/shots/daily-health/{loc}/03.webp",
+  "assets/shots/daily-health/{loc}/04.webp"
+ ],
+ "categories": [
+  "daily"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-diary",
+  "daily-quest",
+  "daily-note",
+  "daily-tarot"
+ ],
+ "releaseDate": "2026-12-20",
+ "version": "1.0.0",
+ "updatedAt": "2026-12-20",
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루혈압혈당",
+   "altName": "Daily Health Log",
+   "sub": "혈압 · 혈당 기록 · 투약 알람",
+   "tagline": "혈압·혈당 3초 기록, 투약 알람과 진료 리포트",
+   "short": "혈압·혈당을 3초 만에 기록하고 투약 알람, 추이 그래프, 병원 진료용 요약 리포트로 챙깁니다. 기록은 기기 안에만 저장됩니다.",
+   "lead": "매일의 혈압과 혈당을 3초 만에 기록하고, 혈압약·혈당약 복용을 알람으로 챙기며, 추이 그래프와 병원 진료용 요약 리포트로 한눈에 확인하는 무료 건강 기록 앱입니다. 회원가입도 로그인도 없이 모든 기록이 기기 안에만 저장됩니다.",
+   "chips": [
+    "3초 빠른 기록",
+    "투약 알람·복약 체크",
+    "진료용 요약 리포트"
+   ],
+   "problem": "매일 혈압·혈당을 재도 기록이 이어지지 않거나, 병원에서 보여 줄 숫자가 한눈에 정리되지 않기 쉽습니다. 하루혈압혈당은 3초 기록, 투약 알람, 추이 그래프, 진료용 요약 리포트로 매일의 측정을 그대로 진료에 쓸 수 있는 형태로 모아 줍니다.",
+   "forWhom": [
+    "매일 혈압·혈당을 기록하고 병원 진료 때 보여 줄 요약이 필요한 분",
+    "혈압약·혈당약 복용 시간을 알람으로 챙기고 싶은 분",
+    "큰 글씨와 간단한 화면으로 혈압·혈당 수첩을 쓰고 싶은 어르신과 보호자"
+   ],
+   "features": [
+    [
+     "⏱️",
+     "3초 빠른 기록 — 혈압·혈당",
+     "수축기(최고)·이완기(최저)·맥박과 혈당 수치를 숫자만 입력해 저장하고, 측정 상태(아침 공복·취침 전·안정 시·운동 후)와 측정 시점(공복·식전·식후 2시간·취침 전·수시)을 고릅니다."
+    ],
+    [
+     "📊",
+     "일반 성인 기준 참고 판정",
+     "혈압(대한고혈압학회)·혈당(대한당뇨병학회) 일반 성인 기준의 참고 판정과 최근 30일 평균 혈당으로 계산한 추정 당화혈색소(HbA1c) 참고치를 보여 줍니다."
+    ],
+    [
+     "💊",
+     "투약 알람 · 복약 체크",
+     "혈압약·혈당약·기타 약을 등록해 복용 요일과 시각을 정하면 매주 반복되는 로컬 알림으로 알려 주고, 홈에서 원터치로 복약 체크하며 오늘의 복약률과 최근 7일 복약률을 확인합니다."
+    ],
+    [
+     "📈",
+     "추이 그래프와 기간 요약",
+     "혈압(수축기·이완기)과 혈당 추이를 7일·14일·30일·전체 기간의 선 그래프로 보고, 평균·최고·최저·정상 비율과 공복·식후 2시간 평균을 확인합니다."
+    ],
+    [
+     "🏥",
+     "병원 진료용 요약 리포트",
+     "최근 기록·평균·복약률·등록 약을 텍스트 리포트로 정리해 클립보드로 복사하거나 공유해 진료 때 그대로 보여 줄 수 있습니다."
+    ]
+   ],
+   "tips": [
+    "혈압을 재고 나면 수축기·이완기·맥박과 측정 상황을 골라 3초 만에 기록하고, 복용한 약은 홈에서 한 번에 체크하세요.",
+    "병원에 가기 전날 추이 그래프와 진료용 요약 리포트를 열어 복사하거나 공유해 두면 의사에게 바로 보여 줄 수 있어요."
+   ],
+   "diffs": [
+    "혈압(수축기·이완기·맥박)과 혈당을 3초 만에, 측정 상황·시점별로 나누어 기록할 수 있어요.",
+    "투약 알람, 추이 그래프, 진료용 요약 리포트까지 기록부터 진료 준비까지 한 앱에서 해결돼요.",
+    "회원가입·로그인 없이 모든 기록이 기기 안에만 저장되고 서버로 전송되지 않아요. 혈당 표시 단위는 mg/dL와 mmol/L를 바꿀 수 있어요."
+   ],
+   "faqs": [
+    [
+     "이 앱은 의료기기인가요? 진단을 대신하나요?",
+     "아니요. 하루혈압혈당은 질병의 진단·치료·예방을 목적으로 하지 않는 개인 건강 기록 관리 도구이며 의료기기가 아닙니다. 화면의 판정과 추정 당화혈색소는 일반 성인 기준의 참고치일 뿐이므로, 약 복용이나 치료에 관한 결정은 담당 의사·약사와 상의하세요."
+    ],
+    [
+     "혈압·혈당 기록은 어디에 저장되나요?",
+     "모든 기록과 설정은 기기 안에만 저장되며 외부 서버로 전송되지 않습니다. 앱을 지우거나 더 보기 → 기록 초기화로 언제든 지울 수 있습니다."
+    ],
+    [
+     "투약 알람은 어떻게 받나요?",
+     "혈압약·혈당약·기타 약을 등록하고 복용 요일과 알람 시각을 정하면 지정한 요일과 시각에 매주 반복되는 로컬 알림으로 알려 줍니다. 알림 권한은 약을 등록하거나 알림을 켤 때만 요청합니다."
+    ],
+    [
+     "혈당 단위를 바꿀 수 있나요?",
+     "네. 설정에서 mg/dL와 mmol/L 사이를 전환할 수 있으며, 저장된 기록은 그대로 두고 표시 단위만 바뀝니다."
+    ],
+    [
+     "회원가입이나 로그인이 필요한가요?",
+     "아니요. 계정도 회원가입도 로그인도 없으며, 이름·전화번호·위치 같은 개인정보를 수집하지 않습니다."
+    ]
+   ],
+   "seoTitle": "하루혈압혈당 — 혈압·혈당 기록과 투약 알람 | Studio Bomi",
+   "seoDesc": "혈압·혈당을 3초 만에 기록하고 투약 알람, 추이 그래프, 병원 진료용 요약 리포트로 챙기는 무료 건강 기록 앱. 기록은 기기 안에만 저장되며 한국어·영어를 지원합니다.",
+   "keywords": [
+    "하루혈압혈당",
+    "혈압 기록",
+    "혈압 앱",
+    "혈압 수첩",
+    "혈당 기록",
+    "혈당 관리",
+    "당뇨 관리",
+    "고혈압",
+    "투약 알람",
+    "복약 알림",
+    "당화혈색소",
+    "HbA1c",
+    "진료 리포트",
+    "Daily Health Log",
+    "blood pressure log",
+    "com.triplej.dailyhealth"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Health Log",
+   "altName": "하루혈압혈당",
+   "sub": "Blood Pressure · Glucose · Medication Alarms",
+   "tagline": "Log blood pressure and glucose in 3 seconds, with med alarms and a clinic report",
+   "short": "Log blood pressure and glucose in 3 seconds, track medications with alarms, and review trend charts and a summary report for your doctor's visit. Records stay on your device only.",
+   "lead": "Log your daily blood pressure and glucose in 3 seconds, keep blood pressure and diabetes medications on track with alarms, and review trend charts and a clinic-ready summary report at a glance — a free personal health log with no sign-up and all records kept on your device only.",
+   "chips": [
+    "3-second logging",
+    "Med alarms & dose check",
+    "Clinic summary report"
+   ],
+   "problem": "Measuring blood pressure and glucose every day doesn't help if the log slips or the numbers aren't summarized for your doctor's visit. Daily Health Log turns 3-second entry, medication alarms, trend charts, and a clinic summary report into something you can show right at your appointment.",
+   "forWhom": [
+    "Anyone who logs blood pressure and glucose daily and wants a summary to show at a doctor's visit",
+    "Anyone who wants medication time reminders for blood pressure or diabetes medicines",
+    "Older adults and caregivers looking for a simple, large-text BP and glucose diary"
+   ],
+   "features": [
+    [
+     "⏱️",
+     "3-second quick entry — BP & glucose",
+     "Type systolic, diastolic, and pulse numbers for blood pressure, or a value for glucose, and pick a context (morning fasting, before bed, at rest, after exercise) or timing (fasting, before meal, 2 h after meal, before bed, random)."
+    ],
+    [
+     "📊",
+     "General-adult reference labels",
+     "See reference labels based on Korean Society of Hypertension and Korean Diabetes Association general-adult criteria, plus an estimated HbA1c calculated from your 30-day average glucose."
+    ],
+    [
+     "💊",
+     "Medication alarms & dose check",
+     "Register blood pressure, glucose, or other medications with days and times for weekly local reminders, check doses with one tap on home, and review today's and the last 7 days' adherence."
+    ],
+    [
+     "📈",
+     "Trend charts & period summary",
+     "Line charts for blood pressure (systolic · diastolic) and glucose across 7, 14, 30 days or all time, with period average, high, low, normal %, and fasting and post-meal averages."
+    ],
+    [
+     "🏥",
+     "Clinic summary report",
+     "Compiles recent records, averages, adherence, and medications into a text report you can copy or share — ready to show at a doctor's visit."
+    ]
+   ],
+   "tips": [
+    "After measuring, enter systolic, diastolic, and pulse with the measurement context in 3 seconds, and check off your medication with one tap on Home.",
+    "The day before a visit, open the trend charts and the clinic summary report and copy or share it so you can show it to your doctor right away."
+   ],
+   "diffs": [
+    "Log blood pressure (systolic · diastolic · pulse) and glucose in 3 seconds, separated by measurement context and timing.",
+    "Medication alarms, trend charts, and a clinic summary report — from daily logging to your appointment in one app.",
+    "No sign-up or login; every record stays on your device and is never sent to a server. Glucose display units switch between mg/dL and mmol/L."
+   ],
+   "faqs": [
+    [
+     "Is this app a medical device? Does it diagnose anything?",
+     "No. Daily Health Log is a personal health record keeping tool, not intended to diagnose, treat, cure, or prevent any disease, and it is not a medical device. Labels and estimated HbA1c are general-adult reference values only — talk with your doctor or pharmacist about medication and treatment decisions."
+    ],
+    [
+     "Where are my blood pressure and glucose records stored?",
+     "All records and settings are stored only on your device and are never sent to a server. You can delete them at any time by uninstalling the app or using More → Reset records."
+    ],
+    [
+     "How do medication alarms work?",
+     "Register a medication with its days and alarm time, and a local notification repeats weekly on that day and time. Notification permission is requested only when you add a medication or turn an alarm on."
+    ],
+    [
+     "Can I change the glucose unit?",
+     "Yes. Switch between mg/dL and mmol/L in Settings — saved records stay the same, and only the display unit changes."
+    ],
+    [
+     "Do I need to sign up or log in?",
+     "No. There is no account, sign-up, or login, and the app does not collect personal information such as your name, phone number, or location."
+    ]
+   ],
+   "seoTitle": "Daily Health Log — Blood Pressure & Glucose Log with Med Alarms | Studio Bomi",
+   "seoDesc": "Log blood pressure and glucose in 3 seconds, with medication alarms, trend charts, and a clinic summary report. Free health log — records stay on your device, Korean & English support.",
+   "keywords": [
+    "blood pressure log",
+    "blood pressure tracker",
+    "glucose log",
+    "blood sugar tracker",
+    "diabetes log",
+    "medication reminder",
+    "pill reminder",
+    "HbA1c",
+    "BP diary",
+    "health log",
+    "Daily Health Log",
+    "com.triplej.dailyhealth"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハル血圧血糖",
+   "altName": "Daily Health Log",
+   "sub": "血圧・血糖の記録・服薬アラーム",
+   "tagline": "血圧・血糖を3秒で記録、服薬アラームと診療レポート",
+   "short": "血圧・血糖を3秒で記録し、服薬アラーム、推移グラフ、病院受診用の要約レポートで管理します。記録は端末内にのみ保存されます。",
+   "lead": "毎日の血圧と血糖を3秒で記録し、血圧薬・血糖薬の服用をアラームで管理。推移グラフと病院受診用の要約レポートでひと目で確認できる無料の健康記録アプリです。会員登録もログインもなしで、すべての記録は端末内にのみ保存されます。",
+   "chips": [
+    "3秒のすばやい記録",
+    "服薬アラーム・服薬チェック",
+    "診療用の要約レポート"
+   ],
+   "problem": "毎日の血圧・血糖を測っても、記録が続かなかったり、病院で医師に見せる数字がまとまっていなかったりします。ハル血圧血糖は3秒の記録、服薬アラーム、推移グラフ、診療用の要約レポートで、毎日の測定をそのまま診療で使える形にまとめます。",
+   "forWhom": [
+    "毎日血圧・血糖を記録し、受診時に見せる要約が必要な方",
+    "血圧薬・血糖薬の服用時間をアラームで管理したい方",
+    "大きな文字とシンプルな画面で血圧・血糖手帳を使いたい高齢の方とご家族"
+   ],
+   "features": [
+    [
+     "⏱️",
+     "3秒で血圧・血糖をすばやく記録",
+     "血圧は最高・最低・脈拍を、血糖は測定値を入力し、状況（朝空腹時・就寝前・安静時・運動後）やタイミング（空腹時・食前・食後2時間・就寝前・ランダム）を選びます。"
+    ],
+    [
+     "📊",
+     "一般成人の基準値ラベル",
+     "大韓高血圧学会・大韓糖尿病学会の一般成人基準にもとづく参考ラベルと、直近30日の平均血糖から計算した推定HbA1cを表示します。"
+    ],
+    [
+     "💊",
+     "服薬アラームと服薬チェック",
+     "血圧薬・血糖薬・その他の薬を曜日と時刻で登録して週ごとのローカルアラームを設定し、ホームでワンタップで服薬をチェック。今日と直近7日間の服薬状況を確認できます。"
+    ],
+    [
+     "📈",
+     "推移グラフと期間サマリー",
+     "血圧（最高・最低）と血糖の折れ線グラフを7日・14日・30日・全期間で表示し、期間平均・最高・最低・正常範囲の割合・空腹時と食後の平均を確認できます。"
+    ],
+    [
+     "🏥",
+     "診療用の要約レポート",
+     "直近の記録・平均・服薬状況・服用中の薬をテキストにまとめ、コピーや共有ができます。受診時にそのまま見せられます。"
+    ]
+   ],
+   "tips": [
+    "血圧を測ったら最高・最低・脈拍と測定状況を選んで3秒で記録し、服薬はホームでワンタップでチェックしましょう。",
+    "病院を受診する前日に、推移グラフと診療用の要約レポートを開き、コピーまたは共有して医師に見せられるようにしておきましょう。"
+   ],
+   "diffs": [
+    "血圧（最高・最低・脈拍）と血糖を3秒で記録し、状況・タイミング別に分けて残せます。",
+    "服薬アラーム、推移グラフ、診療用の要約レポートまで、記録から受診準備までをひとつのアプリで行えます。",
+    "会員登録・ログインなしで、記録は端末内にのみ保存され、サーバーに送信されません。血糖の表示単位は mg/dL と mmol/L を切り替えられます。"
+   ],
+   "faqs": [
+    [
+     "このアプリは医療機器ですか？診断をしてくれますか？",
+     "いいえ。ハル血圧血糖は個人の健康記録ツールであり、病気の診断・治療・緩和・予防を目的としたものではなく、医療機器ではありません。基準値ラベルや推定HbA1cは一般成人の参考値です。服薬や治療の判断は医師・薬剤師にご相談ください。"
+    ],
+    [
+     "血圧・血糖の記録はどこに保存されますか？",
+     "すべての記録と設定は端末内にのみ保存され、サーバーには送信されません。アプリの削除や、その他 → 記録の初期化でいつでも消去できます。"
+    ],
+    [
+     "服薬アラームはどのように動きますか？",
+     "薬を曜日とアラーム時刻で登録すると、その曜日と時刻にローカル通知が毎週繰り返されます。通知の許可は、薬を追加するときやアラームをオンにしたときだけ求めます。"
+    ],
+    [
+     "血糖の単位は変えられますか？",
+     "はい。設定で mg/dL と mmol/L を切り替えられます。保存済みの記録はそのままで、表示単位だけが変わります。"
+    ],
+    [
+     "会員登録やログインは必要ですか？",
+     "いいえ。アカウント・会員登録・ログインはなく、名前・電話番号・位置などの個人情報を収集しません。"
+    ]
+   ],
+   "seoTitle": "ハル血圧血糖 — 血圧・血糖の記録と服薬アラーム | Studio Bomi",
+   "seoDesc": "血圧・血糖を3秒で記録し、服薬アラーム・推移グラフ・病院受診用の要約レポートで管理する無料の健康記録アプリ。記録は端末内にのみ保存され、韓国語・英語に対応。",
+   "keywords": [
+    "ハル血圧血糖",
+    "血圧記録",
+    "血圧アプリ",
+    "血圧手帳",
+    "血糖記録",
+    "血糖管理",
+    "糖尿病管理",
+    "高血圧",
+    "服薬アラーム",
+    "服薬リマインダー",
+    "HbA1c",
+    "診療レポート",
+    "Daily Health Log",
+    "blood pressure log",
+    "com.triplej.dailyhealth"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Salud Diaria",
+   "altName": "Daily Health Log",
+   "sub": "Presión arterial · Glucosa · Alarmas de medicación",
+   "tagline": "Registra presión y glucosa en 3 segundos, con alarmas de medicación e informe para el médico",
+   "short": "Registra presión arterial y glucosa en 3 segundos, controla la medicación con alarmas y revisa gráficas de tendencia y un informe para tu visita al médico. Los datos se guardan solo en tu dispositivo.",
+   "lead": "Registra cada día tu presión arterial y glucosa en 3 segundos, mantén el control de los medicamentos con alarmas y revisa gráficas de tendencia y un informe listo para el médico — una app gratis de registro de salud, sin registro y con todos los datos guardados solo en tu dispositivo.",
+   "chips": [
+    "Registro en 3 segundos",
+    "Alarmas y control de dosis",
+    "Informe para la consulta"
+   ],
+   "problem": "Medir la presión y la glucosa cada día no sirve si el registro se abandona o si en la consulta no tienes los números resumidos. Salud Diaria convierte el registro en 3 segundos, las alarmas de medicación, las gráficas de tendencia y un informe resumido en algo que puedes mostrar en la consulta.",
+   "forWhom": [
+    "Quien registra cada día presión y glucosa y quiere un resumen para mostrarlo al médico",
+    "Quien quiere recordatorios para la hora de la medicación de presión o diabetes",
+    "Personas mayores y cuidadores que buscan una libreta de presión y glucosa simple y con letra grande"
+   ],
+   "features": [
+    [
+     "⏱️",
+     "Registro rápido en 3 segundos — presión y glucosa",
+     "Escribe sistólica, diastólica y pulso para la presión, o un valor para la glucosa, y elige el contexto (en ayunas, antes de dormir, en reposo, tras ejercicio) o el momento (ayunas, antes de comer, 2 h después, antes de dormir, aleatorio)."
+    ],
+    [
+     "📊",
+     "Etiquetas de referencia para adultos",
+     "Muestra etiquetas de referencia basadas en criterios de la Sociedad Coreana de Hipertensión y de Diabetes para adultos, más una HbA1c estimada a partir de la glucosa media de 30 días."
+    ],
+    [
+     "💊",
+     "Alarmas de medicación y control de dosis",
+     "Registra medicamentos de presión, glucosa u otros con días y horas para avisos locales semanales, marca la dosis con un toque en Inicio y revisa la adherencia de hoy y de los últimos 7 días."
+    ],
+    [
+     "📈",
+     "Gráficas de tendencia y resumen por periodo",
+     "Gráficas de líneas para presión (sistólica · diastólica) y glucosa en 7, 14, 30 días o todo el historial, con media, máximo, mínimo, % normal y promedios en ayunas y posprandial."
+    ],
+    [
+     "🏥",
+     "Informe resumen para la consulta",
+     "Reúne los registros recientes, medias, adherencia y medicamentos en un informe de texto que puedes copiar o compartir, listo para mostrarlo en la consulta."
+    ]
+   ],
+   "tips": [
+    "Después de medirte, registra sistólica, diastólica y pulso con el contexto en 3 segundos y marca la medicación con un toque en Inicio.",
+    "La víspera de la consulta, abre las gráficas y el informe resumen, cópialo o compártelo para mostrarlo al médico."
+   ],
+   "diffs": [
+    "Registra presión (sistólica, diastólica, pulso) y glucosa en 3 segundos, separadas por contexto y momento del día.",
+    "Alarmas de medicación, gráficas de tendencia e informe para la consulta: del registro a la visita médica en una sola app.",
+    "Sin registro ni inicio de sesión; los datos se guardan solo en tu dispositivo y nunca se envían a un servidor. Puedes cambiar la unidad de glucosa entre mg/dL y mmol/L."
+   ],
+   "faqs": [
+    [
+     "¿Esta app es un dispositivo médico? ¿Diagnostica algo?",
+     "No. Salud Diaria es una herramienta de registro personal de salud; no está destinada a diagnosticar, tratar, curar ni prevenir enfermedades y no es un dispositivo médico. Las etiquetas y la HbA1c estimada son valores de referencia para adultos. Consulta a tu médico o farmacéutico sobre medicación y tratamiento."
+    ],
+    [
+     "¿Dónde se guardan mis registros de presión y glucosa?",
+     "Todos los registros y ajustes se guardan solo en tu dispositivo y nunca se envían a un servidor. Puedes borrarlos desinstalando la app o con Más → Restablecer registros."
+    ],
+    [
+     "¿Cómo funcionan las alarmas de medicación?",
+     "Al registrar un medicamento con sus días y hora de alarma, una notificación local se repite semanalmente ese día y a esa hora. El permiso de notificaciones se pide solo al añadir un medicamento o activar una alarma."
+    ],
+    [
+     "¿Puedo cambiar la unidad de glucosa?",
+     "Sí. Cambia entre mg/dL y mmol/L en Ajustes: los registros guardados no cambian, solo la unidad de visualización."
+    ],
+    [
+     "¿Necesito registrarme o iniciar sesión?",
+     "No. No hay cuenta, registro ni inicio de sesión, y la app no recopila datos personales como nombre, teléfono o ubicación."
+    ]
+   ],
+   "seoTitle": "Salud Diaria — registro de presión arterial y glucosa con alarmas | Studio Bomi",
+   "seoDesc": "Registra presión arterial y glucosa en 3 segundos, con alarmas de medicación, gráficas de tendencia e informe para la consulta. App gratis; los datos quedan solo en tu dispositivo. Coreano e inglés.",
+   "keywords": [
+    "registro de presión arterial",
+    "app de presión arterial",
+    "registro de glucosa",
+    "control de glucosa",
+    "diabetes",
+    "hipertensión",
+    "recordatorio de medicación",
+    "pastillero",
+    "HbA1c",
+    "informe médico",
+    "Daily Health Log",
+    "com.triplej.dailyhealth"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

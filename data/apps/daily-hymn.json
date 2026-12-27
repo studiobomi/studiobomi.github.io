@@ -1,0 +1,461 @@
+{
+ "id": "daily-hymn",
+ "slug": "daily-hymn",
+ "package": "com.triplej.dailyhymn",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyhymn",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "LifestyleApplication",
+ "colors": [
+  "#5B2C3E",
+  "#C5A059"
+ ],
+ "icon": "assets/apps/daily-hymn-icon.png",
+ "og": "assets/og/daily-hymn-{loc}.png",
+ "privacy": "daily-hymn-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-hymn/{loc}/01.webp",
+  "assets/shots/daily-hymn/{loc}/02.webp",
+  "assets/shots/daily-hymn/{loc}/03.webp",
+  "assets/shots/daily-hymn/{loc}/04.webp"
+ ],
+ "categories": [
+  "faith"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-prayer",
+  "bible-companion",
+  "daily-bible-copy",
+  "daily-sutra"
+ ],
+ "releaseDate": "2026-12-26",
+ "version": "1.0.1",
+ "updatedAt": "2026-12-26",
+ "order": [
+  0,
+  2,
+  4,
+  5,
+  6
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루찬송",
+   "altName": "Daily Hymn",
+   "sub": "오르간 반주 클래식 찬송 · 묵상 노트",
+   "tagline": "퍼블릭 도메인 클래식 찬송 46곡을 오르간 반주로, 우리말 가사와 묵상 노트로 남기는 매일의 찬송",
+   "short": "저작권이 만료된 클래식 찬송 46곡을 오르간 반주로 듣고, 우리말 자체 번역과 영어 원문 가사, 작사 배경 이야기·성경 구절, 묵상 노트를 남깁니다. 4개국어, 기록은 기기 안에만 저장됩니다.",
+   "lead": "하루찬송은 저작권이 만료된 퍼블릭 도메인 클래식 찬송 46곡을 오르간 반주로 듣고, 우리말 자체 번역과 영어 원문 가사, 작사 배경 이야기와 성경 구절, 묵상 노트로 하루를 채우는 무료 찬송 묵상 앱입니다. 화면을 꺼도 이어지는 백그라운드 재생과 알림창·잠금화면 미디어 컨트롤, 미니 플레이어, 🎵 도장 캘린더와 감성 공유 카드 4테마까지 — 회원가입도 로그인도 없고, 모든 기록은 이 기기에만 저장됩니다.",
+   "chips": [
+    "클래식 찬송 46곡",
+    "오르간 반주·백그라운드 재생",
+    "묵상 노트·도장 캘린더"
+   ],
+   "problem": "바쁜 하루에 마음을 가라앉혀 주는 클래식 찬송을 천천히 듣고 묵상할 시간을 만들기는 쉽지 않습니다. 하루찬송은 퍼블릭 도메인 클래식 찬송 46곡을 오르간 반주로 매일 한 곡씩 들려주고, 가사와 작사 배경 이야기, 성경 구절, 묵상 노트를 한곳에 모아 매일의 묵상을 이어 가게 돕습니다.",
+   "forWhom": [
+    "매일 한 곡의 클래식 찬송을 오르간 반주로 듣고 마음을 가다듬고 싶은 분",
+    "출퇴근길이나 잠들기 전, 화면을 꺼 두고도 찬송을 듣고 싶은 분",
+    "찬송의 배경 이야기와 성경 구절을 읽고 묵상 노트를 남기고 싶은 분"
+   ],
+   "features": [
+    [
+     "🎵",
+     "오늘의 찬송 · 클래식 찬송 46곡",
+     "날짜마다 새로 정해지는 오늘의 찬송을 홈 카드에서 1절 가사·성경 구절과 함께 바로 듣습니다. 작사가·작곡가 사후 70년이 지나 저작권이 확실히 만료된 퍼블릭 도메인 클래식 찬송만 46곡 수록했습니다(Amazing Grace · Holy, Holy, Holy · Joyful, Joyful, We Adore Thee · A Mighty Fortress Is Our God · Blessed Assurance · It Is Well with My Soul · Silent Night · Christ the Lord Is Risen Today …)."
+    ],
+    [
+     "🎧",
+     "오르간 반주 · 백그라운드 재생 · 잠금화면 컨트롤",
+     "상용 음원·녹음·샘플 없이 퍼블릭 도메인 악보 선율(1절)을 오르간 음색으로 자체 연주한 반주 음원을 담았습니다. 화면을 꺼도 미디어 재생 포그라운드 서비스로 계속 재생되고, 알림창·잠금화면 미디어 컨트롤(재생/일시정지 · 이전/다음 곡), 한 곡 반복, 다음 곡 자동 재생(전체 반복)을 지원합니다."
+    ],
+    [
+     "📜",
+     "우리말 자체 번역 · 영어 원문 가사",
+     "영어 가사는 퍼블릭 도메인으로 공시된 고전 찬송 원문(Open Hymnal Project)을, 우리말 가사는 원문을 직접 번역한 자체 번역을 사용했습니다. 가사 언어를 우리말/English로 바로 전환하고, 절별 칩(1~4절 · 후렴)으로 골라 보며, 글자 크기를 작게·보통·크게 3단계로 바꿉니다."
+    ],
+    [
+     "✍️",
+     "묵상 노트 · 🎵 도장 캘린더",
+     "찬송 상세에서 오늘의 묵상을 한 줄 적어 저장하면 묵상한 날마다 달력에 🎵 도장이 찍힙니다. 연속 묵상 일수, 이번 달 도장 수, 전체 노트 수, 최근 7일 점 표시, 노트 검색(본문 · 찬송 제목 · 날짜)을 지원하고, 묵상 노트는 최대 2,000건까지 기기에 보관합니다."
+    ],
+    [
+     "📖",
+     "작사 배경 이야기 · 성경 구절",
+     "각 찬송의 작사·작곡 연도와 널리 알려진 찬송사 일화를 바탕으로 쓴 배경 이야기와 곡의 내용에 맞춘 관련 성경 구절을 함께 봅니다. 「찬송가 안내」에서 수록 범위·저작권 상태·출처를 솔직하게 확인합니다."
+    ]
+   ],
+   "tips": [
+    "오늘의 찬송을 재생하고 가사와 작사 배경 이야기를 읽으며 천천히 들어 보세요.",
+    "들은 뒤에는 묵상 노트에 오늘의 생각을 남기고, 매일 찬송 알림을 켜 두면 하루 한 곡을 꾸준히 만날 수 있어요."
+   ],
+   "diffs": [
+    "작사가·작곡가 사후 70년이 지난 퍼블릭 도메인 클래식 찬송 46곡만 수록했어요.",
+    "오르간 반주 백그라운드 재생과 잠금화면 조작, 묵상 노트와 🎵 도장 캘린더, 작사 배경 이야기·성경 구절, 공유 카드 4테마를 갖췄어요.",
+    "회원가입·로그인 없이 묵상 노트·즐겨찾기·설정이 기기 안에만 저장돼요. 사진·미디어·저장소·카메라·마이크·위치·연락처 권한을 요청하지 않아요."
+   ],
+   "faqs": [
+    [
+     "하루찬송은 어떤 앱인가요?",
+     "저작권이 만료된 퍼블릭 도메인 클래식 찬송 46곡을 오르간 반주로 듣고, 우리말 자체 번역과 영어 원문 가사, 작사 배경 이야기와 성경 구절, 묵상 노트로 하루를 채우는 무료 찬송 묵상 앱입니다. 화면을 꺼도 재생되는 백그라운드 오르간 반주와 알림창·잠금화면 컨트롤, 미니 플레이어, 🎵 도장 캘린더, 감성 공유 카드 4테마, 매일 찬송 알림을 갖췄습니다. 회원가입이나 로그인 없이 바로 쓸 수 있고 모든 기록은 기기 안에만 저장됩니다."
+    ],
+    [
+     "어떤 찬송이 들어 있나요?",
+     "작사가·작곡가 사후 70년이 지나 저작권이 확실히 만료된 클래식 찬송 46곡입니다. Amazing Grace, Holy, Holy, Holy, Joyful, Joyful, We Adore Thee, A Mighty Fortress Is Our God, Blessed Assurance, It Is Well with My Soul, Silent Night, Christ the Lord Is Risen Today 등이 들어 있고, 주제 칩 9종(경배·감사·기도·위로·평안·아침·저녁·성탄·부활)으로 골라 들을 수 있습니다."
+    ],
+    [
+     "찬송 가사와 음원은 어디서 왔나요?",
+     "영어 가사는 퍼블릭 도메인으로 공시된 고전 찬송 원문(Open Hymnal Project 수록본)을 쓰고, 우리말 가사는 기존 한국어 찬송가 번역이나 현대 CCM 가사를 옮기지 않고 원문을 직접 번역한 자체 번역입니다. 반주 음원은 상용 음원·녹음·샘플 없이 퍼블릭 도메인 악보 선율(1절)을 오르간 음색으로 자체 연주했습니다. 저작권 상태와 출처, 제외한 곡은 앱 안 「찬송가 안내」에 적어 두었습니다."
+    ],
+    [
+     "오프라인에서도 들을 수 있나요?",
+     "네. 찬송 음원·가사·배경 이야기·성경 구절이 앱 안에 내장되어 인터넷에 연결되지 않아도 듣고 묵상할 수 있습니다. 인터넷은 광고 표시와 앱 업데이트 확인에만 사용합니다."
+    ],
+    [
+     "화면을 꺼도 재생되나요?",
+     "네. 미디어 재생 포그라운드 서비스로 재생을 유지해 화면을 꺼도 계속 들을 수 있고, 알림창·잠금화면의 미디어 컨트롤로 재생/일시정지와 이전/다음 곡을 조작합니다. 한 곡 반복, 다음 곡 자동 재생(전체 반복), 미니 플레이어를 지원합니다."
+    ]
+   ],
+   "seoTitle": "하루찬송 — 클래식 찬송 46곡 오르간 반주·우리말 가사·묵상 노트 | Studio Bomi",
+   "seoDesc": "퍼블릭 도메인 클래식 찬송 46곡을 오르간 반주로 듣고 우리말 자체 번역·영어 원문 가사, 작사 배경 이야기와 성경 구절, 묵상 노트와 🎵 도장 캘린더에 남기는 무료 찬송 묵상 앱. 4개국어, 기기에만 저장.",
+   "keywords": [
+    "하루찬송",
+    "찬송가",
+    "클래식 찬송",
+    "오르간 반주",
+    "찬송 묵상",
+    "오늘의 찬송",
+    "퍼블릭 도메인 찬송",
+    "찬송 가사",
+    "묵상 노트",
+    "묵상 달력",
+    "백그라운드 재생",
+    "찬송 알림",
+    "Amazing Grace",
+    "놀라운 은혜",
+    "고요한 밤",
+    "Daily Hymn",
+    "hymn",
+    "organ accompaniment",
+    "com.triplej.dailyhymn"
+   ],
+   "langsLabel": "한국어 · English · 日本語 · Español",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Hymn",
+   "altName": "하루찬송",
+   "sub": "Classic Hymns with Organ Accompaniment · Meditation Notes",
+   "tagline": "46 public-domain classic hymns with organ accompaniment, our own Korean translation beside the English original, and meditation notes for every day",
+   "short": "Listen to 46 public-domain classic hymns with organ accompaniment, read our own Korean translation beside the English original, and keep the background story, Bible verse and your meditation notes. 4 languages; records stay on your device.",
+   "lead": "Daily Hymn is a free hymn-devotion app: listen to 46 public-domain classic hymns with organ accompaniment, read our own Korean translation beside the English original, and keep the background story, a related Bible verse and your meditation notes in one place. Background playback with the screen off, notification and lock-screen media controls, a mini player, a 🎵 stamp calendar and 4 share card themes — no sign-up or login, and everything you write stays on your device.",
+   "chips": [
+    "46 classic hymns",
+    "Organ accompaniment · background play",
+    "Meditation notes · stamp calendar"
+   ],
+   "problem": "In a busy day it is hard to make time to slow down with a classic hymn. Daily Hymn brings one of 46 public-domain classic hymns with organ accompaniment each day and keeps the lyrics, background story, Bible verse, and meditation notes in one place so the daily devotion is easy to keep.",
+   "forWhom": [
+    "Anyone who wants to slow down with one classic hymn and organ accompaniment each day",
+    "Anyone who wants to keep listening with the screen off on the commute or before sleep",
+    "Anyone who wants to read each hymn's background story and Bible verse and keep meditation notes"
+   ],
+   "features": [
+    [
+     "🎵",
+     "Hymn of the Day · 46 classic hymns",
+     "A new hymn for every date, ready to play from the home card with verse 1 and a Bible verse. Only public-domain classics whose writers and composers died more than 70 years ago are included (Amazing Grace · Holy, Holy, Holy · Joyful, Joyful, We Adore Thee · A Mighty Fortress Is Our God · Blessed Assurance · It Is Well with My Soul · Silent Night · Christ the Lord Is Risen Today …)."
+    ],
+    [
+     "🎧",
+     "Organ accompaniment · background play · lock-screen controls",
+     "The organ-voiced accompaniment is played from the public-domain melody (verse 1) — no commercial audio, recordings, or samples. Playback continues with the screen off through a media-playback foreground service, with media controls on the notification shade and lock screen (play/pause · prev/next), repeat one, and auto-play next (repeat all)."
+    ],
+    [
+     "📜",
+     "Our own Korean translation · English original",
+     "English lyrics are the public-domain classic texts (Open Hymnal Project); Korean lyrics are our original translation made directly from the English. Switch the lyric language between Korean lyrics / English, pick a verse chip (verses 1–4 · refrain), and choose from three text sizes (Small · Medium · Large)."
+    ],
+    [
+     "✍️",
+     "Meditation notes · 🎵 stamp calendar",
+     "Write today's meditation from the hymn detail; every day you meditate gets a 🎵 stamp on the calendar. See your meditation streak, stamps this month, all notes, and the last 7 days, search notes (text · hymn title · date), and keep up to 2,000 notes on your device."
+    ],
+    [
+     "📖",
+     "Background story · Bible verse",
+     "Each hymn comes with a story written from the year of writing/composition and hymn history, plus a related Bible verse chosen for its content. \"About the hymns\" explains scope, rights, and sources."
+    ]
+   ],
+   "tips": [
+    "Play today's hymn and listen slowly while reading the lyrics and the background story.",
+    "Afterward, leave today's thoughts in the meditation notes and turn on the daily hymn reminder to meet one hymn a day."
+   ],
+   "diffs": [
+    "Only 46 public-domain classic hymns whose writers and composers died more than 70 years ago are included.",
+    "Organ accompaniment with background playback and lock-screen controls, meditation notes with a 🎵 stamp calendar, background stories and Bible verses, and 4 share card themes.",
+    "No sign-up or login; meditation notes, favorites, and settings stay on your device only. No photo, media, storage, camera, microphone, location or contacts permission is requested."
+   ],
+   "faqs": [
+    [
+     "What kind of app is Daily Hymn?",
+     "Daily Hymn is a free hymn-devotion app for listening to 46 public-domain classic hymns with organ accompaniment, reading our own Korean translation beside the English original, and keeping background stories, Bible verses and meditation notes in one place. It includes background playback with the screen off, notification and lock-screen controls, a mini player, a 🎵 stamp calendar, 4 share card themes and a daily hymn reminder. No sign-up or login, and every record stays on your device."
+    ],
+    [
+     "Which hymns are included?",
+     "46 classic hymns whose writers and composers died more than 70 years ago, so their copyright has clearly expired — Amazing Grace, Holy, Holy, Holy, Joyful, Joyful, We Adore Thee, A Mighty Fortress Is Our God, Blessed Assurance, It Is Well with My Soul, Silent Night, Christ the Lord Is Risen Today and more. Filter them with 9 topic chips (Worship · Thanks · Prayer · Comfort · Peace · Morning · Evening · Christmas · Easter)."
+    ],
+    [
+     "Where do the lyrics and audio come from?",
+     "English lyrics are the public-domain classic texts (Open Hymnal Project); Korean lyrics are our original translation made directly from the English, not copied from an existing Korean hymnal or modern CCM. The organ-voiced accompaniment is played from the public-domain melody (verse 1) — no commercial audio, recordings, or samples. Rights, sources and the hymns left out are listed in the app's About the hymns screen."
+    ],
+    [
+     "Does it work offline?",
+     "Yes. The hymn audio, lyrics, background stories and Bible verses are bundled in the app, so you can listen and meditate without an internet connection. The internet is used only for ads and the app update check."
+    ],
+    [
+     "Does playback continue with the screen off?",
+     "Yes. A media-playback foreground service keeps the hymn playing with the screen off, and the notification shade and lock screen carry media controls for play/pause and prev/next. Repeat one, auto-play next (repeat all) and a mini player are included."
+    ]
+   ],
+   "seoTitle": "Daily Hymn — 46 Classic Hymns with Organ Accompaniment & Meditation Notes | Studio Bomi",
+   "seoDesc": "Listen to 46 public-domain classic hymns with organ accompaniment, our own Korean translation beside the English original, background stories and Bible verses, meditation notes and a 🎵 stamp calendar. Free, 4 languages, records stay on your device.",
+   "keywords": [
+    "Daily Hymn",
+    "hymn",
+    "hymnal",
+    "classic hymns",
+    "organ accompaniment",
+    "public domain hymns",
+    "hymn lyrics",
+    "hymn meditation",
+    "Hymn of the Day",
+    "meditation notes",
+    "stamp calendar",
+    "background audio",
+    "lock screen controls",
+    "share card",
+    "daily reminder",
+    "Amazing Grace",
+    "Holy, Holy, Holy",
+    "Silent Night",
+    "It Is Well with My Soul",
+    "4 languages",
+    "com.triplej.dailyhymn"
+   ],
+   "langsLabel": "Korean · English · Japanese · Spanish",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハル讃美",
+   "altName": "Daily Hymn",
+   "sub": "オルガン伴奏のクラシック讃美歌・黙想ノート",
+   "tagline": "パブリックドメインのクラシック讃美歌46曲をオルガン伴奏で、韓国語訳と原文歌詞、黙想ノートに残す毎日の讃美",
+   "short": "著作権が切れたクラシック讃美歌46曲をオルガン伴奏で聴き、独自の韓国語訳と英語原文歌詞、作詞の背景話・聖書のみことば、黙想ノートを残します。4言語対応、記録は端末内にのみ保存されます。",
+   "lead": "ハル讃美は、著作権が切れたパブリックドメインのクラシック讃美歌46曲をオルガン伴奏で聴き、独自の韓国語訳と英語原文歌詞、作詞の背景話と聖書のみことば、黙想ノートで一日を満たす無料の讃美歌黙想アプリです。画面を消しても続くバックグラウンド再生と通知・ロック画面のメディア操作、ミニプレーヤー、🎵スタンプカレンダーと感性共有カード4テーマまで。会員登録もログインもなく、すべての記録はこの端末内にのみ保存されます。",
+   "chips": [
+    "クラシック讃美歌46曲",
+    "オルガン伴奏・バックグラウンド再生",
+    "黙想ノート・スタンプカレンダー"
+   ],
+   "problem": "忙しい毎日に、心を静めてくれるクラシック讃美歌をゆっくり味わう時間をつくるのは簡単ではありません。ハル讃美は、パブリックドメインの讃美歌46曲をオルガン伴奏で毎日1曲ずつ届け、歌詞・背景話・聖書のみことば・黙想ノートをひとつの場所にまとめて、毎日の黙想を続けやすくします。",
+   "forWhom": [
+    "毎日1曲のクラシック讃美歌をオルガン伴奏で聴いて心を整えたい方",
+    "通勤・通学や寝る前、画面を消したまま讃美歌を聴きたい方",
+    "讃美歌の背景話と聖書のみことばを読み、黙想ノートを残したい方"
+   ],
+   "features": [
+    [
+     "🎵",
+     "今日の讃美歌・クラシック讃美歌46曲",
+     "日付ごとに新しい讃美歌が決まり、ホームのカードから1番の歌詞と聖書のみことばと一緒にすぐ再生できます。作詞家・作曲家の没後70年を過ぎたパブリックドメインのクラシックのみを収録しています（Amazing Grace・Holy, Holy, Holy・Joyful, Joyful, We Adore Thee・A Mighty Fortress Is Our God・Blessed Assurance・It Is Well with My Soul・Silent Night など）。"
+    ],
+    [
+     "🎧",
+     "オルガン伴奏・バックグラウンド再生・ロック画面操作",
+     "オルガンの音色の伴奏はパブリックドメインの旋律（1番）から再生します。商用音源・録音・サンプルは使いません。画面を消してもメディア再生のフォアグラウンドサービスで再生が続き、通知シェードとロック画面にメディア操作（再生/一時停止・前/次）、リピート1曲、自動次曲（全曲リピート）があります。"
+    ],
+    [
+     "📜",
+     "独自の韓国語訳・英語原文",
+     "英語歌詞はパブリックドメインのクラシック原文（Open Hymnal Project）、韓国語歌詞は英語から直接作った独自翻訳です。歌詞の言語を韓国語訳/Englishで切り替え、節チップ（1〜4番・リフレーン）を選び、文字サイズ3種（小・中・大）から選べます。"
+    ],
+    [
+     "✍️",
+     "黙想ノート・🎵スタンプカレンダー",
+     "讃美歌の詳細画面から今日の黙想を書き、黙想した日ごとにカレンダーへ🎵スタンプが付きます。連続黙想日数・今月のスタンプ・すべてのノート・直近7日を確認でき、ノートを検索（本文・讃美歌名・日付）して最大2,000件を端末に保存します。"
+    ],
+    [
+     "📖",
+     "背景話・聖書のみことば",
+     "讃美歌ごとに作詞・作曲の年と讃美歌史から書いた背景話と、内容に合わせて選んだ関連の聖書のみことばが付いています。讃美歌についてでは収録範囲・権利・出典を説明しています。"
+    ]
+   ],
+   "tips": [
+    "今日の讃美歌を再生し、歌詞と背景話を読みながらゆっくり聴いてみましょう。",
+    "聴き終わったら黙想ノートに今日の思いを書き、毎日の讃美歌リマインダーをオンにして続けてみましょう。"
+   ],
+   "diffs": [
+    "作詞家・作曲家の没後70年を過ぎたパブリックドメインのクラシック讃美歌46曲だけを収録しています。",
+    "オルガン伴奏のバックグラウンド再生とロック画面操作、黙想ノートと🎵スタンプカレンダー、背景話・聖書のみことば、共有カード4テーマを備えています。",
+    "会員登録・ログインなしで、黙想ノート・お気に入り・設定は端末内にのみ保存されます。写真・メディア・ストレージ・カメラ・マイク・位置・連絡先の権限は求めません。"
+   ],
+   "faqs": [
+    [
+     "ハル讃美はどんなアプリですか？",
+     "パブリックドメインのクラシック讃美歌46曲をオルガン伴奏で聴き、独自の韓国語訳と英語原文、作詞の背景話・聖書のみことば・黙想ノートをひとつの場所に残す無料の讃美歌黙想アプリです。画面を消しても続くバックグラウンド再生、通知・ロック画面の操作、ミニプレーヤー、🎵スタンプカレンダー、共有カード4テーマ、毎日の讃美歌リマインダーを備えています。"
+    ],
+    [
+     "どんな讃美歌が収録されていますか？",
+     "作詞家・作曲家の没後70年を過ぎ、著作権が確実に切れたクラシック讃美歌46曲です。Amazing Grace、Holy, Holy, Holy、Joyful, Joyful, We Adore Thee、A Mighty Fortress Is Our God、Blessed Assurance、It Is Well with My Soul、Silent Night、Christ the Lord Is Risen Today などを、9つのテーマチップ（礼拝・感謝・祈り・慰め・平和・朝・夕べ・クリスマス・イースター）で絞り込めます。"
+    ],
+    [
+     "歌詞と音源はどこから来ていますか？",
+     "英語歌詞はパブリックドメインのクラシック原文（Open Hymnal Project）、韓国語歌詞は英語から直接作った独自翻訳で、既存の韓国語讃美歌集や現代のCCMからの転載ではありません。オルガン音色の伴奏はパブリックドメインの旋律（1番）から再生し、商用音源・録音・サンプルは使いません。権利・出典・除外した讃美歌はアプリ内の讃美歌についてに記載しています。"
+    ],
+    [
+     "オフラインで使えますか？",
+     "はい。讃美歌の音源・歌詞・背景話・聖書のみことばはアプリ内に収録されているので、インターネットに接続しなくても聴いて黙想できます。インターネットは広告とアップデート確認にのみ使います。"
+    ],
+    [
+     "画面を消しても再生は続きますか？",
+     "はい。メディア再生のフォアグラウンドサービスで画面を消しても再生が続き、通知シェードとロック画面に再生/一時停止・前/次の操作があります。リピート1曲、自動次曲（全曲リピート）、ミニプレーヤーも備えています。"
+    ]
+   ],
+   "seoTitle": "ハル讃美 — クラシック讃美歌46曲のオルガン伴奏・歌詞・黙想ノート | Studio Bomi",
+   "seoDesc": "パブリックドメインのクラシック讃美歌46曲をオルガン伴奏で聴き、独自の韓国語訳・英語原文歌詞、作詞の背景話と聖書のみことば、黙想ノートと🎵スタンプカレンダーに残す無料の讃美歌黙想アプリ。4言語、端末内にのみ保存。",
+   "keywords": [
+    "ハル讃美",
+    "讃美歌",
+    "クラシック讃美歌",
+    "オルガン伴奏",
+    "讃美歌 黙想",
+    "今日の讃美歌",
+    "パブリックドメイン 讃美歌",
+    "讃美歌 歌詞",
+    "黙想ノート",
+    "黙想カレンダー",
+    "バックグラウンド再生",
+    "讃美歌 リマインダー",
+    "Amazing Grace",
+    "きよしこの夜",
+    "Daily Hymn",
+    "hymn",
+    "organ accompaniment",
+    "com.triplej.dailyhymn"
+   ],
+   "langsLabel": "韓国語 · English · 日本語 · Español",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Himno Diario",
+   "altName": "Daily Hymn",
+   "sub": "Himnos clásicos con órgano · Notas de meditación",
+   "tagline": "46 himnos clásicos de dominio público con acompañamiento de órgano, traducción propia al coreano junto al original en inglés y notas de meditación cada día",
+   "short": "Escucha 46 himnos clásicos de dominio público con acompañamiento de órgano, lee nuestra traducción al coreano junto al original en inglés y guarda la historia, el versículo bíblico y tus notas de meditación. 4 idiomas; los registros quedan en tu dispositivo.",
+   "lead": "Himno Diario es una app gratis de devoción con himnos: escucha 46 himnos clásicos de dominio público con acompañamiento de órgano, lee nuestra traducción al coreano junto al original en inglés y guarda en un solo lugar la historia de fondo, un versículo bíblico y tus notas de meditación. Reproducción en segundo plano con la pantalla apagada, controles en la notificación y pantalla de bloqueo, mini reproductor, calendario de sellos 🎵 y 4 temas de tarjeta para compartir — sin registro ni inicio de sesión, y todo lo que escribes queda en tu dispositivo.",
+   "chips": [
+    "46 himnos clásicos",
+    "Órgano · reproducción en segundo plano",
+    "Notas de meditación · calendario de sellos"
+   ],
+   "problem": "En el día a día cuesta hacer tiempo para detenerse con un himno clásico que calme el corazón. Himno Diario trae cada día uno de 46 himnos de dominio público con órgano y reúne letra, historia de fondo, versículo bíblico y notas de meditación en un solo lugar para que la meditación diaria sea fácil de mantener.",
+   "forWhom": [
+    "Quien quiere empezar el día con un himno clásico y acompañamiento de órgano",
+    "Quien quiere seguir escuchando con la pantalla apagada en el trayecto o antes de dormir",
+    "Quien quiere leer la historia de cada himno y su versículo bíblico y guardar notas de meditación"
+   ],
+   "features": [
+    [
+     "🎵",
+     "Himno del día · 46 himnos clásicos",
+     "Cada fecha tiene un himno nuevo, listo para reproducir desde la tarjeta de Inicio con la estrofa 1 y un versículo bíblico. Solo se incluyen clásicos de dominio público cuyos autores y compositores fallecieron hace más de 70 años (Amazing Grace · Holy, Holy, Holy · Joyful, Joyful, We Adore Thee · A Mighty Fortress Is Our God · Blessed Assurance · It Is Well with My Soul · Silent Night · Christ the Lord Is Risen Today…)."
+    ],
+    [
+     "🎧",
+     "Acompañamiento de órgano · segundo plano · controles en bloqueo",
+     "El acompañamiento con timbre de órgano se reproduce a partir de la melodía de dominio público (estrofa 1): sin audios, grabaciones ni muestras comerciales. La reproducción sigue con la pantalla apagada mediante un servicio en primer plano de reproducción multimedia, con controles en la barra de notificaciones y en la pantalla de bloqueo (reproducir/pausar · anterior/siguiente), repetir una y reproducir la siguiente automáticamente (repetir todo)."
+    ],
+    [
+     "📜",
+     "Traducción propia al coreano · original en inglés",
+     "La letra en inglés es el texto clásico de dominio público (Open Hymnal Project); la letra en coreano es nuestra traducción original hecha directamente del inglés. Cambia el idioma de la letra entre coreano e inglés, elige la estrofa (1–4 · estribillo) y uno de los tres tamaños de texto (pequeño · mediano · grande)."
+    ],
+    [
+     "✍️",
+     "Notas de meditación · calendario de sellos 🎵",
+     "Escribe la meditación de hoy desde el detalle del himno; cada día que medites gana un sello 🎵 en el calendario. Consulta tu racha de meditación, los sellos del mes, todas las notas y los últimos 7 días, busca notas (texto · título del himno · fecha) y guarda hasta 2.000 notas en tu dispositivo."
+    ],
+    [
+     "📖",
+     "Historia de fondo · versículo bíblico",
+     "Cada himno trae una historia escrita a partir del año de creación y la historia del himnario, más un versículo bíblico relacionado elegido por su contenido. «Acerca de los himnos» explica el alcance, los derechos y las fuentes."
+    ]
+   ],
+   "tips": [
+    "Reproduce el himno de hoy y escúchalo con calma leyendo la letra y la historia de fondo.",
+    "Al terminar, escribe lo que sentiste en las notas de meditación y activa el recordatorio diario del himno para seguir."
+   ],
+   "diffs": [
+    "Solo se incluyen 46 himnos clásicos de dominio público cuyos autores y compositores fallecieron hace más de 70 años.",
+    "Órgano con reproducción en segundo plano y controles en la pantalla de bloqueo, notas de meditación con calendario de sellos 🎵, historia y versículo bíblico, y 4 temas de tarjeta.",
+    "Sin registro ni inicio de sesión; notas, favoritos y ajustes se guardan solo en tu dispositivo. No pide permisos de fotos, multimedia, almacenamiento, cámara, micrófono, ubicación ni contactos."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipo de app es Himno Diario?",
+     "Es una app gratis de devoción con himnos: escucha 46 himnos clásicos de dominio público con órgano, lee nuestra traducción al coreano junto al original en inglés y guarda historias, versículos y notas de meditación en un solo lugar. Incluye reproducción en segundo plano con la pantalla apagada, controles en notificación y bloqueo, mini reproductor, calendario de sellos 🎵, 4 temas de tarjeta y recordatorio diario. Sin registro ni inicio de sesión, y cada registro queda en tu dispositivo."
+    ],
+    [
+     "¿Qué himnos incluye?",
+     "46 himnos clásicos cuyos autores y compositores fallecieron hace más de 70 años, con derechos claramente vencidos: Amazing Grace, Holy, Holy, Holy, Joyful, Joyful, We Adore Thee, A Mighty Fortress Is Our God, Blessed Assurance, It Is Well with My Soul, Silent Night, Christ the Lord Is Risen Today y más. Fíltralos con 9 chips temáticos (Adoración · Acción de gracias · Oración · Consuelo · Paz · Mañana · Noche · Navidad · Pascua)."
+    ],
+    [
+     "¿De dónde vienen la letra y el audio?",
+     "La letra en inglés es el texto clásico de dominio público (Open Hymnal Project); la letra en coreano es nuestra traducción original hecha directamente del inglés, no copiada de un himnario coreano existente ni de CCM moderno. El acompañamiento con timbre de órgano se reproduce de la melodía de dominio público (estrofa 1), sin audios, grabaciones ni muestras comerciales. Los derechos, fuentes y himnos excluidos están en la pantalla «Acerca de los himnos» de la app."
+    ],
+    [
+     "¿Funciona sin conexión?",
+     "Sí. El audio, la letra, las historias y los versículos de los himnos están incluidos en la app, así que puedes escuchar y meditar sin conexión a internet. La conexión se usa solo para anuncios y para comprobar actualizaciones."
+    ],
+    [
+     "¿La reproducción sigue con la pantalla apagada?",
+     "Sí. Un servicio en primer plano de reproducción multimedia mantiene el himno sonando con la pantalla apagada, y la barra de notificaciones y la pantalla de bloqueo ofrecen controles de reproducir/pausar y anterior/siguiente. También incluye repetir una, reproducir la siguiente (repetir todo) y un mini reproductor."
+    ]
+   ],
+   "seoTitle": "Himno Diario — 46 himnos clásicos con órgano y notas de meditación | Studio Bomi",
+   "seoDesc": "Escucha 46 himnos clásicos de dominio público con órgano, traducción propia al coreano junto al original en inglés, historias y versículos bíblicos, notas de meditación y calendario de sellos 🎵. Gratis, 4 idiomas, los registros quedan en tu dispositivo.",
+   "keywords": [
+    "Himno Diario",
+    "himnos",
+    "himnario",
+    "himnos clásicos",
+    "acompañamiento de órgano",
+    "himnos de dominio público",
+    "letra de himnos",
+    "meditación con himnos",
+    "himno del día",
+    "notas de meditación",
+    "calendario de sellos",
+    "audio en segundo plano",
+    "controles en pantalla de bloqueo",
+    "tarjeta para compartir",
+    "Amazing Grace",
+    "Noche de paz",
+    "Daily Hymn",
+    "hymn",
+    "organ accompaniment",
+    "com.triplej.dailyhymn"
+   ],
+   "langsLabel": "Coreano · English · 日本語 · Español",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

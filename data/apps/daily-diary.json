@@ -1,0 +1,455 @@
+{
+ "id": "daily-diary",
+ "slug": "daily-diary",
+ "package": "com.triplej.dailydiary",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailydiary",
+ "status": "review",
+ "isPublished": false,
+ "minAge": 13,
+ "schemaCategory": "LifestyleApplication",
+ "colors": [
+  "#C76D5C",
+  "#6C9A8B"
+ ],
+ "icon": "assets/apps/daily-diary-icon.png",
+ "og": "assets/og/daily-diary-{loc}.png",
+ "privacy": "daily-diary-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-diary/{loc}/01.webp",
+  "assets/shots/daily-diary/{loc}/02.webp",
+  "assets/shots/daily-diary/{loc}/03.webp",
+  "assets/shots/daily-diary/{loc}/04.webp"
+ ],
+ "categories": [
+  "daily"
+ ],
+ "popular": false,
+ "recommended": false,
+ "featured": false,
+ "related": [
+  "daily-note",
+  "daily-greetings",
+  "daily-quest",
+  "daily-tarot"
+ ],
+ "releaseDate": "2026-12-23",
+ "version": "1.0.0",
+ "updatedAt": "2026-12-23",
+ "order": [
+  0,
+  1,
+  2,
+  4,
+  5
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루일기",
+   "altName": "Daily Diary",
+   "sub": "감정 스티커 다이어리 · 꾸미기 · PIN 잠금",
+   "tagline": "감정 스티커 8종과 데코 스티커 16종으로 꾸미는 포근한 감정 일기장",
+   "short": "감정 스티커 8종 · 데코 스티커 16종으로 꾸미는 일기장. 감정 달력, 통계, 테마 5종·속지 3종·글꼴 4종, 4자리 PIN 잠금과 매일 일기 알림까지 기기 안에만 저장됩니다.",
+   "lead": "하루일기는 그날의 마음을 감정 스티커 8종과 날씨 5종으로 기록하고, 데코 스티커 16종으로 종이를 꾸미는 다이어리입니다. 감정 달력으로 한 달의 마음을 한눈에 보고, 통계에서 연속 기록과 감정 분포를 확인하세요. 테마 5종·종이 속지 3종·글꼴 4종으로 일기장 전체를 취향대로 바꾸고, 4자리 PIN 잠금과 매일 일기 알림으로 꾸준히 쓸 수 있습니다. 회원가입도 로그인도 없이 무료이며, 쓴 일기는 기기 안에만 저장됩니다.",
+   "chips": [
+    "감정 스티커 8종",
+    "데코 스티커 16종",
+    "4자리 PIN 잠금"
+   ],
+   "problem": "그날의 기분을 말로만 남기기는 어렵고, 일기를 매일 이어 가기도 쉽지 않습니다. 하루일기는 감정 스티커 8종과 날씨 5종으로 기분을 가볍게 기록하고, 데코 스티커로 꾸밀 수 있는 종이면, 감정 달력과 통계, 4자리 PIN 잠금으로 이어 가기 쉽고 안심되는 일기 습관을 만들어 줍니다.",
+   "forWhom": [
+    "매일의 기분을 귀여운 스티커로 포근하게 기록하고 싶은 분",
+    "다꾸처럼 일기장을 꾸미고 테마·속지·글꼴을 바꿔 보는 재미를 원하는 분",
+    "일기를 다른 사람에게 보이지 않고 기기 안에 안전하게 보관하고 싶은 분"
+   ],
+   "features": [
+    [
+     "😊",
+     "감정 스티커 8종 · 날씨 5종",
+     "행복해 · 설레 · 평온해 · 피곤해 · 속상해 · 화나 · 감사해 · 특별한 날까지 감정 스티커 8종과 맑음·흐림·비·눈·바람 날씨 5종으로 그날의 마음을 기록합니다. 제목(최대 60자)·본문(최대 8,000자)·태그(최대 6개)를 함께 남기고, 날짜를 옮겨 지난 날의 일기도 새로 씁니다."
+    ],
+    [
+     "🎀",
+     "데코 스티커 16종 꾸미기",
+     "하트, 반짝 별, 데이지, 리본, 라떼, 고양이 발바닥, 몽글 구름, 음표, 미니 케이크, 무지개, 우표, 나비, 일기책, 네잎클로버, 초승달, 사탕 16종을 종이 위에 최대 8개까지 붙입니다. 끌어서 옮기고 회전(±15°)·크기(60~180%)를 조절하며, 길게 누르거나 × 배지로 삭제합니다."
+    ],
+    [
+     "🗓️",
+     "감정 달력 · 일기장 타임라인",
+     "월간 달력에서 일기를 쓴 날마다 그날의 감정 스티커가 콕 찍혀 한 달의 마음을 한눈에 봅니다. 날짜를 누르면 그날의 일기를 열거나 바로 새로 쓰고, 일기장 타임라인에서는 제목·본문·태그 검색과 감정 필터 8종으로 지난 일기를 찾습니다."
+    ],
+    [
+     "🎨",
+     "테마 5종 · 속지 3종 · 글꼴 4종",
+     "크림 피치·민트 소다·라벤더 밀크·버터 레몬·벚꽃 핑크 5종 색상 테마와 무지·줄노트·모눈 3종 종이 속지, 기본 고딕·고운 돋움·고운 바탕·손글씨 4종 글꼴을 앱 전체에 바로 반영합니다."
+    ],
+    [
+     "🔒",
+     "4자리 PIN 잠금",
+     "앱을 열 때와 백그라운드에서 돌아올 때 4자리 PIN으로 잠급니다. PIN은 평문으로 저장하지 않고 소금값(salt)과 salted hash로만 기기에 저장하며, 더 보기에서 켜기·변경·끄기를 할 수 있습니다."
+    ]
+   ],
+   "tips": [
+    "오늘의 감정 스티커와 날씨를 고르고 제목·본문을 쓴 뒤, 데코 스티커로 페이지를 꾸며 보세요.",
+    "테마·속지·글꼴을 취향대로 바꾸고, 4자리 PIN 잠금과 매일 일기 알림을 켜 두면 꾸준히 쓰기 좋아요."
+   ],
+   "diffs": [
+    "감정 스티커 8종·날씨 5종·데코 스티커 16종을 앱 안에 담아 사진 권한 없이 꾸밀 수 있어요.",
+    "감정 달력, 통계, 테마 5종·속지 3종·글꼴 4종, 4자리 PIN 잠금, 매일 일기 알림을 갖췄어요.",
+    "회원가입·로그인 없이 일기·PIN 해시·설정이 기기 안에만 저장되고 서버로 전송되지 않아요."
+   ],
+   "faqs": [
+    [
+     "하루일기는 어떤 앱인가요?",
+     "그날의 마음을 감정 스티커 8종과 날씨 5종으로 기록하고, 데코 스티커 16종으로 종이를 꾸미는 다이어리입니다. 감정 달력·통계·테마 5종·4자리 PIN 잠금을 갖췄으며, 무료이고 회원가입이나 로그인 없이 바로 쓸 수 있습니다."
+    ],
+    [
+     "감정 스티커와 데코 스티커는 몇 종인가요?",
+     "감정 스티커는 행복해·설레·평온해·피곤해·속상해·화나·감사해·특별한 날 8종, 날씨는 맑음·흐림·비·눈·바람 5종입니다. 꾸미기 데코 스티커는 하트·반짝 별·데이지·리본·라떼·고양이 발바닥·몽글 구름·음표·미니 케이크·무지개·우표·나비·일기책·네잎클로버·초승달·사탕 16종이며, 종이 위에 최대 8개까지 붙여 끌어서 옮기고 회전·크기를 조절할 수 있습니다."
+    ],
+    [
+     "테마와 종이 속지, 글꼴은 어떻게 바꾸나요?",
+     "색상 테마는 크림 피치·민트 소다·라벤더 밀크·버터 레몬·벚꽃 핑크 5종, 종이 속지는 무지·줄노트·모눈 3종, 글꼴은 기본 고딕·고운 돋움·고운 바탕·손글씨 4종입니다. 일기장·작성 화면의 팔레트 버튼이나 더 보기에서 고르면 앱 전체에 바로 반영됩니다."
+    ],
+    [
+     "일기 내용은 어디에 저장되고, 다른 사람이 볼 수 있나요?",
+     "일기는 기기 안(AsyncStorage)에만 저장되며 개발자나 외부 서버로 전송되지 않습니다. 4자리 PIN 잠금을 켜면 앱을 열 때와 백그라운드에서 돌아올 때 PIN을 입력해야 하며, PIN은 평문이 아닌 소금값(salt)과 salted hash로만 저장됩니다."
+    ],
+    [
+     "매일 일기 알림은 어떻게 받나요?",
+     "더 보기에서 매일 일기 알림을 켜고 8·10·12·15·18·20·21·22시 중 원하는 시각을 고르면 그 시각에 로컬 알림으로 알려 줍니다. 알림 권한과 Android의 '알람 및 리마인더' 설정은 알림을 켤 때 안내합니다."
+    ]
+   ],
+   "seoTitle": "하루일기 — 감정 스티커 8종·데코 스티커 16종 감정 일기장 | Studio Bomi",
+   "seoDesc": "감정 스티커 8종과 데코 스티커 16종으로 꾸미는 무료 일기장. 감정 달력·통계·테마 5종·속지 3종·글꼴 4종, 4자리 PIN 잠금과 매일 일기 알림. 일기는 기기 안에만 저장.",
+   "keywords": [
+    "하루일기",
+    "일기",
+    "일기장",
+    "다이어리",
+    "감정일기",
+    "기분일기",
+    "무드트래커",
+    "감정 스티커",
+    "데코 스티커",
+    "다꾸",
+    "꾸미기",
+    "달력",
+    "통계",
+    "PIN 잠금",
+    "일기 알림",
+    "오프라인",
+    "Daily Diary",
+    "mood journal",
+    "diary app",
+    "com.triplej.dailydiary"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Diary",
+   "altName": "하루일기",
+   "sub": "Mood Sticker Diary · Decorating · PIN Lock",
+   "tagline": "A cozy mood diary with 8 mood stickers and 16 deco stickers",
+   "short": "Cute diary with 8 mood stickers and 16 deco stickers. Mood calendar, stats, 5 themes, 3 paper styles, 4 fonts, a 4-digit PIN lock and a daily diary reminder — all stored on your device.",
+   "lead": "Daily Diary is a cozy diary app for recording the day's feelings with 8 mood stickers and 5 weathers, and decorating the page with 16 deco stickers. See a month of moods at a glance in the mood calendar, check your streak and mood distribution in stats, and make the diary yours with 5 color themes, 3 paper styles and 4 fonts. A 4-digit PIN lock and a daily diary reminder help you keep writing. Free, with no sign-up or login — everything you write stays only on your device.",
+   "chips": [
+    "8 mood stickers",
+    "16 deco stickers",
+    "4-digit PIN lock"
+   ],
+   "problem": "It is hard to capture how a day felt with words alone, and keeping a diary every day is harder still. Daily Diary makes the habit light and private: record your mood with 8 mood stickers and 5 weathers, decorate the page with deco stickers, see your month in the mood calendar, and lock it all with a 4-digit PIN.",
+   "forWhom": [
+    "Anyone who wants to record each day's mood with cute stickers",
+    "Anyone who enjoys decorating a diary with themes, paper styles and fonts",
+    "Anyone who wants to keep a diary private and stored only on their own device"
+   ],
+   "features": [
+    [
+     "😊",
+     "8 mood stickers · 5 weathers",
+     "Record the day with 8 mood stickers — Happy, Excited, Calm, Tired, Sad, Angry, Thankful and Special — plus 5 weathers: Sunny, Cloudy, Rain, Snow and Wind. Add an optional title (up to 60 characters), text (up to 8,000) and tags (up to 6), and move ◀ ▶ to write for a past day too."
+    ],
+    [
+     "🎀",
+     "Decorate with 16 deco stickers",
+     "Place up to 8 of 16 deco stickers — heart, sparkle star, daisy, ribbon, latte, cat paw, cloud, music note, mini cake, rainbow, stamp, butterfly, diary book, clover, crescent moon and candy — on the page. Drag to move, rotate (±15°) and resize (60–180%), or long-press or tap the × badge to remove."
+    ],
+    [
+     "🗓️",
+     "Mood calendar · diary timeline",
+     "In the monthly calendar, each day with a diary shows that day's mood sticker so you can see a month of feelings at a glance. Tap a date to open its diary or write a new one, and use the timeline's search (title, text, tags) and 8 mood filters to find past entries."
+    ],
+    [
+     "🎨",
+     "5 themes · 3 paper styles · 4 fonts",
+     "Switch the whole app between 5 color themes (Cream Peach, Mint Soda, Lavender Milk, Butter Lemon, Cherry Blossom), 3 paper styles (Plain, Lined, Grid) and 4 fonts (Default Sans, Gowun Dodum, Gowun Batang, Handwriting) — changes apply right away."
+    ],
+    [
+     "🔒",
+     "4-digit PIN lock",
+     "Lock the app with a 4-digit PIN when opening it and when returning from the background. The PIN is never stored in plain text — only a salt and a salted hash stay on your device — and you can turn it on, change it or turn it off in More."
+    ]
+   ],
+   "tips": [
+    "Pick today's mood sticker and weather, write a title and text, then decorate the page with deco stickers.",
+    "Change the theme, paper style, and font to your taste, and turn on the 4-digit PIN lock and daily diary reminder to keep writing."
+   ],
+   "diffs": [
+    "8 mood stickers, 5 weathers, and 16 deco stickers are built into the app, so you can decorate without photo permission.",
+    "Mood calendar, stats, 5 themes, 3 paper styles, 4 fonts, a 4-digit PIN lock, and a daily diary reminder.",
+    "No sign-up or login; diaries, the PIN hash, and settings stay on your device and are never sent to a server."
+   ],
+   "faqs": [
+    [
+     "What kind of app is Daily Diary?",
+     "It is a cozy diary app for recording the day's mood with 8 mood stickers and 5 weathers and decorating the page with 16 deco stickers. It includes a mood calendar, stats, 5 themes and a 4-digit PIN lock, and is free to use with no sign-up or login."
+    ],
+    [
+     "How many mood and deco stickers are there?",
+     "There are 8 mood stickers — Happy, Excited, Calm, Tired, Sad, Angry, Thankful and Special — and 5 weathers: Sunny, Cloudy, Rain, Snow and Wind. The 16 deco stickers are heart, sparkle star, daisy, ribbon, latte, cat paw, cloud, music note, mini cake, rainbow, stamp, butterfly, diary book, clover, crescent moon and candy; place up to 8 per page and drag, rotate or resize them."
+    ],
+    [
+     "How do I change the theme, paper style or font?",
+     "Pick from 5 color themes (Cream Peach, Mint Soda, Lavender Milk, Butter Lemon, Cherry Blossom), 3 paper styles (Plain, Lined, Grid) and 4 fonts (Default Sans, Gowun Dodum, Gowun Batang, Handwriting) using the palette button on the diary or writing screen, or in More. Changes appear across the app instantly."
+    ],
+    [
+     "Where are my diaries stored, and can other people see them?",
+     "Diaries are stored only on your device (AsyncStorage) and are never sent to the developer or any server. Turning on the 4-digit PIN lock asks for your PIN when the app opens and when it returns from the background; the PIN is never stored in plain text, only as a salt and salted hash."
+    ],
+    [
+     "How does the daily diary reminder work?",
+     "Turn on the daily diary reminder in More and choose 8, 10, 12, 15, 18, 20, 21 or 22 o'clock; a local notification arrives at that time every day. Notification permission and Android's Alarms & reminders setting are explained when you turn it on."
+    ]
+   ],
+   "seoTitle": "Daily Diary — 8 Mood Stickers & 16 Deco Stickers Diary | Studio Bomi",
+   "seoDesc": "A free diary with 8 mood stickers and 16 deco stickers. Mood calendar, stats, 5 themes, 3 paper styles, 4 fonts, a 4-digit PIN lock and daily diary reminder. Diaries stay on your device only.",
+   "keywords": [
+    "Daily Diary",
+    "diary",
+    "diary app",
+    "journal",
+    "mood journal",
+    "mood tracker",
+    "mood stickers",
+    "deco stickers",
+    "cute diary",
+    "decorate",
+    "calendar",
+    "stats",
+    "PIN lock",
+    "diary reminder",
+    "offline",
+    "com.triplej.dailydiary"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハル日記",
+   "altName": "Daily Diary",
+   "sub": "感情スタンプ日記・デコ・PINロック",
+   "tagline": "感情スタンプ8種とデコスタンプ16種で飾る、やわらかな感情日記帳",
+   "short": "感情スタンプ8種・デコスタンプ16種で飾る日記帳。感情カレンダー、統計、テーマ5種・用紙3種・フォント4種、4桁PINロックと毎日の日記リマインダーまで、端末内にのみ保存されます。",
+   "lead": "ハル日記は、その日の気持ちを感情スタンプ8種と天気5種で記録し、デコスタンプ16種で紙面を飾るダイアリーです。感情カレンダーで1か月の気持ちをひと目で確認し、統計で連続記録と感情の分布をチェック。テーマ5種・用紙3種・フォント4種で日記帳全体を好みに変えられ、4桁のPINロックと毎日の日記リマインダーで続けられます。会員登録もログインもなしで無料、書いた日記は端末内にのみ保存されます。",
+   "chips": [
+    "感情スタンプ8種",
+    "デコスタンプ16種",
+    "4桁PINロック"
+   ],
+   "problem": "その日の気分を言葉だけでは残しにくく、日記を毎日続けるのもなかなか難しいものです。ハル日記は、感情スタンプ8種と天気5種で気持ちを手軽に記録し、デコスタンプで飾れる紙面、感情カレンダーと統計、4桁PINロックで、続けやすく安心な日記習慣をつくります。",
+   "forWhom": [
+    "毎日の気分を可愛いスタンプでやわらかく記録したい方",
+    "デコ日記のように日記帳を飾り、テーマ・用紙・フォントを変える楽しみがほしい方",
+    "日記を人に見せず、端末内に安全にしまっておきたい方"
+   ],
+   "features": [
+    [
+     "😊",
+     "感情スタンプ8種・天気5種",
+     "8種の感情スタンプ（うれしい・わくわく・落ち着く・疲れた・悲しい・怒り・ありがたい・特別）と5種の天気（晴れ・くもり・雨・雪・風）で一日を記録。タイトル（最大60文字）、本文（最大8,000文字）、タグ（最大6個）も付けられ、◀ ▶で過去の日付にも書けます。"
+    ],
+    [
+     "🎀",
+     "デコスタンプ16種で飾る",
+     "ハート・きらきら星・ひなぎく・リボン・ラテ・肉球・雲・音符・ミニケーキ・虹・切手・ちょうちょ・日記帳・クローバー・三日月・キャンディの16種からページに最大8個を配置。ドラッグで移動、回転（±15°）、大きさ（60〜180%）を変えられ、長押しまたは×で削除できます。"
+    ],
+    [
+     "🗓️",
+     "感情カレンダー・日記タイムライン",
+     "月間カレンダーでは日記のある日にその日の感情スタンプが表示され、1か月の気持ちをひと目で見られます。日付をタップして日記を開いたり新しく書き、タイムラインの検索（タイトル・本文・タグ）と8種の感情フィルターで過去の記録を探せます。"
+    ],
+    [
+     "🎨",
+     "テーマ5種・用紙3種・フォント4種",
+     "アプリ全体を5種のカラーテーマ（クリームピーチ・ミントソーダ・ラベンダーミルク・バターレモン・チェリーブロッサム）、3種の用紙（無地・罫線・方眼）、4種のフォント（基本サンセリフ・Gowun Dodum・Gowun Batang・手書き）に切り替えられ、変更はすぐに反映されます。"
+    ],
+    [
+     "🔒",
+     "4桁PINロック",
+     "アプリを開くときとバックグラウンドから戻るときに4桁PINを求めます。PINは平文では保存せず、ソルトとソルト付きハッシュだけを端末に保存します。オン・変更・オフはその他から行えます。"
+    ]
+   ],
+   "tips": [
+    "今日の気分スタンプと天気を選び、タイトルと本文を書いて、デコスタンプでページを飾ってみましょう。",
+    "テーマ・用紙・フォントを好みに変え、4桁PINと毎日の日記リマインダーをオンにすると、続けやすく安心です。"
+   ],
+   "diffs": [
+    "感情スタンプ8種・天気5種・デコスタンプ16種をアプリ内に収録し、写真の許可なしで飾れます。",
+    "感情カレンダー、統計、テーマ5種・用紙3種・フォント4種、4桁PINロック、毎日の日記リマインダーを備えています。",
+    "会員登録・ログインなしで、日記・PINハッシュ・設定は端末内にのみ保存され、サーバーには送信されません。"
+   ],
+   "faqs": [
+    [
+     "ハル日記はどんなアプリですか？",
+     "8種の感情スタンプと5種の天気でその日の気分を記録し、16種のデコスタンプでページを飾る日記アプリです。感情カレンダー、統計、テーマ5種、4桁PINロックがあり、会員登録・ログインなしで無料で使えます。"
+    ],
+    [
+     "感情スタンプとデコスタンプは何種類ありますか？",
+     "感情スタンプは8種（うれしい・わくわく・落ち着く・疲れた・悲しい・怒り・ありがたい・特別）、天気は5種（晴れ・くもり・雨・雪・風）です。デコスタンプは16種で、1ページに最大8個を置き、ドラッグ・回転・大きさ変更ができます。"
+    ],
+    [
+     "テーマ・用紙・フォントはどう変えますか？",
+     "日記または作成画面のパレットボタン、またはその他から、5種のカラーテーマ、3種の用紙（無地・罫線・方眼）、4種のフォントを選べます。変更はアプリ全体にすぐ反映されます。"
+    ],
+    [
+     "日記はどこに保存され、他の人に見られますか？",
+     "日記は端末内（AsyncStorage）にのみ保存され、開発者やサーバーには送信されません。4桁PINロックをオンにすると、アプリを開くときとバックグラウンドから戻るときにPINを求めます。PINは平文では保存しません。"
+    ],
+    [
+     "写真は添付できますか？",
+     "ハル日記は写真の代わりにアプリ内の16種のデコスタンプでページを飾ります。写真・動画・ファイルは読み取らず、写真・メディア・ストレージの権限も使いません。"
+    ]
+   ],
+   "seoTitle": "ハル日記 — 感情スタンプ8種・デコスタンプ16種の感情日記帳 | Studio Bomi",
+   "seoDesc": "感情スタンプ8種とデコスタンプ16種で飾る無料の日記帳。感情カレンダー・統計・テーマ5種・用紙3種・フォント4種、4桁PINロックと毎日の日記リマインダー。日記は端末内にのみ保存。",
+   "keywords": [
+    "ハル日記",
+    "日記",
+    "日記帳",
+    "ダイアリー",
+    "感情日記",
+    "気分日記",
+    "ムードトラッカー",
+    "感情スタンプ",
+    "デコスタンプ",
+    "デコ日記",
+    "カレンダー",
+    "統計",
+    "PINロック",
+    "日記リマインダー",
+    "オフライン",
+    "Daily Diary",
+    "mood journal",
+    "com.triplej.dailydiary"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Diario de Emociones",
+   "altName": "Daily Diary",
+   "sub": "Diario con stickers de ánimo · Decoración · PIN",
+   "tagline": "Un diario acogedor con 8 stickers de ánimo y 16 stickers decorativos",
+   "short": "Diario adorable con 8 stickers de ánimo y 16 stickers decorativos. Calendario de ánimo, estadísticas, 5 temas, 3 estilos de papel, 4 fuentes, bloqueo con PIN de 4 dígitos y recordatorio diario, todo guardado en tu dispositivo.",
+   "lead": "Diario de Emociones es una app acogedora para anotar cómo te sientes cada día con 8 stickers de ánimo y 5 estados del tiempo, y decorar la página con 16 stickers decorativos. Mira un mes de ánimos en el calendario, revisa tu racha y la distribución de ánimo en estadísticas, y personaliza el diario con 5 temas de color, 3 estilos de papel y 4 fuentes. Un PIN de 4 dígitos y un recordatorio diario te ayudan a seguir escribiendo. Gratis, sin registro ni inicio de sesión: todo lo que escribes queda solo en tu dispositivo.",
+   "chips": [
+    "8 stickers de ánimo",
+    "16 stickers decorativos",
+    "Bloqueo con PIN de 4 dígitos"
+   ],
+   "problem": "Anotar solo con palabras cómo te sientes cada día cuesta, y mantener el hábito del diario también. Diario de Emociones permite registrar el ánimo con 8 stickers y 5 estados del tiempo, decorar la página con stickers, ver tu mes en el calendario de ánimo, revisar estadísticas y proteger todo con un PIN de 4 dígitos.",
+   "forWhom": [
+    "Quien quiere anotar su ánimo cada día con stickers adorables",
+    "Quien disfruta decorar el diario con temas, estilos de papel y fuentes",
+    "Quien quiere mantener su diario privado y guardado solo en su dispositivo"
+   ],
+   "features": [
+    [
+     "😊",
+     "8 stickers de ánimo · 5 estados del tiempo",
+     "Anota el día con 8 stickers de ánimo —Feliz, Emocionado, Tranquilo, Cansado, Triste, Enojado, Agradecido y Especial— y 5 estados del tiempo: Soleado, Nublado, Lluvia, Nieve y Viento. Añade título opcional (hasta 60 caracteres), texto (hasta 8.000) y etiquetas (hasta 6), y mueve ◀ ▶ para escribir también sobre días pasados."
+    ],
+    [
+     "🎀",
+     "Decora con 16 stickers decorativos",
+     "Coloca hasta 8 de los 16 stickers decorativos —corazón, estrella brillante, margarita, lazo, latte, huella de gato, nube, nota musical, pastelito, arcoíris, sello, mariposa, libro de diario, trébol, luna creciente y caramelo— en la página. Arrastra para mover, rota (±15°) y cambia el tamaño (60–180 %), o mantén pulsado o toca la × para quitar."
+    ],
+    [
+     "🗓️",
+     "Calendario de ánimo · línea de tiempo del diario",
+     "En el calendario mensual, cada día con diario muestra su sticker de ánimo para ver un mes de sentimientos de un vistazo. Toca una fecha para abrir su diario o escribir uno nuevo, y usa la búsqueda de la línea de tiempo (título, texto, etiquetas) y los 8 filtros de ánimo para encontrar entradas pasadas."
+    ],
+    [
+     "🎨",
+     "5 temas · 3 estilos de papel · 4 fuentes",
+     "Cambia toda la app entre 5 temas de color (Melocotón Crema, Soda Menta, Leche Lavanda, Limón Mantequilla, Flor de Cerezo), 3 estilos de papel (Liso, Rayado, Cuadrícula) y 4 fuentes (Sans por defecto, Gowun Dodum, Gowun Batang, Manuscrita): los cambios se aplican al instante."
+    ],
+    [
+     "🔒",
+     "Bloqueo con PIN de 4 dígitos",
+     "Bloquea la app con un PIN de 4 dígitos al abrirla y al volver desde segundo plano. El PIN nunca se guarda en texto plano: solo una sal y un hash con sal quedan en tu dispositivo, y puedes activarlo, cambiarlo o desactivarlo en Más."
+    ]
+   ],
+   "tips": [
+    "Elige el sticker de ánimo y el estado del tiempo de hoy, escribe título y texto, y decora la página con stickers decorativos.",
+    "Personaliza tema, papel y fuente, y activa el PIN de 4 dígitos y el recordatorio diario para escribir con constancia y tranquilidad."
+   ],
+   "diffs": [
+    "8 stickers de ánimo, 5 estados del tiempo y 16 stickers decorativos incluidos en la app, sin permiso de fotos.",
+    "Calendario de ánimo, estadísticas, 5 temas, 3 estilos de papel, 4 fuentes, PIN de 4 dígitos y recordatorio diario.",
+    "Sin registro ni inicio de sesión; diarios, hash del PIN y ajustes se guardan solo en tu dispositivo y nunca se envían a un servidor."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipo de app es Diario de Emociones?",
+     "Es una app acogedora para anotar el ánimo del día con 8 stickers de ánimo y 5 estados del tiempo y decorar la página con 16 stickers decorativos. Incluye calendario de ánimo, estadísticas, 5 temas y PIN de 4 dígitos, y es gratis sin registro ni inicio de sesión."
+    ],
+    [
+     "¿Cuántos stickers de ánimo y decorativos hay?",
+     "Hay 8 stickers de ánimo —Feliz, Emocionado, Tranquilo, Cansado, Triste, Enojado, Agradecido y Especial— y 5 estados del tiempo: Soleado, Nublado, Lluvia, Nieve y Viento. Los 16 decorativos son corazón, estrella brillante, margarita, lazo, latte, huella de gato, nube, nota musical, pastelito, arcoíris, sello, mariposa, libro de diario, trébol, luna creciente y caramelo; coloca hasta 8 por página y muévelos, rótalos o cámbiales el tamaño."
+    ],
+    [
+     "¿Cómo cambio el tema, el papel o la fuente?",
+     "Elige entre 5 temas de color, 3 estilos de papel (Liso, Rayado, Cuadrícula) y 4 fuentes (Sans por defecto, Gowun Dodum, Gowun Batang, Manuscrita) en el botón de paleta de la pantalla de diario o escritura, o en Más. Los cambios aparecen al instante."
+    ],
+    [
+     "¿Dónde se guardan mis diarios? ¿Pueden verlos otras personas?",
+     "Los diarios se guardan solo en tu dispositivo (AsyncStorage) y nunca se envían al desarrollador ni a ningún servidor. Al activar el PIN de 4 dígitos, se pide al abrir la app y al volver desde segundo plano; el PIN nunca se guarda en texto plano, solo como sal y hash con sal."
+    ],
+    [
+     "¿Puedo adjuntar fotos?",
+     "Diario de Emociones usa 16 stickers decorativos integrados en lugar de fotos. No lee fotos, vídeos ni archivos y no usa permisos de fotos, multimedia ni almacenamiento."
+    ]
+   ],
+   "seoTitle": "Diario de Emociones — diario con 8 stickers de ánimo y 16 decorativos | Studio Bomi",
+   "seoDesc": "Diario gratis con 8 stickers de ánimo y 16 stickers decorativos. Calendario de ánimo, estadísticas, 5 temas, 3 estilos de papel, 4 fuentes, bloqueo con PIN de 4 dígitos y recordatorio diario. Los diarios quedan solo en tu dispositivo.",
+   "keywords": [
+    "Diario de Emociones",
+    "diario",
+    "app de diario",
+    "diario personal",
+    "diario de ánimo",
+    "seguimiento de ánimo",
+    "stickers de ánimo",
+    "stickers decorativos",
+    "diario adorable",
+    "decorar",
+    "calendario",
+    "estadísticas",
+    "bloqueo PIN",
+    "recordatorio de diario",
+    "sin conexión",
+    "Daily Diary",
+    "mood journal",
+    "com.triplej.dailydiary"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

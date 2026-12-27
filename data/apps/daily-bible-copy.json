@@ -1,0 +1,453 @@
+{
+ "id": "daily-bible-copy",
+ "slug": "daily-bible-copy",
+ "package": "com.triplej.dailybiblecopy",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailybiblecopy",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "LifestyleApplication",
+ "colors": [
+  "#1E5B47",
+  "#8C4636"
+ ],
+ "icon": "assets/apps/daily-bible-copy-icon.png",
+ "og": "assets/og/daily-bible-copy-{loc}.png",
+ "privacy": "daily-bible-copy-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-bible-copy/{loc}/01.webp",
+  "assets/shots/daily-bible-copy/{loc}/02.webp",
+  "assets/shots/daily-bible-copy/{loc}/03.webp",
+  "assets/shots/daily-bible-copy/{loc}/04.webp"
+ ],
+ "categories": [
+  "faith"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "bible-companion",
+  "daily-prayer",
+  "daily-hymn",
+  "daily-sutra-copy"
+ ],
+ "releaseDate": "2026-12-26",
+ "version": "1.0.3",
+ "updatedAt": "2026-12-26",
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루성경필사",
+   "altName": "Daily Bible Copy",
+   "sub": "한 줄 타이핑·손글씨 성경 필사",
+   "tagline": "성경 66·73권을 한 줄씩 타이핑·손글씨로 필사하는 노트 — 도장 캘린더·공유 카드·4개국어 본문",
+   "short": "성경 구절을 한 줄씩 타이핑과 손글씨로 따라 쓰는 필사 노트. 스트릭·도장 캘린더·공유 카드 4종, 4개국어 본문. 기록은 기기 안에만 저장됩니다.",
+   "lead": "하루성경필사는 성경 구절을 타이핑과 손글씨로 따라 쓰며 마음을 가다듬는 무료 필사 노트입니다. 개신교 66권(1,189장·31,103절)과 천주교 73권(1,328장·35,420절)을 한국어·English·日本語·Español 4개국어 본문으로 수록했고, 오늘의 한 구절·시편 150편·잠언 31일·복음서 통독 코스로 매일 한 구절씩 필사합니다. 연속 필사 스트릭과 월별 도장 캘린더로 쌓아 가고, 필사한 말씀은 공유 카드로 나눠 보세요. 회원가입도 로그인도 없고, 모든 필사 기록은 기기 안에만 저장됩니다.",
+   "chips": [
+    "66·73권 4개국어",
+    "한 줄 타이핑·손글씨",
+    "도장 캘린더·공유 카드"
+   ],
+   "problem": "매일 말씀을 읽기만 해서는 마음에 오래 남지 않고, 성경 필사 습관도 꾸준히 이어 가기 어렵습니다. 하루성경필사는 한 줄씩 따라 쓰는 타이핑과 손글씨 캔버스, 4개국어 본문, 4가지 필사 코스, 연속 스트릭과 도장 캘린더로 매일 한 구절 필사를 즐겁게 이어 가게 합니다.",
+   "forWhom": [
+    "매일 한 구절을 손으로 따라 쓰며 마음을 가다듬고 싶은 분",
+    "개신교 66권·천주교 73권 성경을 4개국어 본문으로 필사하고 싶은 분",
+    "연속 필사 스트릭과 도장 캘린더로 필사 습관을 꾸준히 남기고 싶은 분"
+   ],
+   "features": [
+    [
+     "⌨️",
+     "한 줄 타이핑 필사",
+     "구절을 어절 단위의 짧은 한 줄로 나눠 흐린 원문 가이드 위에 따라 씁니다. 맞는 글자는 에메랄드, 틀린 글자는 빨간 밑줄로 실시간 표시하고 정확도(%)·글자 수·소요 시간을 바로 보여 줍니다. 한 줄을 정확히 쓰면 다음 줄로 자동 이동하고, 마지막 줄까지 쓰면 자동으로 필사가 완료됩니다."
+    ],
+    [
+     "✒️",
+     "손글씨 캔버스 필사",
+     "흐린 원문 가이드와 종이 줄 노트 위에 손가락으로 직접 따라 씁니다. 펜·형광펜, 굵기 3단계, 색 4종, 실행취소, 지우기를 지원하며 그린 획은 앱 안에만 저장됩니다."
+    ],
+    [
+     "📖",
+     "개신교 66권 · 천주교 73권 · 4개국어",
+     "개신교 66권(1,189장·31,103절)과 천주교 73권(1,328장·35,420절, 제2경전 7권 포함)을 언제든 판본을 바꿔 오프라인으로 필사합니다. 성경 본문과 앱 화면 모두 한국어·English·日本語·Español 4개국어를 지원합니다."
+    ],
+    [
+     "🧭",
+     "필사 코스 4종과 자유 선택",
+     "날짜로 정해지는 오늘의 한 구절(56구절 순환), 시편 150편 완독, 잠언 31일, 복음서 통독(89장 대표 구절) 코스와 책·장·절을 직접 고르는 자유 선택이 있습니다."
+    ],
+    [
+     "🔥",
+     "연속 필사 스트릭 · 도장 캘린더",
+     "연속 필사 일수와 이번 달 도장 수를 홈에서 한눈에 보고, 필사한 날에는 월별 캘린더에 ✒️ 도장이 찍힙니다. 책별 진행률, 서로 다른 구절 수, 평균 정확도도 함께 보여 줍니다."
+    ]
+   ],
+   "tips": [
+    "오늘의 한 구절로 시작해 한 줄씩 따라 입력해 보세요. 마지막 줄을 마치면 필사가 자동으로 완료됩니다.",
+    "여유로운 날에는 손글씨 캔버스로 써 보거나 시편 150편·복음서 코스로 넘어가며 스트릭을 이어 가세요."
+   ],
+   "diffs": [
+    "개신교 66권과 천주교 73권을 4개국어 본문으로 수록해 오프라인에서 언제든 필사할 수 있어요.",
+    "한 줄 타이핑과 손글씨 캔버스 두 가지 필사 방식, 4가지 코스, 스트릭·도장 캘린더·공유 카드 4종 테마를 갖췄어요.",
+    "회원가입·로그인 없이 필사 기록·손글씨 획·코스 진행률이 기기 안에만 저장돼요. 사진·저장소·카메라·마이크 권한을 요청하지 않아요."
+   ],
+   "faqs": [
+    [
+     "하루성경필사는 어떤 앱인가요?",
+     "성경 구절을 한 줄씩 타이핑과 손글씨로 따라 쓰며 마음을 가다듬는 무료 필사 노트입니다. 개신교 66권과 천주교 73권을 4개국어 본문으로 수록했고, 스트릭·도장 캘린더·공유 카드·정확 알람을 갖췄습니다. 회원가입이나 로그인 없이 바로 쓸 수 있고 모든 기록은 기기 안에만 저장됩니다."
+    ],
+    [
+     "하루성경과 무엇이 다른가요?",
+     "하루성경은 성경 읽기·묵상·기도·퀴즈 앱이고, 하루성경필사는 구절을 타이핑과 손글씨로 따라 쓰는 필사 앱입니다. 두 앱은 서로 별개의 앱이며 함께 쓰면 더 좋습니다."
+    ],
+    [
+     "어떤 성경 번역을 쓰나요?",
+     "개신교 66권은 한국어 개역한글(1961), 영어 World English Bible(WEB), 일본어 口語訳聖書(1954/1955), 스페인어 Reina-Valera 1909(RV1909)를 수록했습니다. 천주교 73권 한국어 본문은 BibleFrame 73권 공개 번역 초안(CC0-1.0)을 쓰고, 천주교의 영어·일본어·스페인어는 해당 언어의 66권 번역을 쓰며 해당 언어 본문이 없는 제2경전 7권 등은 영어(WEB) → 한국어 순서로 대체합니다. 모두 저작권이 만료되었거나 퍼블릭 도메인·CC0으로 공개된 번역입니다."
+    ],
+    [
+     "오프라인에서도 필사할 수 있나요?",
+     "네. 성경 본문이 앱 안에 내장되어 인터넷에 연결되지 않아도 읽고 필사할 수 있습니다. 인터넷은 광고 표시와 앱 업데이트 확인에만 사용합니다."
+    ],
+    [
+     "손글씨 필사는 어떻게 하나요?",
+     "손글씨 캔버스에서 흐린 원문 가이드와 종이 줄 노트 위에 손가락으로 직접 따라 씁니다. 펜·형광펜, 굵기 3단계, 색 4종, 실행취소, 지우기를 쓸 수 있고 그린 획은 앱 안에만 저장됩니다."
+    ]
+   ],
+   "seoTitle": "하루성경필사 — 성경 66·73권 한 줄 타이핑·손글씨 필사 | Studio Bomi",
+   "seoDesc": "성경 66·73권을 한 줄씩 타이핑과 손글씨로 필사하는 무료 필사 노트. 스트릭·도장 캘린더·공유 카드 4종 테마, 4개국어 본문, 기록은 기기 안에만 저장.",
+   "keywords": [
+    "하루성경필사",
+    "성경필사",
+    "성경 필사",
+    "한줄필사",
+    "손글씨 필사",
+    "타이핑 필사",
+    "성경 66권",
+    "천주교 73권",
+    "개역한글",
+    "도장 캘린더",
+    "공유 카드",
+    "성경 노트",
+    "말씀 필사",
+    "묵상",
+    "스트릭",
+    "4개국어 성경",
+    "Daily Bible Copy",
+    "bible copywork",
+    "com.triplej.dailybiblecopy"
+   ],
+   "langsLabel": "한국어 · English · 日本語 · Español",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Bible Copy",
+   "altName": "하루성경필사",
+   "sub": "One-line Typing & Handwriting Bible Copywork",
+   "tagline": "Copy the Bible line by line, by typing or by hand — stamp calendar, share cards, 4 languages",
+   "short": "A Bible copywork journal: type or handwrite verses line by line, with a streak, stamp calendar, 4 share card themes and 4-language Bible text. Every record stays on your device.",
+   "lead": "Daily Bible Copy is a free Bible copywork journal for tracing verses line by line — by typing or by hand — and building a calm daily habit. It includes the Protestant 66 books (1,189 chapters · 31,103 verses) and Catholic 73 books (1,328 chapters · 35,420 verses) in Korean, English, Japanese and Spanish, with four copy courses — Verse of the Day, Psalms 150, Proverbs 31 Days and the Gospels — plus free pick. Grow a streak and a monthly stamp calendar, and share what you copied as a card. No sign-up, no login, and every record stays on your device.",
+   "chips": [
+    "66 · 73 books, 4 languages",
+    "Typing & handwriting",
+    "Stamp calendar · share cards"
+   ],
+   "problem": "Reading a verse alone often doesn't stay with you, and a Bible copy habit is hard to keep. Daily Bible Copy pairs a one-line typing guide and a handwriting canvas with 4-language Bible text, four copy courses, a streak and a stamp calendar so copying one verse a day stays enjoyable.",
+   "forWhom": [
+    "Anyone who wants to trace a verse by hand every day and find a quiet moment",
+    "Anyone who wants to copy the Protestant 66 or Catholic 73 books in four languages",
+    "Anyone who wants a steady copy habit with a streak, a stamp calendar and searchable records"
+   ],
+   "features": [
+    [
+     "⌨️",
+     "One-line typing copy",
+     "Verses are split into short one-line pieces, and you follow the faint guide above each line. Correct letters turn emerald and wrong ones get a red underline, with accuracy (%), character count and time shown live. Finish a line exactly and the cursor jumps to the next; finishing the last line completes the copy automatically."
+    ],
+    [
+     "✒️",
+     "Handwriting canvas copy",
+     "Trace the faint guide by hand on the ruled paper canvas. Pen and highlighter, 3 widths, 4 colors, undo and clear are included, and the strokes stay only inside the app."
+    ],
+    [
+     "📖",
+     "Protestant 66 · Catholic 73 books · 4 languages",
+     "Switch anytime between the Protestant 66 books (1,189 chapters · 31,103 verses) and the Catholic 73 books (1,328 chapters · 35,420 verses, including the 7 deuterocanonical books) and copy offline. Both the Bible text and the app UI support Korean · English · 日本語 · Español."
+    ],
+    [
+     "🧭",
+     "4 copy courses and free pick",
+     "Choose Verse of the Day (a 56-verse cycle set by date), Psalms 150 (the first verse of every psalm), Proverbs 31 Days, the Gospels (89 chapters), or Free pick to choose any book, chapter and verse."
+    ],
+    [
+     "🔥",
+     "Copy streak · stamp calendar",
+     "See your copy streak and this month's stamps at a glance on Home; every day you copy earns a ✒️ stamp on the monthly calendar. Progress by book, different verses copied and average accuracy are shown too."
+    ]
+   ],
+   "tips": [
+    "Start with the Verse of the Day and type line by line — finishing the last line completes the copy automatically.",
+    "On a roomier day, copy on the handwriting canvas or move on to Psalms 150 or the Gospels to keep your streak going."
+   ],
+   "diffs": [
+    "Protestant 66 books and Catholic 73 books in 4-language text, copyable offline any time.",
+    "Two ways to copy (one-line typing and a handwriting canvas), 4 courses, streak, stamp calendar, and 4 share card themes.",
+    "No sign-up or login; copy records, handwriting strokes, and course progress stay on your device only. No photo, storage, camera or microphone permission is requested."
+   ],
+   "faqs": [
+    [
+     "What kind of app is Daily Bible Copy?",
+     "Daily Bible Copy is a free Bible copywork journal for tracing verses line by line by typing or by hand. It includes the Protestant 66 and Catholic 73 books in four languages, with a streak, stamp calendar, share cards and exact-alarm reminders. No sign-up or login, and every record stays on your device."
+    ],
+    [
+     "How is it different from Daily Bible?",
+     "Daily Bible is a reading, meditation, prayer and quiz app, while Daily Bible Copy is a copywork app for tracing verses by typing or by hand. They are two separate apps and work well together."
+    ],
+    [
+     "Which Bible translations are used?",
+     "The Protestant 66 books include Korean Revised Version (개역한글, 1961), English World English Bible (WEB), Japanese Kougo-yaku (口語訳聖書, 1954/1955) and Spanish Reina-Valera 1909 (RV1909). The Catholic 73 Korean text uses the BibleFrame 73-book open draft translation (CC0-1.0); Catholic English, Japanese and Spanish use each language's 66-book translation, and the 7 deuterocanonical books and chapters without that language fall back to English (WEB), then Korean. All are public-domain or CC0 translations."
+    ],
+    [
+     "Does it work offline?",
+     "Yes. The Bible text is bundled in the app, so you can read and copy without an internet connection. The internet is used only for ads and the app update check."
+    ],
+    [
+     "How does handwriting copy work?",
+     "On the handwriting canvas you trace the faint guide by hand over the ruled paper. Pen and highlighter, 3 widths, 4 colors, undo and clear are available, and the strokes stay only inside the app."
+    ]
+   ],
+   "seoTitle": "Daily Bible Copy — One-line Typing & Handwriting Bible Copywork | Studio Bomi",
+   "seoDesc": "A free Bible copywork journal: type or handwrite verses from the Protestant 66 and Catholic 73 books line by line, with a streak, stamp calendar, 4 share card themes and 4-language text. Records stay on your device.",
+   "keywords": [
+    "Daily Bible Copy",
+    "bible copywork",
+    "bible copy",
+    "scripture writing",
+    "verse of the day",
+    "handwriting bible",
+    "bible journal",
+    "protestant 66",
+    "catholic 73",
+    "krv",
+    "world english bible",
+    "stamp calendar",
+    "share card",
+    "streak",
+    "bible in 4 languages",
+    "com.triplej.dailybiblecopy"
+   ],
+   "langsLabel": "Korean · English · Japanese · Spanish",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハル聖書筆写",
+   "altName": "Daily Bible Copy",
+   "sub": "一行タイピング・手書きの聖書筆写",
+   "tagline": "聖書66・73巻を一行ずつタイピングと手書きで写すノート — スタンプカレンダー・共有カード・4言語本文",
+   "short": "聖書の節を一行ずつタイピングと手書きでなぞって書く筆写ノート。ストリーク・スタンプカレンダー・共有カード4種、4言語本文。記録は端末内にのみ保存されます。",
+   "lead": "ハル聖書筆写は、聖書の節をタイピングと手書きでなぞり書きしながら心を整える無料の筆写ノートです。プロテスタント66巻（1,189章・31,103節）とカトリック73巻（1,328章・35,420節）を韓国語・English・日本語・Españolの4言語本文で収録し、今日の一句・詩編150・箴言31日・福音書通読コースで毎日一節ずつ筆写します。連続筆写ストリークと月別スタンプカレンダーで積み重ね、写した御言葉は共有カードで分かち合えます。会員登録もログインもなく、すべての筆写記録は端末内にのみ保存されます。",
+   "chips": [
+    "66・73巻4言語",
+    "一行タイピング・手書き",
+    "スタンプカレンダー・共有カード"
+   ],
+   "problem": "毎日御言葉を読むだけではなかなか心に残らず、聖書を書き写す習慣も続きにくいものです。ハル聖書筆写は、一行ずつなぞって書くタイピングと手書きのキャンバス、4言語の本文、4つの筆写コース、連続ストリークとスタンプカレンダーで、毎日一節の筆写を楽しく続けられるようにしました。",
+   "forWhom": [
+    "毎日一節を手で書き写して心を整えたい方",
+    "プロテスタント66巻・カトリック73巻を4言語本文で筆写したい方",
+    "連続筆写ストリークとスタンプカレンダーで筆写の習慣を残したい方"
+   ],
+   "features": [
+    [
+     "⌨️",
+     "一行タイピング筆写",
+     "節を短い一行に分け、上に淡く表示された手本をなぞって入力します。正しい文字はエメラルド色に変わり、間違った文字には赤い下線が付き、正確率（%）・文字数・時間がリアルタイムで表示されます。一行を正確に書き終えるとカーソルが次へ進み、最後の行を終えると筆写が自動で完了します。"
+    ],
+    [
+     "✒️",
+     "手書きキャンバス筆写",
+     "罫線の紙に淡く表示された手本をなぞって手で書きます。ペンとハイライター、3種の太さ、4色、元に戻す・消去を備え、ストロークはアプリ内にのみ保存されます。"
+    ],
+    [
+     "📖",
+     "プロテスタント66巻・カトリック73巻・4言語",
+     "プロテスタント66巻（1,189章・31,103節）とカトリック73巻（1,328章・35,420節、第二正典7巻を含む）をいつでも切り替えてオフラインで筆写できます。聖書本文もアプリUIも韓国語・English・日本語・Españolの4言語に対応します。"
+    ],
+    [
+     "🧭",
+     "4つの筆写コースと自由選択",
+     "今日の一句（日付で決まる56節サイクル）、詩編150（各詩編の最初の節）、箴言31日、福音書（89章）、または自由選択であらゆる巻・章・節を選べます。"
+    ],
+    [
+     "🔥",
+     "筆写ストリーク・スタンプカレンダー",
+     "ホームで連続筆写日数と今月のスタンプをひと目で確認でき、筆写した日ごとに月間カレンダーへ✒️スタンプが付きます。巻ごとの進捗、写した節の数、平均正確率も表示されます。"
+    ]
+   ],
+   "tips": [
+    "今日の一句から始めて、一行ずつ手本をなぞって入力してみましょう。終わると次の一行へ自動で進みます。",
+    "余裕がある日は手書きキャンバスで写したり、詩編150や福音書コースに進んだりして、ストリークを伸ばしてみましょう。"
+   ],
+   "diffs": [
+    "プロテスタント66巻とカトリック73巻を4言語本文で収録し、オフラインでいつでも筆写できます。",
+    "一行タイピングと手書きキャンバスの2つの筆写法、4つのコース、ストリーク・スタンプカレンダー・共有カード4種を備えています。",
+    "会員登録・ログインなしで、筆写記録・手書きストローク・コース進捗は端末内にのみ保存されます。写真・ストレージ・カメラ・マイクの権限は求めません。"
+   ],
+   "faqs": [
+    [
+     "ハル聖書筆写はどんなアプリですか？",
+     "聖書の節を一行ずつタイピングと手書きでなぞって書く無料の筆写ノートです。プロテスタント66巻とカトリック73巻を4言語で収録し、ストリーク・スタンプカレンダー・共有カード・正確なアラームのリマインダーがあります。"
+    ],
+    [
+     "ハル聖書との違いは何ですか？",
+     "ハル聖書は読書・黙想・祈り・クイズのアプリ、ハル聖書筆写は節をタイピングと手書きで写す筆写アプリです。別々のアプリで、一緒に使うと便利です。"
+    ],
+    [
+     "どんな聖書訳を使っていますか？",
+     "プロテスタント66巻は韓国語の改訂ハングル（1961）、英語 World English Bible（WEB）、日本語の口語訳聖書（1954/1955）、スペイン語 Reina-Valera 1909（RV1909）を収録。カトリック73巻の韓国語本文は BibleFrame 73巻の公開翻訳草案（CC0-1.0）を使い、カトリックの英語・日本語・スペイン語は各言語の66巻訳を用い、該当言語がない第二正典7巻などは英語（WEB）→韓国語の順で補います。すべてパブリックドメインまたはCC0の翻訳です。"
+    ],
+    [
+     "オフラインで使えますか？",
+     "はい。聖書本文はアプリ内に収録されているので、インターネットに接続しなくても読んで筆写できます。インターネットは広告とアップデート確認にのみ使います。"
+    ],
+    [
+     "手書き筆写はどう使いますか？",
+     "手書きキャンバスで罫線の紙に淡く表示された手本をなぞって手で書きます。ペンとハイライター、3種の太さ、4色、元に戻す・消去が使え、ストロークはアプリ内にのみ保存されます。"
+    ]
+   ],
+   "seoTitle": "ハル聖書筆写 — 聖書66・73巻を一行タイピング・手書きで筆写 | Studio Bomi",
+   "seoDesc": "聖書66・73巻を一行ずつタイピングと手書きで写す無料の筆写ノート。ストリーク・スタンプカレンダー・共有カード4種テーマ、4言語本文、記録は端末内にのみ保存。",
+   "keywords": [
+    "ハル聖書筆写",
+    "聖書筆写",
+    "聖書 写経",
+    "一行筆写",
+    "手書き 筆写",
+    "タイピング 筆写",
+    "聖書66巻",
+    "カトリック73巻",
+    "改訂ハングル",
+    "スタンプカレンダー",
+    "共有カード",
+    "聖書ノート",
+    "御言葉 筆写",
+    "黙想",
+    "ストリーク",
+    "4言語聖書",
+    "Daily Bible Copy",
+    "bible copywork",
+    "com.triplej.dailybiblecopy"
+   ],
+   "langsLabel": "韓国語 · English · 日本語 · Español",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Biblia Diaria: Copia",
+   "altName": "Daily Bible Copy",
+   "sub": "Copia de la Biblia a una línea · Teclado y a mano",
+   "tagline": "Copia la Biblia línea a línea, escribiendo o a mano — calendario de sellos, tarjetas para compartir, 4 idiomas",
+   "short": "Un diario de copia bíblica: escribe o traza versículos línea a línea, con racha, calendario de sellos, 4 temas de tarjeta para compartir y texto bíblico en 4 idiomas. Cada registro queda en tu dispositivo.",
+   "lead": "Biblia Diaria: Copia es un diario gratis de copia bíblica para trazar versículos línea a línea, con el teclado o a mano, y crear un hábito diario de calma. Incluye los 66 libros protestantes (1.189 capítulos · 31.103 versículos) y los 73 libros católicos (1.328 capítulos · 35.420 versículos) en coreano, inglés, japonés y español, con cuatro cursos de copia —Versículo del día, Salmos 150, Proverbios 31 días y los Evangelios— además de selección libre. Suma una racha y un calendario mensual de sellos, y comparte lo que copiaste como tarjeta. Sin registro ni inicio de sesión, y cada registro queda en tu dispositivo.",
+   "chips": [
+    "66 · 73 libros, 4 idiomas",
+    "Teclado y a mano",
+    "Calendario de sellos · tarjetas"
+   ],
+   "problem": "Leer la Palabra cada día a veces no basta para que se quede en el corazón, y el hábito de copiar la Biblia cuesta mantenerlo. Biblia Diaria: Copia ofrece un lienzo de teclado y de escritura a mano guiada línea a línea, texto en 4 idiomas, 4 cursos de copia, racha y calendario de sellos para seguir copiando un versículo al día.",
+   "forWhom": [
+    "Quien quiere trazar un versículo a mano cada día y encontrar un momento de calma",
+    "Quien quiere copiar los 66 libros protestantes o los 73 católicos en cuatro idiomas",
+    "Quien quiere un hábito de copia constante con racha, calendario de sellos y registros buscables"
+   ],
+   "features": [
+    [
+     "⌨️",
+     "Copia a una línea con el teclado",
+     "Los versículos se dividen en líneas cortas y sigues la guía tenue sobre cada línea. Las letras correctas se vuelven esmeralda y las incorrectas reciben un subrayado rojo, con precisión (%), caracteres y tiempo en vivo. Al terminar una línea exacta, el cursor salta a la siguiente; al acabar la última, la copia se completa sola."
+    ],
+    [
+     "✒️",
+     "Copia en lienzo a mano",
+     "Traza a mano la guía tenue sobre el papel rayado. Incluye pluma y resaltador, 3 grosores, 4 colores, deshacer y limpiar; los trazos se quedan solo dentro de la app."
+    ],
+    [
+     "📖",
+     "66 libros protestantes · 73 católicos · 4 idiomas",
+     "Cambia cuando quieras entre los 66 libros protestantes (1.189 capítulos · 31.103 versículos) y los 73 libros católicos (1.328 capítulos · 35.420 versículos, con los 7 libros deuterocanónicos) y copia sin conexión. El texto bíblico y la interfaz admiten coreano · English · 日本語 · Español."
+    ],
+    [
+     "🧭",
+     "4 cursos de copia y selección libre",
+     "Elige Versículo del día (un ciclo de 56 versículos según la fecha), Salmos 150 (el primer versículo de cada salmo), Proverbios 31 días, los Evangelios (89 capítulos) o Selección libre para elegir libro, capítulo y versículo."
+    ],
+    [
+     "🔥",
+     "Racha de copia · calendario de sellos",
+     "Consulta de un vistazo tu racha de copia y los sellos del mes en Inicio; cada día que copias gana un sello ✒️ en el calendario mensual. También se muestra el progreso por libro, el número de versículos distintos copiados y la precisión media."
+    ]
+   ],
+   "tips": [
+    "Empieza por el Versículo del día y escribe línea a línea siguiendo la guía; al terminar una línea, el cursor avanza solo.",
+    "Si tienes más tiempo, copia en el lienzo a mano o avanza por Salmos 150 y los Evangelios para alargar tu racha."
+   ],
+   "diffs": [
+    "Incluye los 66 libros protestantes y los 73 católicos en texto bíblico de 4 idiomas, disponible sin conexión.",
+    "Dos formas de copiar (teclado a una línea y lienzo a mano), 4 cursos, racha, calendario de sellos y 4 temas de tarjeta para compartir.",
+    "Sin registro ni inicio de sesión; registros, trazos y progreso se guardan solo en tu dispositivo. No pide permisos de fotos, almacenamiento, cámara ni micrófono."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipo de app es Biblia Diaria: Copia?",
+     "Es un diario gratis de copia bíblica para trazar versículos línea a línea con el teclado o a mano. Incluye los 66 libros protestantes y 73 católicos en cuatro idiomas, con racha, calendario de sellos, tarjetas para compartir y recordatorio con alarma exacta. Sin registro ni inicio de sesión, y cada registro queda en tu dispositivo."
+    ],
+    [
+     "¿En qué se diferencia de Biblia Diaria?",
+     "Biblia Diaria es una app de lectura, devocional, oración y cuestionarios, mientras que Biblia Diaria: Copia es una app de copia para trazar versículos con el teclado o a mano. Son dos apps separadas que funcionan muy bien juntas."
+    ],
+    [
+     "¿Qué traducciones bíblicas usa?",
+     "Los 66 libros protestantes incluyen la versión revisada coreana (1961), la World English Bible (WEB) en inglés, la Kougo-yaku (口語訳聖書, 1954/1955) en japonés y la Reina-Valera 1909 (RV1909) en español. El texto católico de 73 libros en coreano usa el borrador abierto de BibleFrame (CC0-1.0); el inglés, japonés y español católicos usan la traducción de 66 libros de cada idioma, y los 7 libros deuterocanónicos y capítulos sin ese idioma recurren al inglés (WEB) y luego al coreano. Todas son de dominio público o CC0."
+    ],
+    [
+     "¿Funciona sin conexión?",
+     "Sí. El texto bíblico está incluido en la app, así que puedes leer y copiar sin conexión a internet. La conexión se usa solo para anuncios y para comprobar actualizaciones."
+    ],
+    [
+     "¿Cómo funciona la copia a mano?",
+     "En el lienzo a mano trazas la guía tenue sobre el papel rayado. Puedes usar pluma y resaltador, 3 grosores, 4 colores, deshacer y limpiar; los trazos se guardan solo dentro de la app."
+    ]
+   ],
+   "seoTitle": "Biblia Diaria: Copia — copia la Biblia 66 y 73 libros línea a línea | Studio Bomi",
+   "seoDesc": "Diario gratis de copia bíblica: escribe o traza versículos de los 66 libros protestantes y 73 católicos línea a línea, con racha, calendario de sellos, 4 temas de tarjeta y texto en 4 idiomas. Los registros quedan en tu dispositivo.",
+   "keywords": [
+    "Biblia Diaria Copia",
+    "copiar la Biblia",
+    "copia bíblica",
+    "escribir versículos",
+    "versículo del día",
+    "Biblia a mano",
+    "diario bíblico",
+    "66 libros",
+    "73 libros",
+    "calendario de sellos",
+    "tarjeta para compartir",
+    "racha",
+    "Biblia en 4 idiomas",
+    "Daily Bible Copy",
+    "bible copywork",
+    "com.triplej.dailybiblecopy"
+   ],
+   "langsLabel": "Coreano · English · 日本語 · Español",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

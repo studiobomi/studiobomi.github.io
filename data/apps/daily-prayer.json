@@ -1,0 +1,460 @@
+{
+ "id": "daily-prayer",
+ "slug": "daily-prayer",
+ "package": "com.triplej.dailyprayer",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyprayer",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "LifestyleApplication",
+ "colors": [
+  "#22334A",
+  "#C9A45C"
+ ],
+ "icon": "assets/apps/daily-prayer-icon.png",
+ "og": "assets/og/daily-prayer-{loc}.png",
+ "privacy": "daily-prayer-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-prayer/{loc}/01.webp",
+  "assets/shots/daily-prayer/{loc}/02.webp",
+  "assets/shots/daily-prayer/{loc}/03.webp",
+  "assets/shots/daily-prayer/{loc}/04.webp"
+ ],
+ "categories": [
+  "faith"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "bible-companion",
+  "daily-hymn",
+  "daily-bible-copy",
+  "daily-sutra"
+ ],
+ "releaseDate": "2026-12-26",
+ "version": "1.0.1",
+ "updatedAt": "2026-12-26",
+ "order": [
+  0,
+  2,
+  3,
+  4,
+  5
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루기도",
+   "altName": "Daily Prayer",
+   "sub": "상황별 기도문 45편 · 기도제목·응답 노트",
+   "tagline": "상황별 기도문 45편과 내 기도제목·응답 노트, 집중 기도 타이머로 채우는 매일의 기도",
+   "short": "아침·저녁·식사·감사·위로·중보 등 9가지 상황별 기도문 45편을 4개국어로 읽고, 내 기도제목·응답 노트, 조용한 기도 타이머, 기도문 낭독(TTS)을 남깁니다. 기록은 기기 안에만 저장됩니다.",
+   "lead": "하루기도는 상황별 기도문 45편과 나의 기도제목·응답 노트, 조용한 기도 타이머, 기도문 낭독(TTS)을 담은 무료 기도 노트입니다. 아침에 눈을 뜰 때, 하루를 마무리할 때, 식사 전에, 위로가 필요할 때 — 그 순간에 어울리는 기도문을 골라 기도하고, 내가 드린 기도제목과 응답을 한 곳에 기록해 보세요. 연속 기도 스트릭과 🙏 도장 캘린더, 감성 공유 카드 4테마, 매일 기도 알림 3종까지 — 회원가입도 로그인도 없고, 모든 기록은 이 기기에만 저장됩니다.",
+   "chips": [
+    "상황별 기도문 45편",
+    "기도제목·응답 노트",
+    "기도 타이머·낭독(TTS)"
+   ],
+   "problem": "그 순간에 어울리는 기도문을 직접 찾기 어렵고, 기도제목과 응답을 메모에 나눠 적다 보면 나중에 돌아볼 수 없습니다. 하루기도는 9가지 상황별 기도문 45편, 나의 기도제목·응답 노트, 집중 기도 타이머, 기도문 낭독을 한곳에 모아 매일의 기도를 이어 가게 돕습니다.",
+   "forWhom": [
+    "그 순간에 어울리는 기도문을 골라 매일 기도하고 싶은 분",
+    "기도제목과 응답의 기록을 한 곳에 차곡차곡 남기고 싶은 분",
+    "조용한 기도 타이머와 성경 구절 참조로 기도 시간을 갖고 싶은 분"
+   ],
+   "features": [
+    [
+     "🙏",
+     "상황별 기도문 45편 — 9가지 상황",
+     "아침 · 저녁 · 식사 · 감사 · 위로·치유 · 가정·자녀 · 일·진로 · 회개·평안 · 중보기도 9가지 상황마다 5편씩, 하루기도가 직접 쓴 기도문 45편을 4개국어로 수록했습니다. 기도문마다 어울리는 관련 성경 구절 참조(예: 시편 56:8)를 함께 보여 줍니다."
+    ],
+    [
+     "📝",
+     "내 기도제목 · 응답 노트",
+     "제목(필수) · 내용 · 카테고리 · 기도 대상(나/중보) · 대상자 · 목표 날짜를 담아 기도제목을 적고, 기도 중 ↔ 응답됨 상태를 오가며 응답 기록 메모를 남깁니다. [기도했어요] 버튼으로 기도 횟수를 쌓고, D-Day 칩(D-n/D-Day/D+n)으로 목표 날짜까지 남은 날을 확인합니다."
+    ],
+    [
+     "⏱️",
+     "집중 기도 타이머",
+     "3분 · 5분 · 10분 · 15분 가운데 시간을 골라 조용히 눈을 감고 기도에 집중합니다. 카운트다운과 진행 막대, 잠시 멈춤 · 이어서 기도 · 기도 마치기를 지원하고, 시간이 다 되거나 기도를 마치면 기도 횟수와 오늘의 도장이 함께 기록됩니다."
+    ],
+    [
+     "🎧",
+     "기도문 낭독 (TTS)",
+     "오늘의 기도 · 기도문 상세 · 내가 쓴 기도제목을 화면 언어(한국어 · English · 日本語 · Español)로 소리 내어 읽어 줍니다. 듣기 · 일시정지 · 이어 듣기 · 정지와 배속 0.8x / 1.0x / 1.2x를 지원하고, 더 보기 → 낭독 음성에서 기기에 설치된 음성을 골라 미리 들어 봅니다. 화면을 벗어나거나 앱이 백그라운드로 가면 낭독을 멈추며, 소리를 녹음하지 않습니다."
+    ],
+    [
+     "🗓️",
+     "연속 기도 스트릭 · 🙏 도장 캘린더",
+     "연속 기도 일수와 기도 횟수, 응답 건수를 홈에서 한눈에 보고, 기도한 날마다 월별 캘린더에 🙏 도장이 찍힙니다. 지난 7일의 기도 기록과 이번 달 도장 수도 홈에서 확인합니다."
+    ]
+   ],
+   "tips": [
+    "오늘의 기도를 열어 읽고, 지금 마음에 맞는 상황의 기도문을 골라 기도해 보세요.",
+    "기도제목을 추가해 두고 기도할 때마다 [기도했어요]를 누르며, 응답이 오면 응답 노트를 남겨 보세요."
+   ],
+   "diffs": [
+    "9가지 상황별 기도문 45편을 모두 이 앱을 위해 4개국어로 새로 썼어요.",
+    "나의 기도제목·응답 노트, 집중 기도 타이머, 기도문 낭독(TTS), 🙏 도장 캘린더와 연속 스트릭을 갖췄어요.",
+    "회원가입·로그인 없이 기도제목·응답 노트·기록이 기기 안에만 저장돼요. 사진·미디어·저장소·카메라·마이크 권한을 요청하지 않아요."
+   ],
+   "faqs": [
+    [
+     "하루기도는 어떤 앱인가요?",
+     "상황별 기도문 45편과 내 기도제목·응답 노트, 조용한 기도 타이머, 기도문 낭독(TTS)을 담은 무료 기도 노트입니다. 9가지 상황별 기도문(4개국어), 오늘의 기도, 연속 기도 스트릭과 🙏 도장 캘린더, 감성 공유 카드 4테마, 매일 기도 알림 3종을 갖췄습니다. 회원가입이나 로그인 없이 바로 쓸 수 있고 모든 기록은 기기 안에만 저장됩니다."
+    ],
+    [
+     "어떤 기도문이 들어 있나요?",
+     "아침 · 저녁 · 식사 · 감사 · 위로·치유 · 가정·자녀 · 일·진로 · 회개·평안 · 중보기도 9가지 상황마다 5편씩, 총 45편을 하루기도가 직접 썼습니다. 각 기도문에는 어울리는 성경 구절 참조(예: 시편 56:8)를 본문 없이 참조만 표시합니다."
+    ],
+    [
+     "하루성경과 무엇이 다른가요?",
+     "하루성경은 성경 66권 읽기·묵상·기도·퀴즈 앱이고, 하루기도는 상황별 기도문과 내 기도제목·응답 노트, 집중 기도 타이머에 집중한 기도 노트 앱입니다. 두 앱은 서로 별개의 앱이며 함께 쓰면 더 좋습니다."
+    ],
+    [
+     "기도문은 어떤 언어로 지원되나요?",
+     "기도문과 앱 화면 모두 한국어 · English · 日本語 · Español 4개국어를 지원하며, 기기 언어에 맞춰 자동으로 전환됩니다. 더 보기에서 표시 언어를 직접 바꿀 수도 있습니다."
+    ],
+    [
+     "오프라인에서도 쓸 수 있나요?",
+     "네. 기도문이 앱 안에 내장되어 인터넷에 연결되지 않아도 읽고 기도할 수 있습니다. 인터넷은 광고 표시와 앱 업데이트 확인에만 사용합니다."
+    ]
+   ],
+   "seoTitle": "하루기도 — 상황별 기도문 45편·기도제목·응답 노트·기도 타이머 | Studio Bomi",
+   "seoDesc": "상황별 기도문 45편(9가지 상황 · 4개국어)과 내 기도제목·응답 노트, 조용한 기도 타이머, 기도문 낭독(TTS), 🙏 도장 캘린더에 연속 기도 스트릭을 남기는 무료 기도 노트 앱. 기록은 기기 안에만 저장.",
+   "keywords": [
+    "하루기도",
+    "기도문",
+    "상황별 기도문",
+    "기도제목",
+    "응답 노트",
+    "기도 노트",
+    "기도 타이머",
+    "기도 낭독",
+    "아침 기도",
+    "저녁 기도",
+    "식사 기도",
+    "중보기도",
+    "감사 기도",
+    "묵상",
+    "기도 알림",
+    "기독교 앱",
+    "Daily Prayer",
+    "prayer journal",
+    "prayer list",
+    "prayer timer",
+    "com.triplej.dailyprayer"
+   ],
+   "langsLabel": "한국어 · English · 日本語 · Español",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Prayer",
+   "altName": "하루기도",
+   "sub": "45 Prayers for Every Moment · Prayer List & Answer Notes",
+   "tagline": "45 prayers for every moment, your own prayer list and answer notes, and a quiet prayer timer for every day",
+   "short": "Read 45 prayers for nine everyday situations in four languages, keep your own prayer list and answer notes, pause with a quiet prayer timer, and listen to prayers read aloud (TTS). Records stay on your device.",
+   "lead": "Daily Prayer is a free prayer journal with 45 prayers for every moment, your own prayer list and answer notes, a quiet prayer timer, and prayer reading (TTS). When you wake, before a meal, or when you need comfort, choose a prayer for the moment and keep your requests and answers in one place. A prayer streak, a 🙏 stamp calendar, 4 share card themes and 3 daily prayer reminders — no sign-up or login, and every record stays on your device.",
+   "chips": [
+    "45 prayers for every moment",
+    "Prayer list · answer notes",
+    "Prayer timer · read-aloud (TTS)"
+   ],
+   "problem": "Finding a prayer that fits the moment is hard, and prayer requests and answers split across notes can't be looked back on. Daily Prayer brings 45 prayers for nine situations, your own prayer list and answer notes, a focus prayer timer, and prayer reading together so the daily prayer keeps going.",
+   "forWhom": [
+    "Anyone who wants to pray each day with a prayer that fits the moment",
+    "Anyone who wants to keep prayer requests and the answers in one place",
+    "Anyone who wants a quiet prayer timer with a fitting Bible verse reference"
+   ],
+   "features": [
+    [
+     "🙏",
+     "45 prayers for every moment — nine situations",
+     "Nine situations — Morning · Evening · Meal · Thanks · Comfort & Healing · Family & Children · Work & Calling · Repentance & Peace · Intercession — with five prayers each, all 45 written for this app in four languages. Every prayer comes with a fitting Bible verse reference (e.g. Psalm 56:8)."
+    ],
+    [
+     "📝",
+     "My prayer list · answer notes",
+     "Add a request with a title (required), text, category, prayer target (self / intercession), person and target date. Move between Praying ↔ Answered, leave an answer note when it is answered, build the prayer count with the [Prayed] button, and see the time left on a D-Day chip (D-n / D-Day / D+n)."
+    ],
+    [
+     "⏱️",
+     "Focus prayer timer",
+     "Choose 3, 5, 10 or 15 minutes to close your eyes and focus in prayer. Countdown and progress bar, pause, resume and end prayer are included, and when time runs out or you end it, your prayer count and today's stamp are recorded."
+    ],
+    [
+     "🎧",
+     "Prayer reading (TTS)",
+     "The prayer of the day, prayer detail and your own prayer topics are read aloud in the screen language (Korean · English · 日本語 · Español). Listen, pause, resume and stop, with 0.8x / 1.0x / 1.2x speed; choose a voice installed on your device in More → Reading voice and preview it. Reading stops when you leave the screen or the app goes to the background, and the app never records audio."
+    ],
+    [
+     "🗓️",
+     "Prayer streak · 🙏 stamp calendar",
+     "See your prayer streak, prayer count and answered count at a glance on Home, and earn a 🙏 stamp on the monthly calendar every day you pray. The last 7 days of prayer records and this month's stamps are shown on Home as well."
+    ]
+   ],
+   "tips": [
+    "Open the prayer of the day and read it, then choose a prayer for the situation you are in and pray.",
+    "Add your prayer requests, tap [Prayed] whenever you pray, and leave an answer note when the answer comes."
+   ],
+   "diffs": [
+    "45 prayers for nine situations, all written for this app in four languages.",
+    "Your own prayer list and answer notes, a focus prayer timer, prayer reading (TTS), and a 🙏 stamp calendar with a prayer streak.",
+    "No sign-up or login; prayer requests, answer notes, and records stay on your device only. No photo, media, storage, camera or microphone permission is requested."
+   ],
+   "faqs": [
+    [
+     "What kind of app is Daily Prayer?",
+     "Daily Prayer is a free prayer journal with 45 prayers for every moment, your own prayer list and answer notes, a quiet prayer timer and prayer reading (TTS). It includes prayers for nine situations in four languages, the prayer of the day, a prayer streak and 🙏 stamp calendar, 4 share card themes and 3 daily prayer reminders. No sign-up or login, and every record stays on your device."
+    ],
+    [
+     "Which prayers are included?",
+     "Nine situations — Morning, Evening, Meal, Thanks, Comfort & Healing, Family & Children, Work & Calling, Repentance & Peace, and Intercession — with five prayers each, 45 in total, all written for this app. Each prayer shows a fitting Bible verse reference (e.g. Psalm 56:8) without the verse text."
+    ],
+    [
+     "How is it different from Daily Bible?",
+     "Daily Bible is for reading the 66 books of the Bible with meditation, prayer and quizzes, while Daily Prayer focuses on prayers for every moment, your own prayer list and answer notes, and a focus prayer timer. They are two separate apps and work well together."
+    ],
+    [
+     "Which languages are supported?",
+     "Both the prayers and the app UI are available in Korean · English · 日本語 · Español, and the app switches automatically to your device language. You can also choose the display language in More."
+    ],
+    [
+     "Does it work offline?",
+     "Yes. The prayers are bundled in the app, so you can read and pray without an internet connection. The internet is used only for ads and the app update check."
+    ]
+   ],
+   "seoTitle": "Daily Prayer — 45 Prayers for Every Moment, Prayer List & Prayer Timer | Studio Bomi",
+   "seoDesc": "Read 45 prayers for nine situations in four languages, keep your own prayer list and answer notes, pause with a quiet prayer timer, and listen to prayers read aloud. Prayer streak, 🙏 stamp calendar, 4 share card themes. Records stay on your device.",
+   "keywords": [
+    "Daily Prayer",
+    "prayer journal",
+    "prayer list",
+    "prayer request",
+    "answer notes",
+    "prayer timer",
+    "prayer reading",
+    "TTS",
+    "morning prayer",
+    "evening prayer",
+    "meal prayer",
+    "intercession",
+    "prayer reminder",
+    "devotion",
+    "Christian app",
+    "4 languages",
+    "com.triplej.dailyprayer"
+   ],
+   "langsLabel": "Korean · English · Japanese · Spanish",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハル祈り",
+   "altName": "Daily Prayer",
+   "sub": "場面ごとの祈り45編・祈り題・答えのノート",
+   "tagline": "場面ごとの祈り45編と自分の祈り題・答えのノート、集中祈りタイマーで満たす毎日の祈り",
+   "short": "朝・夕べ・食卓・感謝・慰め・とりなしなど9つの場面の祈り45編を4言語で読み、自分の祈り題・答えのノート、静かな祈りタイマー、祈りの朗読（TTS）を残します。記録は端末内にのみ保存されます。",
+   "lead": "ハル祈りは、場面ごとの祈り45編と自分の祈り題・答えのノート、静かな祈りタイマー、祈りの朗読（TTS）を収めた無料の祈りノートです。朝目を覚ますとき、一日を締めくくるとき、食事の前、慰めが必要なとき — その瞬間に合う祈りを選んで祈り、自分がささげた祈り題と答えをひとつの場所に記録してみましょう。連続祈りストリークと🙏スタンプカレンダー、共有カード4テーマ、毎日の祈りリマインダー3種まで。会員登録もログインもなく、すべての記録はこの端末内にのみ保存されます。",
+   "chips": [
+    "場面ごとの祈り45編",
+    "祈り題・答えのノート",
+    "祈りタイマー・朗読（TTS）"
+   ],
+   "problem": "その瞬間に合う祈りを自分で見つけるのは難しく、祈り題や答えをメモに分けて残していると後から振り返れません。ハル祈りは、9つの場面ごとの祈り45編、自分の祈り題と答えのノート、集中祈りタイマー、朗読をひとつにまとめ、毎日の祈りを続けやすくします。",
+   "forWhom": [
+    "その瞬間に合う祈りを選んで毎日祈りたい方",
+    "祈り題と答えの記録をひとつの場所に積み重ねたい方",
+    "静かな祈りタイマーと聖書箇所の参照で祈りの時間を持ちたい方"
+   ],
+   "features": [
+    [
+     "🙏",
+     "場面ごとの祈り45編 — 9つの場面",
+     "朝・夕べ・食卓・感謝・慰めと癒やし・家族と子ども・仕事と使命・悔い改めと平安・とりなしの9場面に5編ずつ、すべてこのアプリのために4言語で書いた45編を収録。各祈りに合った聖書箇所の参照（例：詩編56:8）が付いています。"
+    ],
+    [
+     "📝",
+     "私の祈り題・答えのノート",
+     "タイトル（必須）・本文・カテゴリー・祈りの対象（自分/とりなし）・人の名前・目標日を入れて祈り題を追加。祈っている↔答えられたを移動し、答えられたら答えのノートを残し、祈りましたボタンで祈り回数を積み、D-Dayチップ（D-n / D-Day / D+n）で残り日数を見られます。"
+    ],
+    [
+     "⏱️",
+     "集中祈りタイマー",
+     "3・5・10・15分から選んで目を閉じて祈りに集中します。カウントダウンと進捗バー、一時停止・再開・終了があり、時間が来るか終了すると祈り回数と今日のスタンプが記録されます。"
+    ],
+    [
+     "🎧",
+     "祈りの朗読（TTS）",
+     "今日の祈り・祈り詳細・自分の祈り題を画面の言語（韓国語・English・日本語・Español）で読み上げます。聞く・一時停止・再開・停止、0.8倍/1.0倍/1.2倍の速度に対応し、その他 → 読み上げ音声で端末に入っている音声を選んで試せます。画面を離れるかバックグラウンドに回ると読み上げは止まり、音声は一切録音しません。"
+    ],
+    [
+     "🗓️",
+     "祈りストリーク・🙏スタンプカレンダー",
+     "ホームで連続祈り日数・祈り回数・答えられた数をひと目で確認でき、祈った日ごとに月間カレンダーへ🙏スタンプが付きます。直近7日の祈り記録と今月のスタンプもホームに表示されます。"
+    ]
+   ],
+   "tips": [
+    "今日の祈りを開いて読み、気になる場面の祈りを選んで祈ってみましょう。",
+    "祈り題を追加しておき、祈ったら祈りましたを押して、答えられたら答えのノートを残してみましょう。"
+   ],
+   "diffs": [
+    "9つの場面ごとの祈り45編を、すべてこのアプリのために4言語で書き下ろして収録しています。",
+    "自分の祈り題と答えのノート、集中祈りタイマー、朗読（TTS）、🙏スタンプカレンダーと連続ストリークを備えています。",
+    "会員登録・ログインなしで、祈り題・答えのノート・記録は端末内にのみ保存されます。写真・メディア・ストレージ・カメラ・マイクの権限は求めません。"
+   ],
+   "faqs": [
+    [
+     "ハル祈りはどんなアプリですか？",
+     "場面ごとの祈り45編、自分の祈り題と答えのノート、静かな祈りタイマー、祈りの朗読（TTS）を収めた無料の祈りノートです。9つの場面の祈りを4言語で収録し、今日の祈り、連続ストリークと🙏スタンプカレンダー、共有カード4テーマ、毎日の祈りリマインダー3種を備えています。"
+    ],
+    [
+     "どんな祈りが収録されていますか？",
+     "朝・夕べ・食卓・感謝・慰めと癒やし・家族と子ども・仕事と使命・悔い改めと平安・とりなしの9場面に5編ずつ、計45編をこのアプリのために書き下ろしました。各祈りに合った聖書箇所の参照（例：詩編56:8）を本文なしで表示します。"
+    ],
+    [
+     "ハル聖書との違いは何ですか？",
+     "ハル聖書は聖書66巻を読み、黙想・祈り・クイズをするアプリ、ハル祈りは場面ごとの祈りと自分の祈り題・答えのノート、集中祈りタイマーに焦点を当てています。別々のアプリで、一緒に使うと便利です。"
+    ],
+    [
+     "どんな言語に対応していますか？",
+     "祈りとアプリUIの両方が韓国語・English・日本語・Españolの4言語に対応し、端末の言語に合わせて自動で切り替わります。その他から表示言語を選ぶこともできます。"
+    ],
+    [
+     "オフラインで使えますか？",
+     "はい。祈りはアプリ内に収録されているので、インターネットに接続しなくても読んで祈れます。インターネットは広告とアップデート確認にのみ使います。"
+    ]
+   ],
+   "seoTitle": "ハル祈り — 場面ごとの祈り45編・祈り題・答えのノート・祈りタイマー | Studio Bomi",
+   "seoDesc": "場面ごとの祈り45編（9場面・4言語）と自分の祈り題・答えのノート、静かな祈りタイマー、祈りの朗読（TTS）、🙏スタンプカレンダーで連続祈りストリークを残す無料の祈りノートアプリ。記録は端末内にのみ保存。",
+   "keywords": [
+    "ハル祈り",
+    "祈り",
+    "場面ごとの祈り",
+    "祈り題",
+    "答えのノート",
+    "祈りノート",
+    "祈りタイマー",
+    "祈りの朗読",
+    "朝の祈り",
+    "夜の祈り",
+    "食前の祈り",
+    "とりなしの祈り",
+    "感謝の祈り",
+    "黙想",
+    "祈りリマインダー",
+    "キリスト教アプリ",
+    "Daily Prayer",
+    "prayer journal",
+    "prayer list",
+    "com.triplej.dailyprayer"
+   ],
+   "langsLabel": "韓国語 · English · 日本語 · Español",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Oración Diaria",
+   "altName": "Daily Prayer",
+   "sub": "45 oraciones para cada momento · Lista de oración y notas de respuesta",
+   "tagline": "45 oraciones para cada momento, tu lista de oración y notas de respuesta, y un temporizador de oración en silencio",
+   "short": "Lee 45 oraciones para nueve situaciones cotidianas en cuatro idiomas, guarda tu lista de oración y notas de respuesta, pausa con un temporizador de oración en silencio y escucha las oraciones en voz alta (TTS). Los registros quedan en tu dispositivo.",
+   "lead": "Oración Diaria es un diario de oración gratis con 45 oraciones para cada momento, tu propia lista de oración y notas de respuesta, un temporizador de oración en silencio y lectura de oraciones (TTS). Cuando despiertas, antes de comer o cuando necesitas consuelo, elige una oración para ese momento y guarda tus peticiones y respuestas en un solo lugar. Racha de oración, calendario de sellos 🙏, 4 temas de tarjeta para compartir y 3 recordatorios diarios de oración — sin registro ni inicio de sesión, y cada registro queda en tu dispositivo.",
+   "chips": [
+    "45 oraciones para cada momento",
+    "Lista de oración · notas de respuesta",
+    "Temporizador · lectura en voz alta (TTS)"
+   ],
+   "problem": "Encontrar una oración que encaje con el momento cuesta, y si las peticiones y respuestas se reparten entre notas, luego no se pueden revisar. Oración Diaria reúne 45 oraciones para 9 situaciones, tu lista de peticiones con notas de respuesta, un temporizador de oración y lectura en voz alta para que la oración diaria sea fácil de mantener.",
+   "forWhom": [
+    "Quien quiere orar cada día con una oración que encaje con el momento",
+    "Quien quiere guardar sus peticiones y las respuestas en un solo lugar",
+    "Quien quiere un temporizador de oración en silencio con la referencia de un versículo"
+   ],
+   "features": [
+    [
+     "🙏",
+     "45 oraciones para cada momento — nueve situaciones",
+     "Nueve situaciones —Mañana · Noche · Comida · Acción de gracias · Consuelo y sanación · Familia e hijos · Trabajo y vocación · Arrepentimiento y paz · Intercesión— con cinco oraciones cada una; las 45 se escribieron para esta app en cuatro idiomas. Cada oración incluye la referencia de un versículo bíblico adecuado (p. ej., Salmo 56:8)."
+    ],
+    [
+     "📝",
+     "Mi lista de oración · notas de respuesta",
+     "Añade una petición con título (obligatorio), texto, categoría, destinatario (yo / intercesión), persona y fecha objetivo. Muévete entre Orando ↔ Respondida, deja una nota de respuesta cuando se responda, suma el contador de oraciones con el botón «Oré» y mira los días restantes en una insignia D-Day (D-n / D-Day / D+n)."
+    ],
+    [
+     "⏱️",
+     "Temporizador de oración en silencio",
+     "Elige 3, 5, 10 o 15 minutos para cerrar los ojos y concentrarte en oración. Incluye cuenta regresiva y barra de progreso, pausar, reanudar y terminar; al acabar el tiempo o al terminar se registran tu contador de oraciones y el sello de hoy."
+    ],
+    [
+     "🎧",
+     "Lectura de oración (TTS)",
+     "La oración del día, el detalle de la oración y tus propias peticiones se leen en voz alta en el idioma de la pantalla (coreano · inglés · japonés · español). Escuchar, pausar, reanudar y detener, con velocidad de 0,8× / 1,0× / 1,2×; elige y prueba una voz instalada en tu dispositivo en Más → Voz de lectura. La lectura se detiene al salir de la pantalla o al pasar la app a segundo plano, y la app nunca graba audio."
+    ],
+    [
+     "🗓️",
+     "Racha de oración · calendario de sellos 🙏",
+     "Consulta de un vistazo tu racha, el número de oraciones y cuántas fueron respondidas en Inicio, y gana un sello 🙏 en el calendario mensual cada día que ores. En Inicio también se ven los últimos 7 días de oración y los sellos del mes."
+    ]
+   ],
+   "tips": [
+    "Abre la oración de hoy, léela y elige una oración de la situación que necesites para orar.",
+    "Añade tus peticiones y, después de orar, pulsa «Oré»; cuando llegue la respuesta, deja una nota de respuesta."
+   ],
+   "diffs": [
+    "45 oraciones para nueve situaciones, todas escritas para esta app en cuatro idiomas.",
+    "Tu lista de oración con notas de respuesta, temporizador de oración en silencio, lectura en voz alta (TTS), calendario de sellos 🙏 y racha.",
+    "Sin registro ni inicio de sesión; peticiones, notas y registros se guardan solo en tu dispositivo. No pide permisos de fotos, multimedia, almacenamiento, cámara ni micrófono."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipo de app es Oración Diaria?",
+     "Es un diario de oración gratis con 45 oraciones para cada momento, tu propia lista de oración y notas de respuesta, un temporizador de oración en silencio y lectura de oraciones (TTS). Incluye oraciones para nueve situaciones en cuatro idiomas, la oración del día, racha y calendario de sellos 🙏, 4 temas de tarjeta y 3 recordatorios diarios. Sin registro ni inicio de sesión, y cada registro queda en tu dispositivo."
+    ],
+    [
+     "¿Qué oraciones incluye?",
+     "Nueve situaciones —Mañana, Noche, Comida, Acción de gracias, Consuelo y sanación, Familia e hijos, Trabajo y vocación, Arrepentimiento y paz, e Intercesión— con cinco oraciones cada una, 45 en total, todas escritas para esta app. Cada oración muestra la referencia de un versículo adecuado (p. ej., Salmo 56:8) sin el texto del versículo."
+    ],
+    [
+     "¿En qué se diferencia de Biblia Diaria?",
+     "Biblia Diaria es para leer los 66 libros de la Biblia con devocional, oración y cuestionarios, mientras que Oración Diaria se centra en oraciones para cada momento, tu lista de oración con notas de respuesta y un temporizador de oración. Son dos apps separadas que funcionan muy bien juntas."
+    ],
+    [
+     "¿Qué idiomas admite?",
+     "Tanto las oraciones como la interfaz están en coreano · English · 日本語 · Español, y la app cambia automáticamente al idioma de tu dispositivo. También puedes elegir el idioma de visualización en Más."
+    ],
+    [
+     "¿Funciona sin conexión?",
+     "Sí. Las oraciones están incluidas en la app, así que puedes leer y orar sin conexión a internet. La conexión se usa solo para anuncios y para comprobar actualizaciones."
+    ]
+   ],
+   "seoTitle": "Oración Diaria — 45 oraciones para cada momento, lista y temporizador | Studio Bomi",
+   "seoDesc": "Lee 45 oraciones para nueve situaciones en cuatro idiomas, guarda tu lista de oración y notas de respuesta, pausa con un temporizador de oración en silencio y escucha las oraciones en voz alta. Racha, calendario de sellos 🙏, 4 temas de tarjeta. Los registros quedan en tu dispositivo.",
+   "keywords": [
+    "Oración Diaria",
+    "diario de oración",
+    "lista de oración",
+    "petición de oración",
+    "notas de respuesta",
+    "temporizador de oración",
+    "lectura de oración",
+    "TTS",
+    "oración de la mañana",
+    "oración de la noche",
+    "oración antes de comer",
+    "intercesión",
+    "recordatorio de oración",
+    "devoción",
+    "app cristiana",
+    "Daily Prayer",
+    "prayer journal",
+    "prayer list",
+    "com.triplej.dailyprayer"
+   ],
+   "langsLabel": "Coreano · English · 日本語 · Español",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

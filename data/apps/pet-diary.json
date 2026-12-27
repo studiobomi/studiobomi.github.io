@@ -1,0 +1,450 @@
+{
+ "id": "pet-diary",
+ "slug": "pet-diary",
+ "package": "com.triplej.petdiary",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.petdiary",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 13,
+ "schemaCategory": "LifestyleApplication",
+ "colors": [
+  "#1E7A5C",
+  "#FF9B7A"
+ ],
+ "icon": "assets/apps/pet-diary-icon.png",
+ "og": "assets/og/pet-diary-{loc}.png",
+ "privacy": "pet-diary-privacy.html",
+ "screenshots": [
+  "assets/shots/pet-diary/{loc}/01.webp",
+  "assets/shots/pet-diary/{loc}/02.webp",
+  "assets/shots/pet-diary/{loc}/03.webp",
+  "assets/shots/pet-diary/{loc}/04.webp"
+ ],
+ "categories": [
+  "pets"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-pet",
+  "daily-diary",
+  "daily-note",
+  "daily-quest"
+ ],
+ "releaseDate": "2026-12-25",
+ "version": "1.0.3",
+ "updatedAt": "2026-12-26",
+ "order": [
+  0,
+  1,
+  4,
+  5,
+  6
+ ],
+ "i18n": {
+  "ko": {
+   "name": "하루 펫다이어리",
+   "altName": "Daily Pet Diary",
+   "sub": "반려동물 산책·원터치 체크·사진 일기",
+   "tagline": "산책·밥·배변을 탭 한 번에, 사진 일기로 남기는 반려동물 일상 다이어리",
+   "short": "산책 타이머와 밥·물·배변 원터치 체크, 기분 스티커 6종 사진 일기, 주간·월간 통계까지. 기록과 사진은 기기 안에만 저장됩니다.",
+   "lead": "하루 펫다이어리는 강아지·고양이 등 반려동물의 매일을 한 권의 일기로 남기는 무료 반려동물 다이어리 앱입니다. 아침 밥부터 저녁 산책까지 탭 한 번으로 체크하고, 산책 타이머로 걸은 시간을 기록하고, 사진 한 장과 기분 스티커를 곁들인 사진 일기를 써 보세요. 달력에는 산책한 날과 일기 쓴 날, 그날의 기분이 귀엽게 쌓입니다. 회원가입도 로그인도 없고, 모든 기록과 사진은 기기에만 저장됩니다.",
+   "chips": [
+    "원터치 체크",
+    "산책 타이머",
+    "사진 일기"
+   ],
+   "problem": "반려동물과 보낸 산책 시간과 오늘 한 일을 매일 빠짐없이 남기기는 생각보다 번거롭습니다. 하루 펫다이어리는 밥·물·배변을 원터치로 체크하고, 산책 타이머와 사진 일기, 캘린더와 통계로 우리 아이의 하루를 귀엽게 꾸준히 기록하게 해 줍니다.",
+   "forWhom": [
+    "강아지·고양이와의 산책 시간과 오늘 한 일을 매일 남기고 싶은 보호자",
+    "밥·물·배변·양치 같은 매일 돌봄을 빠뜨리지 않고 챙기고 싶은 분",
+    "사진과 기분 스티커로 우리 아이의 하루를 귀엽게 기록하고 싶은 분"
+   ],
+   "features": [
+    [
+     "👆",
+     "오늘을 탭 한 번으로 — 원터치 체크",
+     "밥 · 물 · 배변 · 간식 · 양치 · 목욕·미용 6가지를 홈에서 한 번에 기록합니다. 배변은 정상·묽음·변비·소변 4가지 상태로 남겨 건강 흐름을 살펴보고, 오늘 남긴 체크·산책·일기는 시간순 타임라인에 모입니다."
+    ],
+    [
+     "🐕",
+     "산책 타이머 — 시작부터 기록까지",
+     "원터치 산책 시작 / 일시정지 / 계속 걷기 / 산책 종료 타이머로 걸은 시간을 기록합니다. 앱을 내려도 타임스탬프 기준으로 실제 시간이 이어지고, 종료할 때 메모·기분 스티커·산책 중 배변·날씨 태그를 함께 저장합니다."
+    ],
+    [
+     "📷",
+     "사진 일기 · 기분 스티커 6종",
+     "날짜별 제목·내용, 기분 스티커 6종(행복해요·신나요·편안해요·나른해요·걱정돼요·사랑해요), 사진 1장을 남깁니다. 사진은 Android 시스템 사진 선택기로 고른 한 장만 앱 안에 복사하며, 갤러리 전체 접근 권한을 요청하지 않습니다."
+    ],
+    [
+     "🗓️",
+     "달력에 쌓이는 하루",
+     "달력에서 산책한 날(🐾)과 일기 쓴 날(기분 스티커)을 한눈에 보고, 날짜를 누르면 그날의 원터치 체크와 산책 요약을 보여 줍니다. 제목·내용 검색과 기분 스티커 필터도 있습니다."
+    ],
+    [
+     "📊",
+     "통계 — 주간 · 월간",
+     "최근 7일(주간)과 주차별(월간) 산책 횟수·시간 막대 그래프, 총 산책 시간·하루 평균·연속 일수, 배변 요약(정상·묽음·변비·소변), 오늘 챙긴 일상, 기분 스티커 집계를 보여 줍니다."
+    ]
+   ],
+   "tips": [
+    "홈에서 밥·물·배변을 원터치로 체크하고, 산책 나가기 전에 시작을 눌러 돌아오면 종료·저장하세요.",
+    "사진 한 장과 기분 스티커로 오늘의 일기를 한 편 써 보세요. 캘린더와 통계에 매일이 차곡차곡 쌓입니다."
+   ],
+   "diffs": [
+    "밥·물·배변·간식·양치를 원터치로 체크하고, 산책은 타이머로 시간까지 기록해요.",
+    "사진 일기(기분 스티커 6종), 캘린더, 주간·월간 통계, 산책 리마인더(07:30·19:30)를 갖췄어요.",
+    "회원가입·로그인 없이 기록과 사진이 기기 안에만 저장돼요. 사진은 시스템 포토 피커로 고른 한 장만 사용하고 갤러리 권한은 요청하지 않아요."
+   ],
+   "faqs": [
+    [
+     "하루 펫다이어리는 어떤 앱인가요?",
+     "강아지·고양이 등 반려동물의 밥·물·배변 원터치 체크, 산책 타이머, 사진 일기를 한 권에 담는 무료 반려동물 다이어리 앱입니다. 회원가입이나 로그인 없이 바로 쓸 수 있고, 기록과 사진은 기기 안에만 저장됩니다."
+    ],
+    [
+     "하루 펫로그와 무엇이 다른가요?",
+     "하루 펫로그는 예방접종·약·몸무게·진료비를 관리하는 반려동물 건강수첩이고, 하루 펫다이어리는 매일의 산책·밥·배변 체크와 사진 일기에 집중한 일상 다이어리입니다. 두 앱은 서로 별개의 앱이며 함께 쓰면 더 좋습니다."
+    ],
+    [
+     "산책 타이머는 어떻게 동작하나요?",
+     "산책 시작을 누르면 타이머가 시작되고, 일시정지·계속 걷기·산책 종료를 오갈 수 있습니다. 경과 시간은 타임스탬프 기준이라 앱이 백그라운드로 가거나 꺼졌다 열려도 실제 시간이 그대로 이어지며, 종료할 때 메모·기분 스티커·산책 중 배변·날씨 태그를 함께 저장합니다."
+    ],
+    [
+     "산책 알림은 어떻게 받나요?",
+     "기본 아침 07:30·저녁 19:30 알림이 준비되어 있고, 최대 6개까지 추가해 매일 / 평일 / 주말 / 고른 요일로 반복할 수 있습니다. 알림을 켤 때 알림 권한과 Android의 [알람 및 리마인더] 설정을 안내하고, 허용하면 안내가 사라집니다."
+    ],
+    [
+     "원터치 체크에는 무엇이 있나요?",
+     "밥·물·배변·간식·양치·목욕·미용 6가지를 홈에서 탭 한 번으로 기록합니다. 배변은 정상·묽음·변비·소변 4가지 상태로 골라 남기고, 오늘 남긴 체크·산책·일기는 시간순 타임라인에 모입니다."
+    ]
+   ],
+   "seoTitle": "하루 펫다이어리 — 반려동물 산책·배변·사진 일기 | Studio Bomi",
+   "seoDesc": "산책 타이머, 밥·물·배변 원터치 체크, 기분 스티커 6종 사진 일기, 주간·월간 통계까지. 기록과 사진은 기기 안에만 저장되는 무료 반려동물 다이어리 앱.",
+   "keywords": [
+    "하루 펫다이어리",
+    "반려동물 다이어리",
+    "강아지 산책 기록",
+    "고양이 산책 기록",
+    "강아지 배변 기록",
+    "반려견 일기",
+    "애견 수첩",
+    "사진 일기",
+    "기분 스티커",
+    "산책 타이머",
+    "산책 알림",
+    "강아지 밥 기록",
+    "고양이 밥 기록",
+    "반려동물 체크리스트",
+    "강아지 일기장",
+    "Daily Pet Diary",
+    "pet diary",
+    "dog walk tracker",
+    "com.triplej.petdiary"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Pet Diary",
+   "altName": "하루 펫다이어리",
+   "sub": "Pet Diary · Walk Timer · Photo Journal",
+   "tagline": "One-tap checks and a walk timer for your pet's everyday life — kept in one photo diary",
+   "short": "Walk timer, one-tap meal, water and potty checks, a 6-mood-sticker photo diary, and weekly and monthly stats. Every record and photo stays on your device.",
+   "lead": "Daily Pet Diary is a free pet diary app that keeps your dog's or cat's everyday life in one journal. Log meals, water, potty, snacks, teeth brushing, and bath or grooming with a single tap, track every walk with a timer, and write a photo diary entry with a mood sticker. The calendar marks days with walks, days with diary entries, and the mood of each day. No sign-up or login — every record and photo stays on your device.",
+   "chips": [
+    "One-tap checks",
+    "Walk timer",
+    "Photo diary"
+   ],
+   "problem": "Recording every walk and everything your pet did today takes more effort than it should. Daily Pet Diary makes it effortless: one-tap meal, water and potty checks, a walk timer, a photo diary with mood stickers, and a calendar with weekly and monthly stats.",
+   "forWhom": [
+    "Pet owners who want to record every walk and what their dog or cat did today",
+    "Anyone who wants to stay on top of daily care like meals, water, potty and teeth",
+    "Anyone who wants to keep their pet's days in photos and mood stickers"
+   ],
+   "features": [
+    [
+     "👆",
+     "Today in one tap — one-touch checks",
+     "Log meal, water, potty, snack, teeth and bath or grooming from Home in one tap. Potty is saved as normal, soft, constipation or pee, and today's checks, walks and diary gather in a time-ordered timeline."
+    ],
+    [
+     "🐕",
+     "Walk timer — from start to saved walk",
+     "A one-touch Start walk / Pause / Resume / End walk timer records how long you walked. Elapsed time is timestamp-based, so it keeps counting even if the app goes to the background; when you finish, save a note, a mood sticker, potty during the walk and a weather tag."
+    ],
+    [
+     "📷",
+     "Photo diary · 6 mood stickers",
+     "Per-date title and text, one of 6 mood stickers (happy, excited, cozy, sleepy, worried, loving) and 1 photo. Photos use the Android system photo picker — only your chosen photo is copied into the app, with no gallery permission."
+    ],
+    [
+     "🗓️",
+     "Your days build up on the calendar",
+     "See days you walked (🐾) and days you wrote a diary (mood sticker) at a glance on the calendar, and tap a date to see that day's one-touch checks and walk summary. Search by title or text and filter by mood sticker."
+    ],
+    [
+     "📊",
+     "Stats — weekly and monthly",
+     "Bar charts of walk count and time for the last 7 days (weekly) and by week (monthly), total walk time, daily average, streak days, potty summary (normal, soft, constipation, pee), daily routine logged and mood sticker counts."
+    ]
+   ],
+   "tips": [
+    "Tick off meal, water and potty from Home in one tap, and tap Start before a walk to end and save it when you get back.",
+    "Write today's diary with one photo and a mood sticker — the calendar and stats build up a little every day."
+   ],
+   "diffs": [
+    "One-tap checks for meal, water, potty, snack and teeth, with a walk timer that records how long you walked.",
+    "Photo diary with 6 mood stickers, calendar, weekly and monthly stats, and walk reminders at 07:30 and 19:30.",
+    "No sign-up or login; records and photos stay on your device only. Photos use the Android system photo picker and no gallery permission is requested."
+   ],
+   "faqs": [
+    [
+     "What kind of app is Daily Pet Diary?",
+     "It is a free pet diary app that keeps your dog's or cat's one-touch meal, water and potty checks, walk timer and photo diary in one journal. No sign-up or login, and every record and photo stays on your device."
+    ],
+    [
+     "How is it different from Daily Pet Log?",
+     "Daily Pet Log is a pet health passport for vaccinations, medication, weight and vet costs. Daily Pet Diary focuses on everyday life — daily walks, one-touch checks and a photo diary. They are two separate apps and work well together."
+    ],
+    [
+     "How does the walk timer work?",
+     "Tap Start walk to begin, and pause, resume or end the walk at any time. Elapsed time is timestamp-based, so actual time keeps counting even if the app goes to the background or is closed and reopened. When you end a walk, save a note, a mood sticker, potty during the walk and a weather tag."
+    ],
+    [
+     "How do walk reminders work?",
+     "Two reminders at 07:30 and 19:30 are ready by default; you can add up to 6 and repeat daily, on weekdays, on weekends or on selected days. When you turn them on, the app explains notification permission and Android's [Alarms & reminders] setting, and the notice disappears once allowed."
+    ],
+    [
+     "What is in the one-touch checks?",
+     "Log meal, water, potty, snack, teeth and bath or grooming from Home in one tap. Potty is saved as one of 4 types — normal, soft, constipation or pee — and today's checks, walks and diary gather in a time-ordered timeline."
+    ]
+   ],
+   "seoTitle": "Daily Pet Diary — Walk, Potty & Photo Journal for Pets | Studio Bomi",
+   "seoDesc": "A walk timer, one-tap meal, water and potty checks, a 6-mood-sticker photo diary, and weekly and monthly stats. A free pet diary app where records and photos stay on your device.",
+   "keywords": [
+    "Daily Pet Diary",
+    "pet diary",
+    "dog walk tracker",
+    "cat walk tracker",
+    "puppy journal",
+    "kitten journal",
+    "pet potty log",
+    "dog feeding log",
+    "cat feeding log",
+    "photo diary for pets",
+    "mood sticker diary",
+    "walk timer",
+    "dog walk reminder",
+    "pet care checklist",
+    "pet journal",
+    "com.triplej.petdiary"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハルペットダイアリー",
+   "altName": "Daily Pet Diary",
+   "sub": "ペットの散歩・ワンタッチチェック・写真日記",
+   "tagline": "散歩・ごはん・うんちをタップ1回で、写真日記に残すペットの毎日ダイアリー",
+   "short": "散歩タイマーとごはん・水・トイレのワンタッチチェック、気分スタンプ6種の写真日記、週間・月間統計まで。記録と写真は端末内にのみ保存されます。",
+   "lead": "ハルペットダイアリーは、犬や猫などの毎日を1冊の日記に残す無料のペットダイアリーアプリです。朝ごはんから夜の散歩までタップ1回でチェックし、散歩タイマーで歩いた時間を記録し、写真1枚と気分スタンプを添えた写真日記を書いてみましょう。カレンダーには散歩した日、日記を書いた日、その日の気分がかわいく積み重なります。会員登録もログインもなく、記録と写真はすべて端末内にのみ保存されます。",
+   "chips": [
+    "ワンタッチチェック",
+    "散歩タイマー",
+    "写真日記"
+   ],
+   "problem": "犬や猫との散歩の時間や、今日やったことを毎日きちんと残すのは意外と大変です。ハルペットダイアリーは、ごはん・水・トイレなどをワンタッチでチェックし、散歩タイマーと写真日記、カレンダーと統計で、うちの子の毎日をかわいく続けて記録できます。",
+   "forWhom": [
+    "犬や猫との散歩時間と今日やったことを毎日残したい保護者の方",
+    "ごはん・水・トイレ・歯みがきなど毎日のケアを抜けなく管理したい方",
+    "写真と気分スタンプでうちの子の一日をかわいく記録したい方"
+   ],
+   "features": [
+    [
+     "👆",
+     "今日をワンタッチで — ワンタッチチェック",
+     "ごはん・水・トイレ・おやつ・歯みがき・シャンプーやグルーミングをホームからタップ1回で記録。トイレは普通・やわらかめ・便秘・おしっこで保存でき、今日のチェック・散歩・日記が時間順のタイムラインにまとまります。"
+    ],
+    [
+     "🐕",
+     "散歩タイマー — スタートから保存まで",
+     "スタート・一時停止・再開・終了のワンタッチタイマーで歩いた時間を記録します。経過時間は時刻ベースなのでアプリがバックグラウンドに回っても数え続け、終了時にメモ・気分スタンプ・散歩中のトイレ・天気タグを保存できます。"
+    ],
+    [
+     "📷",
+     "写真日記・気分スタンプ6種",
+     "日付ごとにタイトルと本文、6種の気分スタンプ（うれしい・わくわく・ほっこり・ねむい・心配・だいすき）と写真1枚を記録。写真はAndroidのシステムフォトピッカーを使い、選んだ1枚だけがアプリにコピーされ、ギャラリーの権限は不要です。"
+    ],
+    [
+     "🗓️",
+     "カレンダーに積み重なる毎日",
+     "カレンダーで散歩した日（🐾）と日記を書いた日（気分スタンプ）をひと目で確認でき、日付をタップするとその日のワンタッチチェックと散歩のまとめを見られます。タイトル・本文で検索し、気分スタンプで絞り込めます。"
+    ],
+    [
+     "📊",
+     "統計 — 週間・月間",
+     "直近7日（週間）と週ごと（月間）の散歩回数・時間の棒グラフ、合計散歩時間、1日平均、連続日数、トイレの内訳、毎日のルーティン記録、気分スタンプの回数を確認できます。"
+    ]
+   ],
+   "tips": [
+    "ホームからごはん・水・トイレをワンタッチでチェックし、散歩に出る前にスタートを押して、帰ったら終了して保存しましょう。",
+    "写真と気分スタンプで今日の日記を1つ書いてみましょう。カレンダーと統計で毎日が積み重なっていきます。"
+   ],
+   "diffs": [
+    "ごはん・水・トイレ・おやつ・歯みがきをワンタッチでチェックし、散歩はタイマーで時間まで記録できます。",
+    "写真日記（気分スタンプ6種）、カレンダー、週間・月間統計、散歩リマインダー（07:30・19:30）を備えています。",
+    "会員登録・ログインなしで、記録と写真は端末内にのみ保存されます。写真はシステムフォトピッカーで選んだ1枚だけを使い、ギャラリーの権限は求めません。"
+   ],
+   "faqs": [
+    [
+     "ハルペットダイアリーはどんなアプリですか？",
+     "犬や猫のごはん・水・トイレのワンタッチチェック、散歩タイマー、写真日記を1冊の日記にまとめる無料のペットダイアリーアプリです。会員登録・ログインなしで、記録と写真はすべて端末内にのみ保存されます。"
+    ],
+    [
+     "ハルペットログとの違いは何ですか？",
+     "ハルペットログは予防接種・薬・体重・診療費のためのペット健康パスポート、ハルペットダイアリーは毎日の散歩・ワンタッチチェック・写真日記に焦点を当てています。別々のアプリで、一緒に使うと便利です。"
+    ],
+    [
+     "散歩タイマーはどう動きますか？",
+     "スタートで始まり、いつでも一時停止・再開・終了できます。経過時間は時刻ベースなので、アプリがバックグラウンドに回ったり閉じて開き直しても実際の時間を数え続けます。終了時にメモ・気分スタンプ・散歩中のトイレ・天気タグを保存できます。"
+    ],
+    [
+     "散歩リマインダーはどう動きますか？",
+     "07:30と19:30の2つが既定で用意され、最大6つまで追加して毎日・平日・週末・曜日指定で繰り返せます。オンにすると通知の許可とAndroidのアラームとリマインダーの設定を案内し、許可すると案内が消えます。"
+    ],
+    [
+     "ワンタッチチェックには何がありますか？",
+     "ごはん・水・トイレ・おやつ・歯みがき・シャンプーやグルーミングをホームからタップ1回で記録できます。トイレは普通・やわらかめ・便秘・おしっこの4種で保存でき、今日のチェック・散歩・日記が時間順のタイムラインにまとまります。"
+    ]
+   ],
+   "seoTitle": "ハルペットダイアリー — ペットの散歩・トイレ・写真日記 | Studio Bomi",
+   "seoDesc": "散歩タイマー、ごはん・水・トイレのワンタッチチェック、気分スタンプ6種の写真日記、週間・月間統計まで。記録と写真は端末内にのみ保存される無料のペットダイアリーアプリ。",
+   "keywords": [
+    "ハルペットダイアリー",
+    "ペット 日記",
+    "犬 散歩 記録",
+    "猫 散歩 記録",
+    "犬 トイレ 記録",
+    "ペット 写真日記",
+    "気分スタンプ",
+    "散歩タイマー",
+    "散歩リマインダー",
+    "犬 ごはん 記録",
+    "ペット チェックリスト",
+    "Daily Pet Diary",
+    "pet diary",
+    "dog walk tracker",
+    "com.triplej.petdiary"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Diario de Mascotas",
+   "altName": "Daily Pet Diary",
+   "sub": "Diario de mascotas · Temporizador de paseo · Diario con fotos",
+   "tagline": "Marcas con un toque y un temporizador de paseo para el día a día de tu mascota, en un diario con fotos",
+   "short": "Temporizador de paseo, marcas con un toque de comida, agua y baño, diario con fotos y 6 stickers de ánimo, y estadísticas semanales y mensuales. Cada registro y foto queda en tu dispositivo.",
+   "lead": "Diario de Mascotas es una app de diario gratis que guarda el día a día de tu perro o gato en un solo cuaderno. Marca comida, agua, baño, premios, cepillado de dientes y baño o peluquería con un solo toque, mide cada paseo con un temporizador y escribe una entrada con foto y sticker de ánimo. El calendario señala los días de paseo, los días con diario y el ánimo de cada día. Sin registro ni inicio de sesión: cada registro y foto queda en tu dispositivo.",
+   "chips": [
+    "Marcas con un toque",
+    "Temporizador de paseo",
+    "Diario con fotos"
+   ],
+   "problem": "Llevar al día los paseos y lo que hizo tu perro o gato no es tan fácil como parece. Diario de Mascotas te permite marcar comida, agua y baño con un toque, medir los paseos con un temporizador, escribir un diario con fotos y verlo todo en el calendario y las estadísticas.",
+   "forWhom": [
+    "Dueños que quieren anotar cada paseo y lo que hizo su mascota hoy",
+    "Quien quiere estar al tanto de cuidados diarios como comida, agua, baño y dientes",
+    "Quien quiere guardar los días de su mascota con fotos y stickers de ánimo"
+   ],
+   "features": [
+    [
+     "👆",
+     "Hoy con un toque — marcas rápidas",
+     "Registra comida, agua, baño, premio, dientes y baño o peluquería desde Inicio con un toque. El baño se guarda como normal, blanda, estreñimiento u orina, y las marcas, paseos y diario de hoy se reúnen en una línea de tiempo por hora."
+    ],
+    [
+     "🐕",
+     "Temporizador de paseo — de inicio a guardado",
+     "Un temporizador de un toque Iniciar paseo / Pausar / Reanudar / Terminar registra cuánto caminasteis. El tiempo transcurrido se basa en la hora, así que sigue contando aunque la app pase a segundo plano; al terminar, guarda una nota, un sticker de ánimo, el baño durante el paseo y una etiqueta de clima."
+    ],
+    [
+     "📷",
+     "Diario con fotos · 6 stickers de ánimo",
+     "Título y texto por fecha, uno de los 6 stickers de ánimo (feliz, emocionado, acogedor, somnoliento, preocupado, cariñoso) y 1 foto. Las fotos usan el selector de fotos del sistema de Android: solo tu foto elegida se copia en la app, sin permiso de galería."
+    ],
+    [
+     "🗓️",
+     "Tus días se acumulan en el calendario",
+     "Mira de un vistazo los días de paseo (🐾) y los días con diario (sticker de ánimo) en el calendario, y toca una fecha para ver las marcas y el resumen de paseo de ese día. Busca por título o texto y filtra por sticker de ánimo."
+    ],
+    [
+     "📊",
+     "Estadísticas — semanales y mensuales",
+     "Gráficas de barras de paseos y tiempo de los últimos 7 días (semanal) y por semana (mensual), tiempo total de paseo, media diaria, racha de días, resumen de baño (normal, blanda, estreñimiento, orina), rutina diaria registrada y conteo de stickers de ánimo."
+    ]
+   ],
+   "tips": [
+    "Marca comida, agua y baño desde Inicio con un toque, y pulsa Iniciar antes de salir a pasear para terminar y guardar al volver.",
+    "Escribe el diario de hoy con una foto y un sticker de ánimo; el calendario y las estadísticas irán sumando cada día."
+   ],
+   "diffs": [
+    "Marcas con un toque de comida, agua, baño, premio y dientes, y un temporizador que mide la duración del paseo.",
+    "Diario con fotos (6 stickers de ánimo), calendario, estadísticas semanales y mensuales y recordatorios de paseo (07:30 y 19:30).",
+    "Sin registro ni inicio de sesión; registros y fotos quedan solo en tu dispositivo. La foto se elige con el selector del sistema de Android y no se piden permisos de galería."
+   ],
+   "faqs": [
+    [
+     "¿Qué tipo de app es Diario de Mascotas?",
+     "Es una app de diario gratis que reúne las marcas con un toque de comida, agua y baño, el temporizador de paseo y el diario con fotos de tu perro o gato. Sin registro ni inicio de sesión, y cada registro y foto queda en tu dispositivo."
+    ],
+    [
+     "¿En qué se diferencia de Registro de Mascotas?",
+     "Registro de Mascotas es un pasaporte de salud para vacunas, medicación, peso y gastos veterinarios. Diario de Mascotas se centra en el día a día: paseos, marcas con un toque y diario con fotos. Son dos apps separadas que funcionan muy bien juntas."
+    ],
+    [
+     "¿Cómo funciona el temporizador de paseo?",
+     "Toca Iniciar paseo para empezar y pausa, reanuda o termina cuando quieras. El tiempo transcurrido se basa en la hora, así que sigue contando aunque la app pase a segundo plano o se cierre y se vuelva a abrir. Al terminar, guarda una nota, un sticker de ánimo, el baño durante el paseo y una etiqueta de clima."
+    ],
+    [
+     "¿Cómo funcionan los recordatorios de paseo?",
+     "Dos recordatorios a las 07:30 y 19:30 están listos por defecto; puedes añadir hasta 6 y repetirlos a diario, entre semana, los fines de semana o en días concretos. Al activarlos, la app explica el permiso de notificaciones y el ajuste Alarmas y recordatorios de Android."
+    ],
+    [
+     "¿Qué incluyen las marcas con un toque?",
+     "Registra comida, agua, baño, premio, dientes y baño o peluquería desde Inicio con un toque. El baño se guarda como uno de 4 tipos —normal, blanda, estreñimiento u orina— y las marcas, paseos y diario de hoy se reúnen en una línea de tiempo por hora."
+    ]
+   ],
+   "seoTitle": "Diario de Mascotas — paseos, baño y diario con fotos | Studio Bomi",
+   "seoDesc": "Temporizador de paseo, marcas con un toque de comida, agua y baño, diario con fotos y 6 stickers de ánimo, y estadísticas semanales y mensuales. App de diario gratis donde los registros y fotos quedan en tu dispositivo.",
+   "keywords": [
+    "Diario de Mascotas",
+    "diario de mascotas",
+    "registro de paseo perro",
+    "registro de paseo gato",
+    "diario del perro",
+    "diario del gato",
+    "baño mascota registro",
+    "diario con fotos",
+    "stickers de ánimo",
+    "temporizador de paseo",
+    "recordatorio de paseo",
+    "comida perro registro",
+    "checklist mascota",
+    "Daily Pet Diary",
+    "pet diary",
+    "dog walk tracker",
+    "com.triplej.petdiary"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

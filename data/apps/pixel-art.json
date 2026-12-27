@@ -1,0 +1,422 @@
+{
+ "id": "pixel-art",
+ "slug": "pixel-art",
+ "package": "com.triplej.pixelartcolor",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.pixelartcolor",
+ "status": "live",
+ "isPublished": true,
+ "minAge": 3,
+ "schemaCategory": "GameApplication",
+ "colors": [
+  "#FF6B96",
+  "#FFB13D"
+ ],
+ "icon": "assets/apps/pixel-art-icon.png",
+ "og": "assets/og/pixel-art-{loc}.png",
+ "privacy": "pixel-art-privacy.html",
+ "screenshots": [
+  "assets/shots/pixel-art/{loc}/01.webp",
+  "assets/shots/pixel-art/{loc}/02.webp",
+  "assets/shots/pixel-art/{loc}/03.webp",
+  "assets/shots/pixel-art/{loc}/04.webp"
+ ],
+ "categories": [
+  "games"
+ ],
+ "popular": true,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "weapon-origami",
+  "daily-nonogram",
+  "daily-sudoku",
+  "daily-diary"
+ ],
+ "releaseDate": "2026-12-16",
+ "version": "1.1.0",
+ "updatedAt": "2026-12-24",
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  5
+ ],
+ "i18n": {
+  "ko": {
+   "name": "픽셀아트 숫자 색칠하기",
+   "altName": "Pixel Art Coloring",
+   "sub": "도트 컬러링",
+   "tagline": "숫자를 따라 칠하면 완성되는 25종 도트 컬러링",
+   "short": "숫자가 적힌 칸을 탭하거나 드래그해 색을 채우면 고양이·음식·판타지 도안이 알록달록한 픽셀아트로 완성됩니다.",
+   "lead": "숫자가 적힌 칸을 탭하거나 드래그해 색을 채우면 고양이, 음식, 판타지 도안이 알록달록한 픽셀아트로 완성됩니다. 아이의 집중력과 손놀림 발달부터 어른의 힐링 취미까지, 남녀노소 즐기는 무료 컬러링 앱입니다.",
+   "chips": [
+    "25종 도안",
+    "진행률 자동 저장",
+    "오프라인 색칠"
+   ],
+   "problem": "기다리는 시간이나 퇴근 후 짧은 여유에 손으로 무언가를 완성하는 집중이 필요할 때가 있습니다. 픽셀아트 숫자 색칠하기는 숫자를 따라 칸을 채우는 것만으로 도안이 완성되어, 아이부터 어른까지 부담 없이 몰입할 수 있습니다.",
+   "forWhom": [
+    "아이와 함께 집중력·소근육 발달 놀이를 찾는 부모님",
+    "퇴근 후 조용히 몰입할 힐링 취미를 원하는 분",
+    "도트·픽셀아트 감성을 좋아하는 분"
+   ],
+   "features": [
+    [
+     "🖼️",
+     "25종 픽셀 도안",
+     "동물 9종 · 음식 8종 · 판타지 8종, 16×16~20×20 크기의 도안 25가지를 실루엣 미리보기로 골라 칠합니다."
+    ],
+    [
+     "✏️",
+     "탭·드래그 연속 색칠",
+     "같은 숫자 칸을 문지르면 한꺼번에 칠해지고, 다음에 칠할 숫자를 하이라이트해 순서를 알려 줍니다."
+    ],
+    [
+     "💾",
+     "진행률 자동 저장 · 갤러리",
+     "색칠하다 잠시 나가도 진행률이 그대로 남아 이어서 할 수 있고, 완성한 그림은 내 갤러리에 보관됩니다."
+    ],
+    [
+     "🎉",
+     "완성 축하 이펙트",
+     "도안을 모두 칠하면 폭죽과 콘페티가 터지며 완성의 뿌듯함을 더합니다."
+    ],
+    [
+     "🌐",
+     "한국어·영어 자동 전환",
+     "기기 언어에 맞춰 한국어와 영어로 자동 전환되며, 인터넷 없이도 색칠할 수 있습니다."
+    ]
+   ],
+   "tips": [
+    "도안 목록에서 실루엣 미리보기를 보고 마음에 드는 그림을 고른 뒤, 다음에 칠할 숫자가 강조되는 칸부터 채워 보세요.",
+    "잘못 칠했다면 되돌리기로 바로 고치고, 막히면 힌트나 한 번에 칠하기를 활용해 끝까지 완성해 보세요."
+   ],
+   "diffs": [
+    "동물 9종·음식 8종·판타지 8종, 총 25종 도안을 16×16~20×20 픽셀 크기로 고를 수 있어요.",
+    "인터넷 연결 없이도 색칠할 수 있고, 진행률은 기기에 자동 저장돼요.",
+    "회원가입·로그인 없이 설치 직후 바로 시작하고, 만 3세 이상 어린이도 쓸 수 있는 G등급 광고로 운영돼요."
+   ],
+   "faqs": [
+    [
+     "설치하면 바로 칠할 수 있나요?",
+     "네. 픽셀아트 숫자 색칠하기는 무료로 내려받아 바로 시작할 수 있으며, 회원가입이나 로그인 없이 사용할 수 있습니다."
+    ],
+    [
+     "인터넷 없이도 사용할 수 있나요?",
+     "네. 도안과 진행률은 기기 안에 저장되어 오프라인에서도 색칠할 수 있습니다. 광고를 표시할 때만 인터넷 연결을 사용합니다."
+    ],
+    [
+     "아이가 봐도 괜찮은 앱인가요?",
+     "만 3세 이상을 포함한 전체이용가로 등록되어 있고, Google Play 가족 정책에 맞춘 광고 등급으로 운영됩니다."
+    ],
+    [
+     "어떤 기기에서 사용할 수 있나요?",
+     "안드로이드 기기에서 사용할 수 있으며, 현재 Google Play 배포본은 64비트(arm64) 기기용입니다."
+    ],
+    [
+     "개인정보를 수집하나요?",
+     "색칠 진행 정보는 기기 안에만 저장되며, 광고는 Google AdMob을 통해 제공됩니다. 자세한 내용은 개인정보처리방침에서 확인할 수 있습니다."
+    ]
+   ],
+   "seoTitle": "픽셀아트 숫자 색칠하기 — 숫자 따라 칠하는 도트 컬러링 | Studio Bomi",
+   "seoDesc": "숫자를 따라 칠하는 25종 픽셀 도안! 탭·드래그로 쉽게 색칠하고 진행률은 자동 저장. 한국어·영어 지원, 오프라인 색칠 가능한 무료 컬러링 앱.",
+   "keywords": [
+    "픽셀아트 색칠하기",
+    "숫자 색칠",
+    "픽셀 컬러링",
+    "도트 색칠",
+    "어린이 색칠놀이",
+    "컬러링북",
+    "힐링 색칠",
+    "색칠 앱",
+    "pixel art coloring",
+    "color by number",
+    "com.triplej.pixelartcolor"
+   ],
+   "langsLabel": "한국어 · English",
+   "audienceLabel": "만 3세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Pixel Art Coloring",
+   "altName": "픽셀아트 숫자 색칠하기",
+   "sub": "Color by Number · Dot Coloring",
+   "tagline": "25 pixel-art designs that come to life as you color by number",
+   "short": "Tap or drag numbered cells to fill in colors and complete cats, food, and fantasy designs as colorful pixel art.",
+   "lead": "Tap or drag numbered squares to fill them with color, and cats, food, and fantasy designs come to life as vibrant pixel art. From building focus and fine motor skills with kids to a relaxing hobby for adults, it is a free coloring app for all ages.",
+   "chips": [
+    "25 designs",
+    "Auto-saved progress",
+    "Offline coloring"
+   ],
+   "problem": "Sometimes you just need a small, focused task to fill a quiet moment — with a child, or after work. Pixel Art Coloring turns coloring by number into a finished picture, so anyone from kids to adults can settle in without any setup.",
+   "forWhom": [
+    "Parents looking for a focus and fine-motor-skill activity to enjoy with their kids",
+    "Anyone who wants a quiet, relaxing hobby to unwind after work",
+    "Fans of dot art and pixel-art aesthetics"
+   ],
+   "features": [
+    [
+     "🖼️",
+     "25 pixel-art designs",
+     "Choose from 25 designs — 9 animals, 8 foods, and 8 fantasy pieces, sized 16×16 to 20×20 — with a silhouette preview."
+    ],
+    [
+     "✏️",
+     "Tap and drag to color",
+     "Drag across cells with the same number to fill them all at once. The next number to color is highlighted so you always know what comes next."
+    ],
+    [
+     "💾",
+     "Auto-saved progress · Gallery",
+     "Step away midway and pick up right where you left off. Finished pictures are kept in your own gallery."
+    ],
+    [
+     "🎉",
+     "Completion celebration",
+     "Fill in every cell and enjoy fireworks and confetti to celebrate finishing the design."
+    ],
+    [
+     "🌐",
+     "Korean & English, automatically",
+     "The app switches between Korean and English to match your device language, and coloring works without an internet connection."
+    ]
+   ],
+   "tips": [
+    "Pick a design from the silhouette preview, then start with the number the app highlights as next.",
+    "If you color the wrong cell, undo it instantly; when you get stuck, use a hint or auto-fill to finish the picture."
+   ],
+   "diffs": [
+    "25 designs — 9 animals, 8 foods, 8 fantasy pieces — sized 16×16 to 20×20, chosen from a silhouette preview.",
+    "Coloring works offline, and your progress is saved on your device automatically.",
+    "No sign-up or login: start right after installing, with a G-rated ad setting suitable for children ages 3+."
+   ],
+   "faqs": [
+    [
+     "Can I start coloring right after installing?",
+     "Yes. Pixel Art Coloring is free to download and ready to use right away — no sign-up or login required."
+    ],
+    [
+     "Does it work without the internet?",
+     "Yes. Designs and progress are stored on your device, so you can color offline. An internet connection is used only to show ads."
+    ],
+    [
+     "Is it suitable for children?",
+     "The app is rated for everyone, including ages 3 and up, and runs with an ad content rating that follows Google Play's Families policy."
+    ],
+    [
+     "Which devices are supported?",
+     "It runs on Android devices. The current Google Play release supports 64-bit (arm64) devices."
+    ],
+    [
+     "Does it collect personal information?",
+     "Coloring progress stays on your device only, and ads are provided through Google AdMob. See the privacy policy for details."
+    ]
+   ],
+   "seoTitle": "Pixel Art Coloring — Color by Number Pixel Art | Studio Bomi",
+   "seoDesc": "25 pixel-art designs to color by number! Tap or drag to fill colors with auto-saved progress. Free coloring app with Korean & English support and offline play.",
+   "keywords": [
+    "pixel art coloring",
+    "color by number",
+    "pixel coloring",
+    "dot coloring",
+    "kids coloring game",
+    "coloring book",
+    "relaxing coloring",
+    "coloring app",
+    "com.triplej.pixelartcolor"
+   ],
+   "langsLabel": "Korean · English",
+   "audienceLabel": "Ages 3+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ピクセルアート 数字で色ぬり",
+   "altName": "Pixel Art Coloring",
+   "sub": "ドット絵の数字ぬりえ",
+   "tagline": "数字をたどって塗るだけで完成する25種のドット絵ぬりえ",
+   "short": "数字の書かれたマスをタップ・ドラッグして色を塗ると、ねこ・食べもの・ファンタジーの図案がカラフルなピクセルアートに仕上がります。",
+   "lead": "数字の書かれたマスをタップまたはドラッグして色を塗ると、ねこや食べもの、ファンタジーの図案が色鮮やかなピクセルアートになります。お子さまの集中力や手指の発達から大人のリラックス習慣まで、幅広い年代が楽しめる無料のぬりえアプリです。",
+   "chips": [
+    "25種の図案",
+    "進行状況を自動保存",
+    "オフラインで塗れる"
+   ],
+   "problem": "待ち時間や仕事のあとの少しの空き時間に、手を動かして何かを完成させる集中がほしいときがあります。ピクセルアート 数字で色ぬりは、数字どおりにマスを塗るだけで図案が完成するので、お子さまから大人まで気軽に没頭できます。",
+   "forWhom": [
+    "お子さまと一緒に集中力・手先の発達を育む遊びを探している保護者の方",
+    "仕事のあとに静かに没頭できるリラックス趣味がほしい方",
+    "ドット絵・ピクセルアートの雰囲気が好きな方"
+   ],
+   "features": [
+    [
+     "🖼️",
+     "25種のピクセル図案",
+     "どうぶつ9種・食べもの8種・ファンタジー8種、16×16〜20×20サイズの図案25種をシルエットのプレビューで選んで塗ります。"
+    ],
+    [
+     "✏️",
+     "タップ＆ドラッグで連続ぬり",
+     "同じ数字のマスをなぞるとまとめて塗れます。次に塗る数字がハイライトされるので、順番に迷いません。"
+    ],
+    [
+     "💾",
+     "進行状況を自動保存・ギャラリー",
+     "途中でやめても続きから再開でき、完成した絵はマイギャラリーに保存されます。"
+    ],
+    [
+     "🎉",
+     "完成をお祝いする演出",
+     "すべてのマスを塗り終えると花火と紙吹雪が舞い、完成の達成感を盛り上げます。"
+    ],
+    [
+     "🌐",
+     "韓国語・英語を自動切替",
+     "端末の言語に合わせて韓国語と英語が自動で切り替わり、インターネットなしでも塗れます。"
+    ]
+   ],
+   "tips": [
+    "図案リストのシルエットプレビューから好きな絵を選び、次に塗る数字が強調されたマスから塗ってみましょう。",
+    "塗り間違えたら元に戻すですぐ直せます。行き詰まったときはヒントやまとめて塗る機能を使って最後まで完成させましょう。"
+   ],
+   "diffs": [
+    "どうぶつ9種・食べもの8種・ファンタジー8種の計25種を、16×16〜20×20のサイズで選べます。",
+    "インターネットに接続しなくても塗れ、進行状況は端末に自動保存されます。",
+    "会員登録・ログインなしでインストール直後から始められ、3歳以上のお子さまも使えるG評価の広告設定で運営しています。"
+   ],
+   "faqs": [
+    [
+     "インストールしてすぐ塗れますか？",
+     "はい。ピクセルアート 数字で色ぬりは無料でダウンロードでき、会員登録やログインなしですぐに始められます。"
+    ],
+    [
+     "インターネットなしでも使えますか？",
+     "はい。図案と進行状況は端末に保存されるので、オフラインでも塗れます。インターネットは広告を表示するときだけ使います。"
+    ],
+    [
+     "子どもが使っても大丈夫ですか？",
+     "3歳以上を含む全年齢向けとして登録されており、Google Play のファミリーポリシーに沿った広告コンテンツ評価で運営しています。"
+    ],
+    [
+     "どの端末で使えますか？",
+     "Android 端末で使えます。現在の Google Play 配信版は64ビット（arm64）端末向けです。"
+    ],
+    [
+     "個人情報を収集しますか？",
+     "塗った進行状況は端末内にのみ保存され、広告は Google AdMob を通じて配信されます。詳しくはプライバシーポリシーをご覧ください。"
+    ]
+   ],
+   "seoTitle": "ピクセルアート 数字で色ぬり — 数字をたどって塗るドット絵ぬりえ | Studio Bomi",
+   "seoDesc": "数字をたどって塗る25種のドット絵図案。タップ・ドラッグで簡単に塗れて進行状況は自動保存。韓国語・英語対応、オフラインでも塗れる無料ぬりえアプリ。",
+   "keywords": [
+    "ピクセルアート",
+    "数字ぬりえ",
+    "塗り絵アプリ",
+    "ドット絵",
+    "色ぬり",
+    "子ども ぬりえ",
+    "大人 ぬりえ",
+    "カラーバイナンバー",
+    "pixel art coloring",
+    "com.triplej.pixelartcolor"
+   ],
+   "langsLabel": "韓国語 · English",
+   "audienceLabel": "3歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Pixel Art: colorear por números",
+   "altName": "Pixel Art Coloring",
+   "sub": "Colorear por números · Arte de puntos",
+   "tagline": "25 diseños de pixel art que cobran vida al colorear por números",
+   "short": "Toca o arrastra las casillas numeradas para rellenar colores y completar gatos, comidas y diseños de fantasía en pixel art.",
+   "lead": "Toca o arrastra los cuadrados numerados para darles color y verás cómo gatos, comidas y diseños de fantasía se convierten en pixel art vibrante. Desde estimular la concentración y la motricidad fina de los niños hasta un pasatiempo relajante para adultos: una app de colorear gratis para todas las edades.",
+   "chips": [
+    "25 diseños",
+    "Progreso guardado solo",
+    "Colorea sin conexión"
+   ],
+   "problem": "A veces apetece una tarea pequeña y absorbente para llenar un rato libre, con los niños o después del trabajo. Pixel Art: colorear por números convierte colorear por números en una imagen terminada, para que cualquiera, de niños a adultos, se concentre sin complicaciones.",
+   "forWhom": [
+    "Padres que buscan una actividad para estimular la concentración y la motricidad fina con sus hijos",
+    "Quien busca un pasatiempo tranquilo para desconectar después del trabajo",
+    "Fans del arte de puntos y la estética pixel art"
+   ],
+   "features": [
+    [
+     "🖼️",
+     "25 diseños pixel art",
+     "Elige entre 25 diseños: 9 animales, 8 comidas y 8 piezas de fantasía, de 16×16 a 20×20, con vista previa en silueta."
+    ],
+    [
+     "✏️",
+     "Toca y arrastra para colorear",
+     "Arrastra sobre casillas con el mismo número para rellenarlas de una vez. El siguiente número aparece resaltado para que sepas qué sigue."
+    ],
+    [
+     "💾",
+     "Progreso guardado · Galería",
+     "Si lo dejas a medias, retomas donde lo dejaste. Las imágenes terminadas se guardan en tu galería."
+    ],
+    [
+     "🎉",
+     "Celebración al completar",
+     "Al rellenar todas las casillas aparecen fuegos artificiales y confeti para celebrar el diseño terminado."
+    ],
+    [
+     "🌐",
+     "Coreano e inglés automático",
+     "La app cambia entre coreano e inglés según el idioma del dispositivo, y se puede colorear sin conexión."
+    ]
+   ],
+   "tips": [
+    "Elige un diseño por su vista previa en silueta y empieza por el número que la app resalta como siguiente.",
+    "Si te equivocas, deshaz al instante; si te atascas, usa una pista o el relleno automático para terminar."
+   ],
+   "diffs": [
+    "25 diseños (9 animales, 8 comidas, 8 de fantasía) de 16×16 a 20×20, elegidos con vista previa en silueta.",
+    "Funciona sin conexión y el progreso se guarda automáticamente en tu dispositivo.",
+    "Sin registro ni inicio de sesión: empieza al instalar, con publicidad de clasificación G apta para niños desde 3 años."
+   ],
+   "faqs": [
+    [
+     "¿Puedo empezar a colorear al instalar la app?",
+     "Sí. Pixel Art: colorear por números es gratis y se puede usar al momento, sin registro ni inicio de sesión."
+    ],
+    [
+     "¿Funciona sin internet?",
+     "Sí. Los diseños y el progreso se guardan en tu dispositivo, así que puedes colorear sin conexión. La conexión solo se usa para mostrar anuncios."
+    ],
+    [
+     "¿Es apta para niños?",
+     "Está clasificada para todos los públicos, incluidos niños de 3 años en adelante, y usa una clasificación de anuncios acorde con la política de Familias de Google Play."
+    ],
+    [
+     "¿En qué dispositivos funciona?",
+     "Funciona en dispositivos Android. La versión actual de Google Play es para dispositivos de 64 bits (arm64)."
+    ],
+    [
+     "¿Recopila información personal?",
+     "El progreso de coloreado se queda solo en tu dispositivo y los anuncios se muestran a través de Google AdMob. Consulta la política de privacidad para más detalles."
+    ]
+   ],
+   "seoTitle": "Pixel Art: colorear por números — Pixel art para colorear | Studio Bomi",
+   "seoDesc": "¡25 diseños de pixel art para colorear por números! Toca o arrastra para rellenar, con progreso guardado automáticamente. App gratis, en coreano e inglés, y sin conexión.",
+   "keywords": [
+    "pixel art",
+    "colorear por números",
+    "colorear pixel",
+    "arte de puntos",
+    "juego de colorear niños",
+    "libro para colorear",
+    "colorear relajante",
+    "app para colorear",
+    "com.triplej.pixelartcolor"
+   ],
+   "langsLabel": "Coreano · English",
+   "audienceLabel": "3 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}
