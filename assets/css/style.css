@@ -553,6 +553,9 @@ h1{font-size:clamp(29px,7.4vw,52px);line-height:1.17;letter-spacing:-.035em;font
   .lang-full{display:none}
 }
 @media (max-width:420px){
+  .hero-search input{font-size:13.5px}
+  .hero-search .btn{padding:10px 12px;font-size:13px}
+  .toolbar-search input{font-size:13.5px}
   .brand-text small{display:none}
   .brand-pill{display:none}
   .brand-logo{width:34px;height:34px}
