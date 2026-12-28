@@ -15,19 +15,26 @@
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;
 
+  // Load GA4 once, immediately on every page (home, category, list, about ...).
+  // gtag('config', ..., { send_page_view: true }) sends the initial page_view by itself,
+  // so sbTrack('page_view') must never be called separately (that would double-count).
+  function loadGa() {
+    if (!GA4_MEASUREMENT_ID || window.__sbGaLoaded) return;
+    window.__sbGaLoaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_MEASUREMENT_ID);
+    document.head.appendChild(s);
+    window.gtag('js', new Date());
+    window.gtag('config', GA4_MEASUREMENT_ID, { send_page_view: true });
+  }
+  loadGa();
+
   window.sbTrack = function (name, params) {
     params = params || {};
     var payload = Object.assign({ event: name }, params);
     if (GA4_MEASUREMENT_ID) {
-      if (!window.__sbGaLoaded) {
-        window.__sbGaLoaded = true;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_MEASUREMENT_ID);
-        document.head.appendChild(s);
-        window.gtag('js', new Date());
-        window.gtag('config', GA4_MEASUREMENT_ID, { send_page_view: true });
-      }
+      loadGa();
       window.gtag('event', name, params);
       return;
     }
