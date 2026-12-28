@@ -9,7 +9,7 @@
 
   // GA4 measurement ID. Leave empty until a GA4 property is connected:
   // with an empty ID no external request is made — events only go to dataLayer + console.
-  var GA4_MEASUREMENT_ID = '';
+  var GA4_MEASUREMENT_ID = 'G-65MNYLNFN3';
 
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
