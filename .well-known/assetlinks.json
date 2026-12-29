@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.triplej.petdiary",
+      "sha256_cert_fingerprints": [
+        "89:1D:FA:40:EC:49:DE:8D:CC:87:CF:CF:3D:8E:74:1C:36:EB:5C:81:19:1D:00:A8:C4:3B:4A:67:98:D6:60:5D"
+      ]
+    }
+  }
+]
