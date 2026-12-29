@@ -3,8 +3,8 @@
  "slug": "daily-diary",
  "package": "com.triplej.dailydiary",
  "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailydiary",
- "status": "review",
- "isPublished": false,
+ "status": "live",
+ "isPublished": true,
  "minAge": 13,
  "schemaCategory": "LifestyleApplication",
  "colors": [
@@ -34,7 +34,7 @@
  ],
  "releaseDate": "2026-12-23",
  "version": "1.0.0",
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-29",
  "order": 10,
  "i18n": {
   "ko": {

@@ -3,8 +3,8 @@
  "slug": "daily-quest",
  "package": "com.triplej.dailyquest",
  "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyquest",
- "status": "review",
- "isPublished": false,
+ "status": "live",
+ "isPublished": true,
  "minAge": 13,
  "schemaCategory": "ProductivityApplication",
  "colors": [
@@ -34,7 +34,7 @@
  ],
  "releaseDate": "2026-12-23",
  "version": "1.0.4",
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-29",
  "order": 9,
  "i18n": {
   "ko": {
