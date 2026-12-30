@@ -1,0 +1,420 @@
+{
+ "id": "daily-block-puzzle",
+ "slug": "daily-block-puzzle",
+ "package": "com.triplej.dailyblockpuzzle",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyblockpuzzle",
+ "status": "review",
+ "isPublished": false,
+ "minAge": 13,
+ "schemaCategory": "GameApplication",
+ "colors": [
+  "#C47A33",
+  "#3E8E7A"
+ ],
+ "icon": "assets/apps/daily-block-puzzle-icon.png",
+ "og": "assets/og/daily-block-puzzle-{loc}.png",
+ "privacy": "daily-block-puzzle-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-block-puzzle/{loc}/01.webp",
+  "assets/shots/daily-block-puzzle/{loc}/02.webp",
+  "assets/shots/daily-block-puzzle/{loc}/03.webp",
+  "assets/shots/daily-block-puzzle/{loc}/04.webp"
+ ],
+ "categories": [
+  "games"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-sudoku",
+  "daily-nonogram",
+  "daily-spot-diff",
+  "pixel-art"
+ ],
+ "releaseDate": "2026-12-30",
+ "version": "1.0.0",
+ "updatedAt": "2026-12-30",
+ "order": 21,
+ "i18n": {
+  "ko": {
+   "name": "하루 블록 퍼즐",
+   "altName": "Daily Block Puzzle",
+   "sub": "8×8 블록 퍼즐 · 오늘의 챌린지 · 무한 클래식",
+   "tagline": "한 손으로 즐기는 8×8 블록 퍼즐 — 조각을 놓아 줄을 지우고, 매일 새로운 오늘의 챌린지에 도전",
+   "short": "8×8 보드에 조각을 놓아 가로·세로 줄을 지우는 블록 퍼즐 두뇌 게임. 매일 같은 조각으로 겨루는 오늘의 챌린지, 끝까지 점수를 쌓는 무한 클래식, 콤보·올 클리어 보너스가 기다립니다.",
+   "lead": "하루 블록 퍼즐은 8×8 보드에 조각을 놓아 가로·세로 한 줄을 가득 채워 지우는 블록 퍼즐 두뇌 게임입니다. 매 라운드 3개씩 나오는 조각은 항상 세 개를 모두 놓을 수 있는 공정한 조합으로 준비되고, 놓을 자리가 없을 때까지 점수를 쌓는 무한 클래식과 날짜마다 같은 조각으로 겨루는 오늘의 챌린지를 즐길 수 있어요.",
+   "chips": [
+    "8×8 블록 퍼즐",
+    "오늘의 챌린지",
+    "무한 클래식·콤보"
+   ],
+   "problem": "잠깐의 빈 시간에 머리를 가볍게 쓰고 싶을 때, 규칙은 쉽고 매일 새로 할 이유가 있는 퍼즐이 필요합니다. 하루 블록 퍼즐은 8×8 보드에 조각을 놓아 줄을 지우는 단순한 규칙에 공정한 트레이, 콤보·올 클리어 보너스, 날짜마다 새로워지는 오늘의 챌린지와 도장 달력을 더했습니다.",
+   "forWhom": [
+    "한 손으로 짧게 즐길 수 있는 두뇌 퍼즐을 찾는 분",
+    "매일 같은 조건으로 최고 점수에 도전하는 오늘의 챌린지를 좋아하는 분",
+    "놓을 자리가 없을 때까지 점수를 쌓는 무한 클래식과 기록 갱신의 재미를 즐기는 분"
+   ],
+   "features": [
+    [
+     "🧩",
+     "8×8 블록 퍼즐 — 놓고, 채우고, 지우기",
+     "가로 한 줄 또는 세로 한 줄을 8칸 모두 채우면 그 줄이 사라져요. 조각을 손가락으로 끌면 살짝 위에 고스트가 떠서 놓일 자리를 보여 주고, 놓을 수 없으면 빨간 고스트로 알려 줍니다. 조각을 탭해 고른 뒤 보드 칸을 탭해도 놓을 수 있어요."
+    ],
+    [
+     "⚖️",
+     "공정한 트레이 — 37종 블록",
+     "매 라운드 3개의 조각은 항상 세 개를 모두 놓을 수 있는 공정한 조합으로 준비되고, 보드가 빡빡할수록 작은 조각의 가중치가 올라갑니다. 줄·칸 클리어는 물론, 트레이 3개를 모두 놓으면 올 클리어 +300점, 보드를 완전히 비우면 퍼펙트 클리어 +1000점!"
+    ],
+    [
+     "📅",
+     "오늘의 챌린지 — 날짜마다 같은 조각",
+     "오늘의 챌린지는 날짜(한국 시간 기준)로 정해지는 같은 순서의 조각으로 겨루고, 날짜마다 정해진 목표 점수(1,000~1,800점)를 넘기면 클리어! 클리어한 날에는 달력에 🧱 도장이 찍히고 연속 도전이 이어집니다. 하루에 몇 번이든 다시 도전할 수 있어요."
+    ],
+    [
+     "♾️",
+     "무한 클래식 — 최고 점수와 콤보",
+     "놓을 자리가 없을 때까지 최고 점수에 도전하는 무한 모드입니다. 놓은 칸 수만큼 기본 점수를 받고, 한 번에 여러 줄을 지우면 100 × n(n+1)/2 점, 연속으로 지우면 콤보 보너스가 붙습니다. 최고 점수·최고 콤보·최근 기록과 평균 점수를 기록 탭에서 확인해요."
+    ],
+    [
+     "↩️",
+     "Undo·이어하기·리롤과 공유 카드",
+     "마지막 수를 되돌리는 Undo, 게임 오버 시 광고를 보고 가장 붐비는 3×3 칸을 정리해 이어 가거나 트레이를 새로고침하는 리롤을 고를 수 있습니다. 점수와 최종 보드를 카드로 담아 친구에게 나눠 보낼 수도 있어요. 4가지 노트 테마(우드 크림·민트·미드나잇 네이비·베리 라벤더)를 지원합니다."
+    ]
+   ],
+   "tips": [
+    "오늘의 챌린지는 날짜마다 목표 점수가 정해져 있어요. 큰 줄보다 먼저 보드를 넓게 비워 두면 다음 조각을 놓을 자리가 많아져요.",
+    "막혀서 게임 오버가 되면 이어하기(가장 붐비는 3×3 칸 정리)와 리롤(새 조각 3개) 중 보드 상황에 맞는 쪽을 고르세요. 기록 탭에서 도장 달력과 연속 도전도 챙길 수 있어요."
+   ],
+   "diffs": [
+    "8×8 보드와 37종 블록, 항상 세 개를 모두 놓을 수 있는 공정한 트레이로 쌓아 가는 블록 퍼즐이에요.",
+    "날짜마다 같은 조각으로 겨루는 오늘의 챌린지와 도장 달력, 끝없이 점수를 쌓는 무한 클래식과 콤보 보너스를 담았어요.",
+    "Undo·이어하기·리롤 같은 선택지와 결과 공유 카드까지 갖췄고, 회원가입·로그인 없이 기록이 기기 안에만 저장돼요."
+   ],
+   "faqs": [
+    [
+     "점수는 어떻게 계산되나요?",
+     "놓은 칸 1칸마다 1점을 받고, 한 번에 n줄을 지우면 100 × n(n+1)/2점(1줄 100점 · 2줄 300점 · 3줄 600점 · 4줄 1000점)을 받습니다. 콤보 보너스(콤보 × 50), 트레이 3개를 모두 놓은 올 클리어 +300점, 보드를 완전히 비운 퍼펙트 클리어 +1000점이 더해져요."
+    ],
+    [
+     "오늘의 챌린지는 어떻게 정해지나요?",
+     "날짜(한국 시간 기준)를 씨앗으로 조각 순서와 목표 점수가 정해져 같은 날에는 누구나 같은 조각을 받습니다. 목표 점수를 넘기면 달력에 도장이 찍히고, 하루에 몇 번이든 다시 도전할 수 있어요."
+    ],
+    [
+     "기록은 어디에 저장되나요?",
+     "최고 점수, 도장 달력, 진행 중인 판, 설정은 기기 안에만 저장되며 외부 서버로 전송되지 않습니다. 앱을 지우거나 더보기 → 기록 초기화로 언제든 지울 수 있습니다."
+    ],
+    [
+     "인터넷 없이도 플레이할 수 있나요?",
+     "네. 블록 퍼즐 플레이와 기록 저장은 인터넷 없이 기기 안에서 이루어지며, 인터넷은 광고 표시와 앱 업데이트 확인에만 씁니다."
+    ],
+    [
+     "회원가입이나 로그인이 필요한가요?",
+     "아니요. 계정도 회원가입도 로그인도 없으며, 이름·전화번호·이메일 같은 개인정보를 수집하지 않습니다."
+    ]
+   ],
+   "seoTitle": "하루 블록 퍼즐 — 8×8 블록 퍼즐·오늘의 챌린지·무한 클래식 | Studio Bomi",
+   "seoDesc": "8×8 보드에 조각을 놓아 줄을 지우는 블록 퍼즐 두뇌 게임. 37종 블록과 공정한 트레이, 날짜마다 같은 조각으로 겨루는 오늘의 챌린지와 도장 달력, 콤보·올 클리어 보너스가 있는 무한 클래식.",
+   "keywords": [
+    "하루 블록 퍼즐",
+    "블록 퍼즐",
+    "블록 게임",
+    "퍼즐 게임",
+    "두뇌 퍼즐",
+    "8×8 블록",
+    "오늘의 챌린지",
+    "무한 클래식",
+    "블록 퍼즐 게임",
+    "Daily Block Puzzle",
+    "block puzzle",
+    "com.triplej.dailyblockpuzzle"
+   ],
+   "langsLabel": "한국어 · English · 日本語 · Español",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Block Puzzle",
+   "altName": "하루 블록 퍼즐",
+   "sub": "8×8 Block Puzzle · Daily Challenge · Endless Classic",
+   "tagline": "A one-handed 8×8 block puzzle — place pieces, clear lines and take on a fresh Daily Challenge every day",
+   "short": "An 8×8 block puzzle brain game: place pieces on the board and clear rows and columns. Take on the Daily Challenge with the same pieces for everyone each day, chase scores in Endless Classic, and rack up combo and All Clear bonuses.",
+   "lead": "Daily Block Puzzle is a block puzzle brain game where you place pieces on an 8×8 board and clear any row or column you fill. Each round deals 3 pieces in a fair set that can always all be placed; play Endless Classic to stack up score until nothing fits, or the Daily Challenge where everyone gets the same pieces each date.",
+   "chips": [
+    "8×8 block puzzle",
+    "Daily Challenge",
+    "Endless Classic & combos"
+   ],
+   "problem": "For a short brain break you want a puzzle with simple rules and a reason to come back every day. Daily Block Puzzle pairs the simple joy of clearing lines on an 8×8 board with a fair tray, combo and All Clear bonuses, a Daily Challenge that changes each date, and a stamp calendar.",
+   "forWhom": [
+    "Anyone looking for a brain puzzle to enjoy one-handed in short breaks",
+    "Anyone who likes a Daily Challenge with the same pieces for everyone each day",
+    "Anyone who enjoys chasing a high score in Endless Classic until nothing fits"
+   ],
+   "features": [
+    [
+     "🧩",
+     "8×8 block puzzle — place, fill, clear",
+     "Fill all 8 cells of a row or a column and that line clears. Drag a piece and a ghost floats just above the board to show where it lands; an unplaceable spot turns red. You can also tap a piece and tap a board cell to place it (touch-to-place)."
+    ],
+    [
+     "⚖️",
+     "Fair tray — 37 block shapes",
+     "Every round's 3 pieces are a fair set that can always all be placed, and the tighter the board gets the more weight smaller pieces receive. Clear lines and cells, place all 3 tray pieces for All Clear +300, and empty the board for Perfect Clear +1000!"
+    ],
+    [
+     "📅",
+     "Daily Challenge — same pieces every date",
+     "The Daily Challenge deals pieces in the same order for everyone, set by the date (Korea time), and beating the day's target score (1,000–1,800) clears it! Cleared days get a 🧱 stamp on the calendar and keep your streak going. You can retry as many times as you like each day."
+    ],
+    [
+     "♾️",
+     "Endless Classic — best score and combos",
+     "An endless mode where you chase your best score until no piece fits. You score 1 point per placed cell, 100 × n(n+1)/2 for clearing n lines at once, and a combo bonus for clearing lines back-to-back. Check best score, best combo, recent plays and average score on the Records tab."
+    ],
+    [
+     "↩️",
+     "Undo, continue, reroll and share card",
+     "Undo your last move, and at game over you can choose to watch an ad to continue after the busiest 3×3 area is cleared, or reroll the tray. Share your score and final board as a card, and pick from 4 themes (Wood Cream · Mint · Midnight Navy · Berry Lavender)."
+    ]
+   ],
+   "tips": [
+    "Each date's Daily Challenge has its own target score. Keep the board open rather than stuffing corners so the next pieces have room to land.",
+    "When the board jams and game over comes, choose continue (clear the busiest 3×3 area) or reroll (3 fresh pieces) to fit your board. The Records tab keeps your stamp calendar and streak."
+   ],
+   "diffs": [
+    "An 8×8 board, 37 block shapes and a fair tray that always lets you place all three pieces.",
+    "A Daily Challenge with the same pieces for everyone each date and a stamp calendar, plus Endless Classic with combo bonuses.",
+    "Undo, continue and reroll choices and a result share card — with no sign-up or login, records stay on your device only."
+   ],
+   "faqs": [
+    [
+     "How is the score calculated?",
+     "You get 1 point per placed cell, and clearing n lines at once scores 100 × n(n+1)/2 (1 line 100 · 2 lines 300 · 3 lines 600 · 4 lines 1,000). A combo bonus (combo × 50), All Clear +300 for placing all 3 tray pieces, and Perfect Clear +1000 for emptying the board are added on top."
+    ],
+    [
+     "How is the Daily Challenge set?",
+     "The date (Korea time) seeds the piece order and target score, so everyone gets the same pieces on the same day. Beat the target score to stamp the calendar, and retry as many times as you like each day."
+    ],
+    [
+     "Where are my records stored?",
+     "Best scores, the stamp calendar, the game in progress and settings are stored only on your device and are never sent to a server. You can delete them at any time by uninstalling the app or using More → Reset records."
+    ],
+    [
+     "Can I play without the internet?",
+     "Yes. Block puzzle play and records work on your device with no internet; the internet is used only for ads and the app update check."
+    ],
+    [
+     "Do I need to sign up or log in?",
+     "No. There is no account, sign-up or login, and the app does not collect personal information such as your name, phone number or email."
+    ]
+   ],
+   "seoTitle": "Daily Block Puzzle — 8×8 Block Puzzle, Daily Challenge & Endless Classic | Studio Bomi",
+   "seoDesc": "An 8×8 block puzzle brain game: place pieces and clear lines. 37 block shapes and a fair tray, a Daily Challenge with the same pieces each date and a stamp calendar, and Endless Classic with combo and All Clear bonuses.",
+   "keywords": [
+    "Daily Block Puzzle",
+    "block puzzle",
+    "block game",
+    "puzzle game",
+    "brain puzzle",
+    "8x8 block puzzle",
+    "Daily Challenge",
+    "Endless Classic",
+    "하루 블록 퍼즐",
+    "com.triplej.dailyblockpuzzle"
+   ],
+   "langsLabel": "Korean · English · Japanese · Spanish",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハルブロックパズル",
+   "altName": "Daily Block Puzzle",
+   "sub": "8×8 ブロックパズル・今日のチャレンジ・エンドレス クラシック",
+   "tagline": "片手で遊べる 8×8 ブロックパズル — ブロックを置いて列を消し、毎日新しくなる今日のチャレンジに挑戦",
+   "short": "8×8 ボードにブロックを置き、横・縦の列を消すブロックパズル脳トレゲーム。毎日同じブロックで挑む今日のチャレンジ、置ける場所がなくなるまでスコアを重ねるエンドレス クラシック、コンボ・オールクリアボーナスがあります。",
+   "lead": "ハルブロックパズルは、8×8 ボードにブロックを置き、横一列または縦一列をすべて埋めて消すブロックパズルの脳トレゲームです。毎ラウンド3個ずつ来るブロックは必ず3個とも置ける公平な組み合わせで、置ける場所がなくなるまでスコアを重ねるエンドレス クラシックと、日付ごとに同じブロックで挑む今日のチャレンジが楽しめます。",
+   "chips": [
+    "8×8 ブロックパズル",
+    "今日のチャレンジ",
+    "エンドレス クラシック・コンボ"
+   ],
+   "problem": "ちょっとした空き時間に頭を軽く使いたいとき、ルールはかんたんで毎日挑みたくなるパズルがほしいものです。ハルブロックパズルは、8×8 ボードにブロックを置いて列を消すシンプルなルールに、公平なトレイ、コンボ・オールクリアボーナス、日付ごとに新しくなる今日のチャレンジとスタンプカレンダーを加えました。",
+   "forWhom": [
+    "片手で短時間に楽しめる脳トレパズルを探している方",
+    "毎日同じ条件で最高スコアに挑む今日のチャレンジが好きな方",
+    "置ける場所がなくなるまでスコアを重ねるエンドレス クラシックと記録更新の楽しさを味わいたい方"
+   ],
+   "features": [
+    [
+     "🧩",
+     "8×8 ブロックパズル — 置いて、埋めて、消す",
+     "横一列または縦一列の8マスすべてを埋めるとその列が消えます。ブロックを指でドラッグすると少し上にゴーストが浮かんで置ける場所を示し、置けない場所は赤いゴーストで知らせます。ブロックをタップして選び、ボードのマスをタップして置くこともできます。"
+    ],
+    [
+     "⚖️",
+     "公平なトレイ — 37種のブロック",
+     "毎ラウンドの3個は必ず3個とも置ける公平な組み合わせで用意され、ボードが詰まるほど小さいブロックの重みが上がります。列・マスのクリアに加え、トレイの3個をすべて置くとオールクリア +300点、ボードを完全に空にするとパーフェクトクリア +1000点！"
+    ],
+    [
+     "📅",
+     "今日のチャレンジ — 日付ごとに同じブロック",
+     "今日のチャレンジは日付（韓国時間基準）で決まる同じ順番のブロックで挑み、日付ごとの目標スコア（1,000〜1,800点）を超えるとクリア！クリアした日にはカレンダーに🧱スタンプが押され、連続挑戦がつながります。1日に何度でも再挑戦できます。"
+    ],
+    [
+     "♾️",
+     "エンドレス クラシック — 最高スコアとコンボ",
+     "置ける場所がなくなるまで最高スコアに挑むエンドレスモードです。置いたマス1つにつき1点、一度に n 列消すと 100 × n(n+1)/2 点、続けて消すとコンボボーナスが付きます。最高スコア・最高コンボ・最近の記録・平均スコアは記録タブで確認できます。"
+    ],
+    [
+     "↩️",
+     "Undo・途中から続ける・リロール・共有カード",
+     "最後の一手を戻す Undo、ゲームオーバー時に広告を見て一番混んでいる3×3エリアを整理して続けるか、トレイを新しくするリロールを選べます。スコアと最終ボードをカードにして共有することもできます。ノートテーマ4種（ウッドクリーム・ミント・ミッドナイトネイビー・ベリーラベンダー）に対応します。"
+    ]
+   ],
+   "tips": [
+    "今日のチャレンジは日付ごとに目標スコアが決まっています。角を詰めるよりボードを広く空けておくと、次のブロックを置く場所が増えます。",
+    "ボードが詰まってゲームオーバーになったら、続ける（一番混んだ3×3エリアを整理）かリロール（新しい3個）をボードの状況に合わせて選びましょう。記録タブでスタンプカレンダーと連続挑戦も確認できます。"
+   ],
+   "diffs": [
+    "8×8 ボードと37種のブロック、必ず3個とも置ける公平なトレイで積み上げるブロックパズルです。",
+    "日付ごとに同じブロックで挑む今日のチャレンジとスタンプカレンダー、終わりなくスコアを重ねるエンドレス クラシックとコンボボーナスを入れました。",
+    "Undo・続ける・リロールの選択肢と結果共有カードまで備え、会員登録・ログインなしで記録は端末内にのみ保存されます。"
+   ],
+   "faqs": [
+    [
+     "スコアはどう計算されますか？",
+     "置いたマス1つにつき1点、一度に n 列消すと 100 × n(n+1)/2 点（1列100点・2列300点・3列600点・4列1000点）が入ります。コンボボーナス（コンボ × 50）、トレイの3個をすべて置いたオールクリア +300点、ボードを完全に空にしたパーフェクトクリア +1000点が加算されます。"
+    ],
+    [
+     "今日のチャレンジはどう決まりますか？",
+     "日付（韓国時間基準）を種にしてブロックの順番と目標スコアが決まり、同じ日はみんな同じブロックが来ます。目標スコアを超えるとカレンダーにスタンプが押され、1日に何度でも再挑戦できます。"
+    ],
+    [
+     "記録はどこに保存されますか？",
+     "最高スコア、スタンプカレンダー、進行中の盤、設定は端末内にのみ保存され、外部サーバーには送信されません。アプリを削除するか、その他 → 記録の初期化でいつでも消去できます。"
+    ],
+    [
+     "インターネットなしでも遊べますか？",
+     "はい。ブロックパズルのプレイと記録の保存はインターネットなしで端末内で行われ、インターネットは広告の表示とアプリの更新確認にだけ使います。"
+    ],
+    [
+     "会員登録やログインは必要ですか？",
+     "いいえ。アカウント・会員登録・ログインはなく、名前・電話番号・メールなどの個人情報を収集しません。"
+    ]
+   ],
+   "seoTitle": "ハルブロックパズル — 8×8 ブロックパズル・今日のチャレンジ・エンドレス クラシック | Studio Bomi",
+   "seoDesc": "8×8 ボードにブロックを置いて列を消すブロックパズル脳トレゲーム。37種のブロックと公平なトレイ、日付ごとに同じブロックで挑む今日のチャレンジとスタンプカレンダー、コンボ・オールクリアボーナス付きのエンドレス クラシック。",
+   "keywords": [
+    "ハルブロックパズル",
+    "ブロックパズル",
+    "ブロックゲーム",
+    "パズルゲーム",
+    "脳トレパズル",
+    "8×8 ブロック",
+    "今日のチャレンジ",
+    "エンドレス クラシック",
+    "Daily Block Puzzle",
+    "block puzzle",
+    "com.triplej.dailyblockpuzzle"
+   ],
+   "langsLabel": "韓国語 · English · 日本語 · Español",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Bloque Diario",
+   "altName": "Daily Block Puzzle",
+   "sub": "Puzle de bloques 8×8 · Reto del día · Clásico sin fin",
+   "tagline": "Un puzle de bloques 8×8 para una mano: coloca piezas, elimina líneas y afronta un Reto del día nuevo cada jornada",
+   "short": "Juego mental de puzle de bloques 8×8: coloca piezas en el tablero y elimina filas y columnas. Afronta el Reto del día con las mismas piezas para todos, suma puntos en Clásico sin fin y gana bonos de combo y de todo limpio.",
+   "lead": "Bloque Diario es un juego mental de puzle de bloques 8×8 en el que colocas piezas en el tablero y eliminas cualquier fila o columna que completes. Cada ronda reparte 3 piezas en un conjunto justo que siempre se pueden colocar todas; juega a Clásico sin fin para acumular puntos hasta que no quepa nada, o al Reto del día con las mismas piezas para todos cada fecha.",
+   "chips": [
+    "Puzle de bloques 8×8",
+    "Reto del día",
+    "Clásico sin fin y combos"
+   ],
+   "problem": "Para una pausa breve quieres un puzle con reglas sencillas y un motivo para volver cada día. Bloque Diario une la alegría simple de eliminar líneas en un tablero 8×8 con una bandeja justa, bonos de combo y de todo limpio, un Reto del día que cambia cada jornada y un calendario de sellos.",
+   "forWhom": [
+    "Quien busca un puzle mental para disfrutar con una mano en ratos cortos",
+    "Quien disfruta del Reto del día con las mismas piezas para todos cada jornada",
+    "Quien se divierte persiguiendo su mejor puntuación en Clásico sin fin hasta que no quepa nada"
+   ],
+   "features": [
+    [
+     "🧩",
+     "Puzle de bloques 8×8: coloca, completa, elimina",
+     "Si llenas las 8 casillas de una fila o de una columna, esa línea se elimina. Al arrastrar una pieza, un fantasma flota justo encima del tablero y muestra dónde caerá; si no cabe, se vuelve rojo. También puedes tocar una pieza y tocar una casilla para colocarla."
+    ],
+    [
+     "⚖️",
+     "Bandeja justa: 37 formas de bloque",
+     "Las 3 piezas de cada ronda forman un conjunto justo que siempre se puede colocar entero, y cuanto más lleno está el tablero más peso reciben las piezas pequeñas. Elimina líneas y casillas, coloca las 3 piezas de la bandeja para Todo limpio +300 y vacía el tablero para Limpieza perfecta +1000."
+    ],
+    [
+     "📅",
+     "Reto del día: las mismas piezas cada fecha",
+     "El Reto del día reparte las piezas en el mismo orden para todos, fijado por la fecha (hora de Corea), y superar la puntuación objetivo del día (1 000–1 800) lo completa. Los días completados reciben un sello 🧱 en el calendario y mantienen tu racha. Puedes reintentar todas las veces que quieras al día."
+    ],
+    [
+     "♾️",
+     "Clásico sin fin: mejor puntuación y combos",
+     "Un modo sin fin en el que buscas tu mejor puntuación hasta que no quepa ninguna pieza. Ganas 1 punto por casilla colocada, 100 × n(n+1)/2 por eliminar n líneas a la vez y una bonificación de combo por eliminar líneas seguidas. Consulta mejor puntuación, mejor combo, partidas recientes y media en la pestaña Registro."
+    ],
+    [
+     "↩️",
+     "Undo, continuar, relanzar y tarjeta para compartir",
+     "Deshaz tu última jugada y, al terminar la partida, elige ver un anuncio para continuar tras limpiar la zona 3×3 más llena o relanzar la bandeja. Comparte tu puntuación y tablero final en una tarjeta y elige entre 4 temas (Crema Madera · Menta · Azul Medianoche · Lavanda Berry)."
+    ]
+   ],
+   "tips": [
+    "El Reto del día tiene una puntuación objetivo propia para cada fecha. Mantén el tablero abierto en vez de atascar las esquinas para que las siguientes piezas tengan sitio.",
+    "Cuando el tablero se atasque y llegue el fin de partida, elige continuar (limpiar la zona 3×3 más llena) o relanzar (3 piezas nuevas) según tu tablero. La pestaña Registro guarda tu calendario de sellos y tu racha."
+   ],
+   "diffs": [
+    "Un tablero 8×8, 37 formas de bloque y una bandeja justa que siempre deja colocar las tres piezas.",
+    "Un Reto del día con las mismas piezas para todos cada fecha y calendario de sellos, más Clásico sin fin con bonos de combo.",
+    "Opciones de Undo, continuar y relanzar y una tarjeta para compartir; sin registro ni inicio de sesión, los registros quedan solo en tu dispositivo."
+   ],
+   "faqs": [
+    [
+     "¿Cómo se calcula la puntuación?",
+     "Ganas 1 punto por casilla colocada y, al eliminar n líneas a la vez, 100 × n(n+1)/2 (1 línea 100 · 2 líneas 300 · 3 líneas 600 · 4 líneas 1 000). Se suman la bonificación de combo (combo × 50), Todo limpio +300 por colocar las 3 piezas de la bandeja y Limpieza perfecta +1000 por vaciar el tablero."
+    ],
+    [
+     "¿Cómo se decide el Reto del día?",
+     "La fecha (hora de Corea) fija como semilla el orden de las piezas y la puntuación objetivo, así que todos reciben las mismas piezas el mismo día. Supera la puntuación objetivo para sellar el calendario y reintenta todas las veces que quieras al día."
+    ],
+    [
+     "¿Dónde se guardan mis registros?",
+     "Las mejores puntuaciones, el calendario de sellos, la partida en curso y los ajustes se guardan solo en tu dispositivo y nunca se envían a un servidor. Puedes borrarlos en cualquier momento desinstalando la app o con Más → Borrar registros."
+    ],
+    [
+     "¿Puedo jugar sin internet?",
+     "Sí. El juego y el guardado de registros funcionan en tu dispositivo sin internet; la conexión se usa solo para anuncios y para la comprobación de actualizaciones."
+    ],
+    [
+     "¿Necesito registrarme o iniciar sesión?",
+     "No. No hay cuenta, registro ni inicio de sesión, y la app no recopila datos personales como tu nombre, teléfono o correo."
+    ]
+   ],
+   "seoTitle": "Bloque Diario — Puzle de bloques 8×8, Reto del día y Clásico sin fin | Studio Bomi",
+   "seoDesc": "Juego mental de puzle de bloques 8×8: coloca piezas y elimina líneas. 37 formas y bandeja justa, Reto del día con las mismas piezas y calendario de sellos, y Clásico sin fin con bonos de combo y todo limpio.",
+   "keywords": [
+    "Bloque Diario",
+    "puzle de bloques",
+    "block puzzle",
+    "juego de bloques",
+    "puzle mental",
+    "puzle 8x8",
+    "Reto del día",
+    "Clásico sin fin",
+    "Daily Block Puzzle",
+    "com.triplej.dailyblockpuzzle"
+   ],
+   "langsLabel": "Coreano · English · 日本語 · Español",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

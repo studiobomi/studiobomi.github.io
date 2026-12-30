@@ -797,8 +797,8 @@ def build_apps(loc):
     ui = UI[loc]
     path = "apps/"
     url = loc_url(loc, path)
-    title = {"ko": "전체 앱 — Studio Bomi가 만든 안드로이드 앱 19종", "en": "All Apps — 19 Android Apps by Studio Bomi",
-             "ja": "すべてのアプリ — Studio Bomi のAndroidアプリ19種", "es": "Todas las apps — 19 apps de Android de Studio Bomi"}[loc]
+    title = {"ko": f"전체 앱 — Studio Bomi가 만든 안드로이드 앱 {TOTAL}종", "en": f"All Apps — {TOTAL} Android Apps by Studio Bomi",
+             "ja": f"すべてのアプリ — Studio Bomi のAndroidアプリ{TOTAL}種", "es": f"Todas las apps — {TOTAL} apps de Android de Studio Bomi"}[loc]
     desc = ui["appsLead"]
     jsonld = {
         "@context": "https://schema.org",

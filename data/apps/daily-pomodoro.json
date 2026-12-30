@@ -1,0 +1,426 @@
+{
+ "id": "daily-pomodoro",
+ "slug": "daily-pomodoro",
+ "package": "com.triplej.dailypomodoro",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailypomodoro",
+ "status": "review",
+ "isPublished": false,
+ "minAge": 13,
+ "schemaCategory": "ProductivityApplication",
+ "colors": [
+  "#D9483B",
+  "#FF9D6C"
+ ],
+ "icon": "assets/apps/daily-pomodoro-icon.png",
+ "og": "assets/og/daily-pomodoro-{loc}.png",
+ "privacy": "daily-pomodoro-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-pomodoro/{loc}/01.webp",
+  "assets/shots/daily-pomodoro/{loc}/02.webp",
+  "assets/shots/daily-pomodoro/{loc}/03.webp",
+  "assets/shots/daily-pomodoro/{loc}/04.webp"
+ ],
+ "categories": [
+  "productivity"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-note",
+  "daily-fasting",
+  "daily-workout-timer",
+  "daily-quest"
+ ],
+ "releaseDate": "2026-12-30",
+ "version": "1.0.1",
+ "updatedAt": "2026-12-30",
+ "order": 22,
+ "i18n": {
+  "ko": {
+   "name": "하루 뽀모도로",
+   "altName": "Daily Pomodoro",
+   "sub": "뽀모도로 타이머 · 25분 집중 · 백색소리·집중 기록",
+   "tagline": "25분 집중 타이머와 백색소리, 집중 기록을 모눈종이 두들 노트에 차곡차곡",
+   "short": "25분 뽀모도로 타이머와 빗소리 같은 백색소리, 오늘의 할 일·태그별 집중 기록. 모눈종이 두들 노트에 집중 시간이 차곡차곡 쌓이고, 기록은 기기 안에만 저장됩니다.",
+   "lead": "하루 뽀모도로는 25분 집중·5분 휴식의 리듬을 모눈종이 두들 노트에 담은 뽀모도로 타이머입니다. 공부 타이머, 집중 타이머, 백색소리를 한 앱에서 쓸 수 있어요. 오늘의 할 일을 한 줄로 적고 타이머를 시작하면 완료한 집중 시간이 날짜와 태그별로 쌓입니다.",
+   "chips": [
+    "25분 뽀모도로 타이머",
+    "백색소리 3종",
+    "할 일·태그별 집중 기록"
+   ],
+   "problem": "공부나 업무를 시작해도 시간을 정해 두지 않으면 집중이 흐트러지고, 얼마나 집중했는지 돌아보기 어렵습니다. 하루 뽀모도로는 25분 집중·5분 휴식 리듬, 상단 알림창 실시간 타이머, 오늘의 할 일과 태그별 기록, 백색소리로 집중 시간을 눈에 보이게 쌓아 줍니다.",
+   "forWhom": [
+    "25분 집중·5분 휴식 리듬으로 공부·업무 시간을 나눠 집중하고 싶은 분",
+    "빗소리 같은 백색소리를 들으며 공부하고 싶은 분",
+    "오늘 집중한 시간을 주간 그래프와 태그별 통계로 돌아보고 싶은 분"
+   ],
+   "features": [
+    [
+     "🍅",
+     "25분 뽀모도로 타이머 — 3모드와 프리셋 4종",
+     "집중·짧은 휴식·긴 휴식 3가지 모드와 원형 진행률 게이지. 15/5 가볍게 · 25/5 기본 · 45/10 깊게 · 50/10 몰입 프리셋과 직접 설정(집중 5~90분, 짧은 휴식 1~30분, 긴 휴식 5~60분)을 지원하고, 긴 휴식 주기와 자동 다음 라운드도 정할 수 있습니다."
+    ],
+    [
+     "📲",
+     "상단 알림창 실시간 타이머",
+     "앱을 내려도 상단 알림창과 잠금화면에 남은 시간이 초 단위로 줄어드는 카운트다운을 보여 줍니다. 알림의 일시정지·계속하기·초기화 버튼으로 앱을 열지 않고도 조작할 수 있고, 소리·진동 없이 배터리 부담을 줄였습니다."
+    ],
+    [
+     "✅",
+     "오늘의 할 일 — 한 줄로 적고 그 일에 집중",
+     "할 일을 한 줄로 입력(최대 60자, 하루 30개)하고 공부·업무·독서·운동·기타 태그를 붙여 완료 체크합니다. 할 일을 고르면 타이머에 표시되고, 그 일에 집중한 시간이 태그별로 쌓입니다."
+    ],
+    [
+     "📊",
+     "기록 탭 — 집중 시간 돌아보기",
+     "오늘 요약 3칸(집중 시간·휴식 시간·오늘의 뽀모도로), 연속 일수, 최근 7일 막대 그래프, 태그별 집중 시간과 날짜별 세션 목록을 확인합니다. 1분 이상 집중·휴식 후 중단하면 실제로 쓴 시간만 부분 기록으로 남고, 일시정지 상태는 바로 저장돼 이어서 하거나 저장하고 끝낼 수 있어요."
+    ],
+    [
+     "🎧",
+     "소리 탭 — 잔잔한 백색소리 3종",
+     "부드러운 빗소리 · 브라운 노이즈 · 포근한 모닥불을 인터넷 없이 기기에서 재생합니다. 미리 듣기, 볼륨 조절, 타이머 시작 시 자동 재생을 지원하고 노트 테마 4종(모눈 크림·민트 노트·네이비 보드·라벤더 다이어리)을 고를 수 있습니다."
+    ]
+   ],
+   "tips": [
+    "집중 탭에서 오늘의 할 일을 먼저 한 줄 적고 그 일을 골라 두면, 타이머에 표시되고 끝난 뒤 태그별 집중 시간이 자동으로 쌓여요.",
+    "집중이 잘 안 될 때는 소리 탭에서 빗소리나 모닥불 소리를 골라 '타이머 시작 시 자동 재생'을 켜 보세요. 상단 알림창 타이머로 앱을 내려도 남은 시간을 볼 수 있어요."
+   ],
+   "diffs": [
+    "25분 뽀모도로 타이머와 백색소리 3종, 할 일·태그별 집중 기록을 한 앱에 담았어요.",
+    "앱을 내려도 상단 알림창·잠금화면에서 초 단위로 줄어드는 타이머를 보고 일시정지·계속하기·초기화를 바로 조작할 수 있어요.",
+    "회원가입·로그인이 없고 타이머·기록·할 일·설정은 기기 안에만 저장돼요. 백색소리도 인터넷 없이 기기에서 재생됩니다."
+   ],
+   "faqs": [
+    [
+     "뽀모도로가 무엇인가요? 어떻게 쓰면 좋나요?",
+     "뽀모도로는 25분 집중하고 5분 쉬는 리듬을 반복하는 시간 관리 방법입니다. 하루 뽀모도로에서는 집중 탭에서 오늘 할 일을 고르고 25/5 기본 프리셋으로 시작한 뒤, 휴식 시간에는 잠깐 자리를 비우면 됩니다. 4세션마다 긴 휴식이 이어집니다."
+    ],
+    [
+     "앱을 내려도 타이머가 계속되나요?",
+     "네. 타이머를 시작하면 상단 알림창과 잠금화면에 남은 시간이 초 단위로 표시되고, 알림에서 바로 일시정지·계속하기·초기화를 할 수 있습니다. 신호가 오는 종료 시각에는 정확 알람으로 알려 줍니다."
+    ],
+    [
+     "집중 기록은 어디에 저장되나요?",
+     "집중·휴식 기록, 할 일, 설정은 기기 안에만 저장되며 외부 서버로 전송되지 않습니다. 앱을 지우거나 더보기 → 기록 초기화로 언제든 지울 수 있습니다."
+    ],
+    [
+     "회원가입이나 로그인이 필요한가요?",
+     "아니요. 계정도 회원가입도 로그인도 없으며, 이름·전화번호·이메일 같은 개인정보를 수집하지 않습니다."
+    ],
+    [
+     "백색소리는 인터넷이 필요한가요?",
+     "아니요. 빗소리·브라운 노이즈·모닥불 소리는 기기에 함께 담긴 자체 합성 소리라 인터넷 없이 재생됩니다."
+    ]
+   ],
+   "seoTitle": "하루 뽀모도로 — 25분 뽀모도로 타이머·백색소리·집중 기록 | Studio Bomi",
+   "seoDesc": "25분 뽀모도로 타이머와 빗소리 같은 백색소리 3종, 오늘의 할 일, 태그별 집중 기록과 주간 그래프. 상단 알림창 실시간 타이머와 정확 알람. 기록은 기기 안에만 저장되는 무료 집중 앱.",
+   "keywords": [
+    "하루 뽀모도로",
+    "뽀모도로",
+    "뽀모도로 타이머",
+    "포모도로",
+    "공부 타이머",
+    "집중 타이머",
+    "25분 타이머",
+    "백색소음",
+    "빗소리",
+    "집중 기록",
+    "공부 기록",
+    "타임트래커",
+    "Pomodoro timer",
+    "study timer",
+    "com.triplej.dailypomodoro"
+   ],
+   "langsLabel": "한국어 · English · 日本語 · Español",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Pomodoro",
+   "altName": "하루 뽀모도로",
+   "sub": "Pomodoro Timer · 25-Minute Focus · White Noise & Focus Log",
+   "tagline": "A 25-minute focus timer with white noise and focus logs, neatly written on a doodle grid notebook",
+   "short": "A 25-minute pomodoro timer, gentle white noise and a log of today's tasks and focus time by tag. Your focus minutes add up in a doodle grid notebook, and records stay on your device only.",
+   "lead": "Daily Pomodoro is a 25-minute pomodoro timer and focus timer wrapped in a calm doodle grid-paper notebook. Use it as a study timer, plan your day with one-line tasks, play gentle white noise, and watch your focus time add up by day and by tag.",
+   "chips": [
+    "25-minute pomodoro timer",
+    "3 white-noise sounds",
+    "Task & tag focus log"
+   ],
+   "problem": "Without set time blocks it is easy for study or work to drift, and hard to look back on how long you actually focused. Daily Pomodoro keeps the 25-minute focus and 5-minute break rhythm, an ongoing notification timer, today's tasks, tag-by-tag logs and white noise together so your focus time visibly stacks up.",
+   "forWhom": [
+    "Anyone who wants a pomodoro timer to split study and work into focused sessions",
+    "Anyone who wants to study with white noise such as gentle rain",
+    "Anyone who wants to review focus minutes in a weekly chart and by tag"
+   ],
+   "features": [
+    [
+     "🍅",
+     "25-minute pomodoro timer — 3 modes, 4 presets",
+     "Three modes (Focus, Short break, Long break) with a round progress ring. Presets 15/5 Light, 25/5 Classic, 45/10 Deep and 50/10 Immerse, plus custom times (focus 5–90 min, short break 1–30 min, long break 5–60 min), a long-break cycle and auto-next round."
+    ],
+    [
+     "📲",
+     "Live timer in the notification bar",
+     "Even with the app closed, the status bar and lock screen show a countdown ticking down by the second. Pause, resume and reset right from the notification, with no sound or vibration to save battery."
+    ],
+    [
+     "✅",
+     "Today's tasks — write one line and focus on it",
+     "Add a one-line task (up to 60 characters, 30 per day), tag it Study, Work, Reading, Exercise or Other and tick it off. Pick a task to show it on the timer, and focused time builds up by tag."
+    ],
+    [
+     "📊",
+     "History tab — look back on your focus",
+     "Today's summary in three boxes (focus time · rest time · pomodoros today), day streak, last 7 days bar chart, focus time by tag and a session list by date. Stopping after 1 minute or more saves the real time as a partial record, and a paused session is saved at once so you can resume or save and finish."
+    ],
+    [
+     "🎧",
+     "Sound tab — 3 gentle white noises",
+     "Gentle rain, brown noise and a cozy fireplace play from the device with no internet. Preview each sound, adjust the volume and auto-play when the timer starts, and pick one of 4 notebook themes (Grid Cream, Mint Note, Navy Board, Lavender Diary)."
+    ]
+   ],
+   "tips": [
+    "Write today's task in one line on the Focus tab and select it first — it shows on the timer, and when the session ends the time is tallied by tag automatically.",
+    "When focus is hard to find, pick rain or fireplace in the Sound tab and turn on auto-play when the timer starts. The notification bar timer keeps showing the time left even with the app closed."
+   ],
+   "diffs": [
+    "A 25-minute pomodoro timer, 3 white-noise sounds and a task and tag focus log, all in one app.",
+    "The notification bar and lock screen count down by the second, with pause, resume and reset right from the notification.",
+    "No sign-up or login, and timers, records, tasks and settings stay on your device only. White noise plays from the device with no internet."
+   ],
+   "faqs": [
+    [
+     "What is the pomodoro technique and how do I use it here?",
+     "Pomodoro is a time-management rhythm of 25 minutes of focus followed by a 5-minute break. In Daily Pomodoro, pick today's task on the Focus tab, start with the 25/5 Classic preset, and step away during the break. A long break follows every 4 sessions."
+    ],
+    [
+     "Does the timer keep running when I close the app?",
+     "Yes. When you start the timer, the notification bar and lock screen show the time left ticking by the second, with pause, resume and reset right in the notification. An exact alarm alerts you when the timer ends."
+    ],
+    [
+     "Where are my focus records stored?",
+     "Focus and rest records, tasks and settings are stored only on your device and never sent to a server. You can delete them any time by uninstalling the app or using More → Reset records."
+    ],
+    [
+     "Do I need to sign up or log in?",
+     "No. There is no account, sign-up or login, and the app does not collect personal information such as your name, phone number or email."
+    ],
+    [
+     "Does white noise need the internet?",
+     "No. Rain, brown noise and fireplace are synthesized and bundled on the device, so they play without an internet connection."
+    ]
+   ],
+   "seoTitle": "Daily Pomodoro — 25-Minute Focus Timer, White Noise & Focus Log | Studio Bomi",
+   "seoDesc": "A 25-minute pomodoro timer with 3 white-noise sounds, today's tasks, focus time by tag and a weekly chart. Live notification-bar timer and exact alarms. Records stay on your device — free focus app.",
+   "keywords": [
+    "Daily Pomodoro",
+    "pomodoro timer",
+    "focus timer",
+    "study timer",
+    "25 minute timer",
+    "white noise",
+    "rain sounds",
+    "brown noise",
+    "focus log",
+    "productivity timer",
+    "하루 뽀모도로",
+    "com.triplej.dailypomodoro"
+   ],
+   "langsLabel": "Korean · English · Japanese · Spanish",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハルポモドーロ",
+   "altName": "Daily Pomodoro",
+   "sub": "ポモドーロタイマー・25分集中・ホワイトノイズ・集中記録",
+   "tagline": "25分集中タイマーとホワイトノイズ、集中記録を方眼ノートのかわいい落書きに",
+   "short": "25分のポモドーロタイマーとやさしい雨音などのホワイトノイズ、今日のやること・タグ別の集中記録。方眼ノートに集中時間がコツコツ貯まり、記録は端末内にのみ保存されます。",
+   "lead": "ハルポモドーロは、25分集中・5分休憩のリズムを方眼ノート風のかわいいノートにまとめたポモドーロタイマーです。勉強タイマーや仕事の集中タイマーとして使え、ホワイトノイズも同じアプリで楽しめます。今日のやることを一行で書いてタイマーを始めると、完了した集中時間が日付とタグごとにコツコツ積み重なります。",
+   "chips": [
+    "25分ポモドーロタイマー",
+    "ホワイトノイズ3種",
+    "やること・タグ別の集中記録"
+   ],
+   "problem": "勉強や仕事を始めても時間を決めないと集中が途切れやすく、どれだけ集中したのか振り返りにくいものです。ハルポモドーロは、25分集中・5分休憩のリズム、通知バーのライブタイマー、今日のやることとタグ別の記録、ホワイトノイズで、集中時間を見える形で積み重ねます。",
+   "forWhom": [
+    "25分集中・5分休憩のリズムで勉強や仕事の時間を区切って集中したい方",
+    "やさしい雨音などのホワイトノイズを聞きながら勉強したい方",
+    "今日集中した時間を週間グラフとタグ別の集計で振り返りたい方"
+   ],
+   "features": [
+    [
+     "🍅",
+     "25分ポモドーロタイマー — 3モード・4プリセット",
+     "集中・短い休憩・長い休憩の3モードと円形の進捗リング。15/5 ライト・25/5 基本・45/10 ディープ・50/10 没頭のプリセットと、カスタム設定（集中5〜90分・短い休憩1〜30分・長い休憩5〜60分）、長い休憩の周期、自動で次のラウンドへ進む設定に対応します。"
+    ],
+    [
+     "📲",
+     "通知バーのライブタイマー",
+     "アプリを閉じても、通知バーとロック画面に残り時間が秒単位で減っていくカウントダウンを表示します。通知の一時停止・再開・リセットボタンからアプリを開かずに操作でき、音や振動を出さないのでバッテリーの負担も抑えます。"
+    ],
+    [
+     "✅",
+     "今日のやること — 一行で書いて、その作業に集中",
+     "やることを一行で追加（最大60文字・1日30個まで）し、勉強・仕事・読書・運動・その他のタグを付けてチェックします。やることを選ぶとタイマーに表示され、その作業の集中時間がタグ別に貯まります。"
+    ],
+    [
+     "📊",
+     "記録タブ — 積み重ねた集中を振り返る",
+     "今日のまとめ3枠（集中時間・休憩時間・今日のポモドーロ）、連続日数、直近7日の棒グラフ、タグ別の集中時間と日付ごとのセッション一覧を確認できます。1分以上集中・休憩してから止めると実際に使った時間だけ途中記録として残り、一時停止した状態はすぐ保存され、続けるか保存して終了を選べます。"
+    ],
+    [
+     "🎧",
+     "サウンドタブ — 穏やかなホワイトノイズ3種",
+     "やさしい雨音・ブラウンノイズ・心地よい焚き火をインターネット不要で端末内再生します。試聴、音量調整、タイマー開始時の自動再生に対応し、ノートテーマ4種（方眼クリーム・ミントノート・ネイビーボード・ラベンダーダイアリー）を選べます。"
+    ]
+   ],
+   "tips": [
+    "集中タブで今日のやることを先に一行書いて選んでおくと、タイマーに表示され、終わったあとにタグ別の集中時間が自動で貯まります。",
+    "集中できないときはサウンドタブで雨音や焚き火を選び、「タイマー開始時に自動再生」をオンにしてみましょう。通知バーのタイマーでアプリを閉じても残り時間が見えます。"
+   ],
+   "diffs": [
+    "25分ポモドーロタイマー、ホワイトノイズ3種、やること・タグ別の集中記録をひとつのアプリにまとめました。",
+    "アプリを閉じても通知バー・ロック画面で秒単位に減るタイマーが見え、通知から一時停止・再開・リセットをすぐ操作できます。",
+    "会員登録・ログインなしで、タイマー・記録・やること・設定は端末内にのみ保存されます。ホワイトノイズもインターネットなしで端末内再生です。"
+   ],
+   "faqs": [
+    [
+     "ポモドーロとは何ですか？どう使うとよいですか？",
+     "ポモドーロは25分集中して5分休むリズムを繰り返す時間管理の方法です。ハルポモドーロでは集中タブで今日のやることを選び、25/5 基本プリセットで始め、休憩時間には少し席を外します。4セッションごとに長い休憩が入ります。"
+    ],
+    [
+     "アプリを閉じてもタイマーは続きますか？",
+     "はい。タイマーを始めると通知バーとロック画面に残り時間が秒単位で表示され、通知からそのまま一時停止・再開・リセットができます。終了時刻には正確アラームでお知らせします。"
+    ],
+    [
+     "集中記録はどこに保存されますか？",
+     "集中・休憩の記録、やること、設定は端末内にのみ保存され、外部サーバーには送信されません。アプリを削除するか、その他 → 記録の初期化でいつでも消去できます。"
+    ],
+    [
+     "会員登録やログインは必要ですか？",
+     "いいえ。アカウント・会員登録・ログインはなく、名前・電話番号・メールなどの個人情報を収集しません。"
+    ],
+    [
+     "ホワイトノイズにインターネットは必要ですか？",
+     "いいえ。雨音・ブラウンノイズ・焚き火の音は端末に同梱した自前合成音なので、インターネットなしで再生できます。"
+    ]
+   ],
+   "seoTitle": "ハルポモドーロ — 25分ポモドーロタイマー・ホワイトノイズ・集中記録 | Studio Bomi",
+   "seoDesc": "25分のポモドーロタイマーと雨音などのホワイトノイズ3種、今日のやること、タグ別の集中記録と週間グラフ。通知バーのライブタイマーと正確なアラーム。記録は端末内にのみ保存される無料の集中アプリ。",
+   "keywords": [
+    "ハルポモドーロ",
+    "ポモドーロ",
+    "ポモドーロタイマー",
+    "勉強タイマー",
+    "集中タイマー",
+    "25分タイマー",
+    "ホワイトノイズ",
+    "雨音",
+    "集中記録",
+    "勉強記録",
+    "Daily Pomodoro",
+    "com.triplej.dailypomodoro"
+   ],
+   "langsLabel": "韓国語 · English · 日本語 · Español",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Daily Pomodoro",
+   "altName": "하루 뽀모도로",
+   "sub": "Temporizador pomodoro · Enfoque de 25 min · Ruido blanco y registro",
+   "tagline": "Temporizador de enfoque de 25 minutos con ruido blanco y registro, en un cuaderno de cuadrícula",
+   "short": "Temporizador pomodoro de 25 minutos, ruido blanco suave y registro de las tareas de hoy y del tiempo de enfoque por etiqueta. Los minutos se acumulan en un cuaderno de cuadrícula y todo queda en tu dispositivo.",
+   "lead": "Daily Pomodoro es un temporizador pomodoro de 25 minutos y un temporizador de enfoque dentro de un cuaderno con cuadrícula estilo doodle. Úsalo como temporizador de estudio, anota tus tareas de hoy en una línea, reproduce ruido blanco suave y mira cómo se acumulan tus minutos de concentración por día y por etiqueta.",
+   "chips": [
+    "Temporizador de 25 min",
+    "3 sonidos de ruido blanco",
+    "Registro por tarea y etiqueta"
+   ],
+   "problem": "Sin bloques de tiempo definidos, el estudio o el trabajo se dispersa y cuesta ver cuánto enfoque real tuviste. Daily Pomodoro reúne el ritmo de 25 minutos de enfoque y 5 de descanso, un temporizador vivo en la barra de notificaciones, las tareas de hoy, registros por etiqueta y ruido blanco para que tu tiempo de enfoque se vea acumulado.",
+   "forWhom": [
+    "Quien quiere un temporizador pomodoro para dividir el estudio y el trabajo en sesiones de enfoque",
+    "Quien quiere estudiar con ruido blanco, como lluvia suave",
+    "Quien quiere revisar sus minutos de concentración en una gráfica semanal y por etiqueta"
+   ],
+   "features": [
+    [
+     "🍅",
+     "Temporizador de 25 min — 3 modos y 4 presets",
+     "Tres modos (Concentración, Descanso corto, Descanso largo) con un anillo de progreso. Presets 15/5 Ligero, 25/5 Básico, 45/10 Profundo y 50/10 Inmersión, más tiempos personalizados (enfoque 5–90 min, descanso corto 1–30 min, descanso largo 5–60 min), ciclo de descanso largo y siguiente ronda automática."
+    ],
+    [
+     "📲",
+     "Temporizador vivo en la barra de notificaciones",
+     "Aunque cierres la app, la barra de estado y la pantalla de bloqueo muestran la cuenta atrás segundo a segundo. Pausa, continúa o reinicia desde la propia notificación, sin sonido ni vibración para ahorrar batería."
+    ],
+    [
+     "✅",
+     "Tareas de hoy — escribe una línea y concéntrate en ella",
+     "Añade una tarea de una línea (hasta 60 caracteres, 30 al día), etiquétala como Estudio, Trabajo, Lectura, Ejercicio u Otros y márcala. Elige una tarea para verla en el temporizador y el tiempo se acumula por etiqueta."
+    ],
+    [
+     "📊",
+     "Pestaña Historial — repasa tu concentración",
+     "Resumen de hoy en tres recuadros (tiempo de enfoque · descanso · pomodoros de hoy), racha de días, gráfica de barras de los últimos 7 días, tiempo por etiqueta y lista de sesiones por fecha. Si te detienes tras 1 minuto o más, el tiempo real se guarda como registro parcial; la pausa se guarda al instante para continuar o guardar y terminar."
+    ],
+    [
+     "🎧",
+     "Pestaña Sonido — 3 ruidos blancos suaves",
+     "Lluvia suave, ruido marrón y chimenea acogedora suenan desde el dispositivo sin internet. Escucha una vista previa, ajusta el volumen y actívalos al iniciar el temporizador, y elige uno de los 4 temas de cuaderno (Cuadrícula Crema, Nota Menta, Tablero Marino, Diario Lavanda)."
+    ]
+   ],
+   "tips": [
+    "Escribe primero la tarea de hoy en una línea en la pestaña Concentración y selecciónala: aparecerá en el temporizador y, al terminar, el tiempo se suma por etiqueta automáticamente.",
+    "Si te cuesta concentrarte, elige lluvia o chimenea en la pestaña Sonido y activa la reproducción automática al iniciar el temporizador. El temporizador de la barra de notificaciones sigue mostrando el tiempo aunque cierres la app."
+   ],
+   "diffs": [
+    "Temporizador pomodoro de 25 minutos, 3 sonidos de ruido blanco y registro de enfoque por tarea y etiqueta, todo en una app.",
+    "La barra de notificaciones y la pantalla de bloqueo descuentan segundo a segundo, con pausa, continuar y reiniciar desde la notificación.",
+    "Sin registro ni inicio de sesión: temporizador, registros, tareas y ajustes quedan solo en tu dispositivo. El ruido blanco suena sin internet."
+   ],
+   "faqs": [
+    [
+     "¿Qué es el pomodoro y cómo lo uso aquí?",
+     "El pomodoro es un método de gestión del tiempo que alterna 25 minutos de concentración con 5 de descanso. En Daily Pomodoro, elige la tarea de hoy en la pestaña Concentración, empieza con el preset 25/5 Básico y aléjate un momento en el descanso. Cada 4 sesiones llega un descanso largo."
+    ],
+    [
+     "¿El temporizador sigue corriendo si cierro la app?",
+     "Sí. Al iniciar el temporizador, la barra de notificaciones y la pantalla de bloqueo muestran el tiempo restante segundo a segundo, con pausa, continuar y reiniciar en la notificación. Una alarma exacta te avisa cuando termina."
+    ],
+    [
+     "¿Dónde se guardan mis registros de enfoque?",
+     "Los registros de enfoque y descanso, las tareas y los ajustes se guardan solo en tu dispositivo y nunca se envían a un servidor. Puedes borrarlos en cualquier momento desinstalando la app o con Más → Borrar registros."
+    ],
+    [
+     "¿Necesito registrarme o iniciar sesión?",
+     "No. No hay cuenta, registro ni inicio de sesión, y la app no recopila datos personales como tu nombre, teléfono o correo."
+    ],
+    [
+     "¿El ruido blanco necesita internet?",
+     "No. La lluvia, el ruido marrón y la chimenea están sintetizados e incluidos en el dispositivo, así que suenan sin conexión."
+    ]
+   ],
+   "seoTitle": "Daily Pomodoro — Temporizador de enfoque 25 min, ruido blanco y registro | Studio Bomi",
+   "seoDesc": "Temporizador pomodoro de 25 minutos con 3 sonidos de ruido blanco, tareas de hoy, enfoque por etiqueta y gráfica semanal. Temporizador vivo en la barra de notificaciones y alarmas exactas. Todo queda en tu dispositivo.",
+   "keywords": [
+    "Daily Pomodoro",
+    "temporizador pomodoro",
+    "temporizador de enfoque",
+    "temporizador de estudio",
+    "temporizador de 25 minutos",
+    "ruido blanco",
+    "sonido de lluvia",
+    "ruido marrón",
+    "registro de enfoque",
+    "com.triplej.dailypomodoro"
+   ],
+   "langsLabel": "Coreano · English · 日本語 · Español",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

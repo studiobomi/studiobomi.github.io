@@ -1,0 +1,427 @@
+{
+ "id": "daily-workout-timer",
+ "slug": "daily-workout-timer",
+ "package": "com.triplej.dailyworkouttimer",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyworkouttimer",
+ "status": "review",
+ "isPublished": false,
+ "minAge": 13,
+ "schemaCategory": "HealthApplication",
+ "colors": [
+  "#D9542F",
+  "#3AC68E"
+ ],
+ "icon": "assets/apps/daily-workout-timer-icon.png",
+ "og": "assets/og/daily-workout-timer-{loc}.png",
+ "privacy": "daily-workout-timer-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-workout-timer/{loc}/01.webp",
+  "assets/shots/daily-workout-timer/{loc}/02.webp",
+  "assets/shots/daily-workout-timer/{loc}/03.webp",
+  "assets/shots/daily-workout-timer/{loc}/04.webp"
+ ],
+ "categories": [
+  "daily"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-pomodoro",
+  "daily-fasting",
+  "daily-health",
+  "daily-note"
+ ],
+ "releaseDate": "2026-12-30",
+ "version": "1.0.0",
+ "updatedAt": "2026-12-30",
+ "order": 23,
+ "i18n": {
+  "ko": {
+   "name": "하루 운동타이머",
+   "altName": "Daily Workout Timer",
+   "sub": "타바타·HIIT 인터벌 타이머 · 세트 휴식 · 플랭크 · 운동 기록",
+   "tagline": "준비 → 운동 → 휴식 → 세트를 큰 숫자와 색연필 색으로 알려 주는 인터벌 운동 타이머",
+   "short": "타바타·HIIT·세트 휴식·플랭크·스트레칭 인터벌 운동 타이머. 준비·운동·휴식·세트를 큰 숫자와 정확한 알림으로 알려 주고, 나만의 루틴과 운동·휴식 기록을 기기 안에 차곡차곡 남깁니다.",
+   "lead": "하루 운동타이머는 준비 → 운동 → 휴식 → 세트 순서를 큰 숫자와 색연필 색으로 알려 주는 인터벌 운동 타이머입니다. 타바타 타이머, HIIT 타이머, 세트 휴식 타이머, 플랭크 타이머를 한 앱에서 골라 쓰고, 나만의 루틴을 만들어 모눈종이 두들 노트에 운동 시간과 휴식 시간을 차곡차곡 기록할 수 있어요.",
+   "chips": [
+    "타바타·HIIT·플랭크 프리셋",
+    "나만의 루틴 만들기",
+    "운동·휴식 시간 기록"
+   ],
+   "problem": "20초 운동·10초 휴식 같은 인터벌 운동은 시간을 세는 데 정신이 팔리기 쉽고, 세트 사이에 몇 초 남았는지 자꾸 흐려집니다. 하루 운동타이머는 단계마다 색이 바뀌는 큰 진행률 게이지와 신호음·진동·정확 알림으로 시간을 대신 세어 주고, 운동과 휴식 시간을 따로 기록해 줍니다.",
+   "forWhom": [
+    "20초 운동·10초 휴식 같은 타바타 타이머로 짧고 굵게 운동하고 싶은 분",
+    "HIIT·인터벌 운동의 준비·운동·휴식 시간을 정확히 재고 싶은 분",
+    "근력 운동 세트 사이 60·90·120초 휴식과 플랭크 30·60·90초를 챙기고 싶은 분"
+   ],
+   "features": [
+    [
+     "⏱️",
+     "준비 → 운동 → 휴식 → 세트 인터벌 타이머",
+     "단계마다 색연필 색이 바뀌는 원형 진행률 게이지(준비 버터 · 운동 민트 · 휴식 스카이 · 완료 코랄)와 큰 남은 시간, 지금 단계(운동 · 3/8 세트), 다음 단계 안내를 보여 줍니다. 아령 시바견 마스코트가 단계마다 응원하고, 시작·일시정지·건너뛰기·초기화로 조작합니다."
+    ],
+    [
+     "🏋️",
+     "기본 프리셋 5종 — 타바타·HIIT·세트 휴식·플랭크·스트레칭",
+     "타바타(준비 10초 · 운동 20초 · 휴식 10초 × 8세트, 4분), HIIT(10초 · 40초 · 20초 × 6세트), 세트 휴식(운동 30초 · 휴식 60/90/120초 × 5세트), 플랭크(30/60/90초 × 3세트), 스트레칭(5초 · 30초 · 10초 × 6세트)을 카드에서 골라 타이머에 담습니다."
+    ],
+    [
+     "🛠️",
+     "나만의 루틴 만들기",
+     "이름(24자), 준비 0~120초, 운동 5~600초, 휴식 0~600초, 세트 1~50을 정해 나만의 루틴을 만들고 수정·삭제할 수 있습니다(최대 30개). 세트 휴식과 플랭크는 칩으로 시간을 바로 바꿀 수 있고, 루틴은 이 기기에만 저장됩니다."
+    ],
+    [
+     "📈",
+     "기록 탭 — 운동 시간과 휴식 시간을 따로",
+     "오늘 요약 3칸(운동 시간 · 휴식 시간 · 오늘 완료), 연속 일수, 최근 7일 막대 그래프, 완료 세션 목록을 확인합니다. 10초 이상 진행한 운동을 중간에 멈추면 부분 기록으로 저장되고, 일시정지 상태는 바로 저장돼 이어서 하거나 저장하고 끝낼 수 있어요."
+    ],
+    [
+     "🔔",
+     "신호음·진동·정확 알림과 노트 테마 4종",
+     "자체 합성 신호음 4종(3·2·1 카운트다운·GO·휴식 전환·완료)과 진동, 볼륨 조절, 단계 종료 시각 정확 알림을 지원합니다. 노트 테마 4종(모눈 크림·민트 노트·네이비 보드·라벤더 다이어리)과 4개국어를 고를 수 있습니다."
+    ]
+   ],
+   "tips": [
+    "처음에는 루틴 탭에서 타바타나 HIIT 프리셋을 골라 타이머에 담고, 준비 시간 동안 자세를 정리한 뒤 시작해 보세요.",
+    "운동을 끝내고 기록 탭에서 오늘의 운동 시간·휴식 시간을 확인하고, 자주 하는 조합은 나만의 루틴으로 저장해 두면 매번 고르지 않아도 돼요."
+   ],
+   "diffs": [
+    "타바타·HIIT·세트 휴식·플랭크·스트레칭 프리셋 5종과 나만의 루틴 만들기를 한 앱에 담았어요.",
+    "준비·운동·휴식·세트를 단계별 색으로 구분한 큰 게이지와 신호음·진동·정확 알림으로 시간을 세어 줘요.",
+    "운동 시간과 휴식 시간을 따로 기록하고, 회원가입·로그인 없이 모든 기록을 기기 안에만 저장해요."
+   ],
+   "faqs": [
+    [
+     "운동 기록은 어디에 저장되나요?",
+     "타이머 상태, 운동·휴식 기록, 루틴과 설정은 기기 안에만 저장되며 외부 서버로 전송되지 않습니다. 앱을 지우거나 더보기 → 기록 초기화로 언제든 지울 수 있습니다."
+    ],
+    [
+     "앱을 내려도 타이머가 계속되나요?",
+     "네. 타이머를 시작하면 상단 알림창에 남은 시간이 실시간으로 표시되고, 일시정지·계속하기·초기화를 알림에서 바로 조작할 수 있습니다. 단계가 끝나는 시각에는 정확 알람으로 알려 줍니다."
+    ],
+    [
+     "나만의 루틴은 몇 개까지 만들 수 있나요?",
+     "이름과 준비·운동·휴식 시간, 세트 수를 정해 최대 30개까지 만들 수 있으며, 만든 루틴은 이 기기에만 저장됩니다."
+    ],
+    [
+     "이 앱이 몸 상태를 측정하나요?",
+     "아니요. 하루 운동타이머는 운동과 휴식 시간을 세어 알려 주고 기록하는 일반 타이머 도구이며, 심박수·칼로리 같은 몸 상태를 재는 기능은 없습니다."
+    ],
+    [
+     "회원가입이나 로그인이 필요한가요?",
+     "아니요. 계정도 회원가입도 로그인도 없으며, 이름·전화번호·이메일 같은 개인정보를 수집하지 않습니다."
+    ]
+   ],
+   "seoTitle": "하루 운동타이머 — 타바타·HIIT·세트 휴식·플랭크 인터벌 타이머 | Studio Bomi",
+   "seoDesc": "타바타·HIIT·세트 휴식·플랭크·스트레칭 인터벌 운동 타이머. 준비·운동·휴식·세트를 큰 숫자와 신호음·정확 알림으로 알려 주고, 나만의 루틴과 운동·휴식 기록을 기기 안에 저장하는 무료 앱.",
+   "keywords": [
+    "하루 운동타이머",
+    "운동 타이머",
+    "타바타 타이머",
+    "HIIT 타이머",
+    "인터벌 타이머",
+    "세트 휴식 타이머",
+    "플랭크 타이머",
+    "운동 기록",
+    "루틴",
+    "정확 알람",
+    "workout timer",
+    "tabata timer",
+    "interval timer",
+    "com.triplej.dailyworkouttimer"
+   ],
+   "langsLabel": "한국어 · English · 日本語 · Español",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "Daily Workout Timer",
+   "altName": "하루 운동타이머",
+   "sub": "Tabata & HIIT Interval Timer · Set Rest · Plank · Workout Log",
+   "tagline": "An interval workout timer that counts prepare, work, rest and sets in big numbers and colored pencil shades",
+   "short": "A Tabata, HIIT, set-rest, plank and stretching interval timer. Big numbers, signals and exact alerts guide prepare, work, rest and sets, and your routines and workout and rest time stay on your device.",
+   "lead": "Daily Workout Timer is an interval workout timer that counts down prepare, work, rest and sets in big numbers and colored pencil shades. Use it as a tabata timer, HIIT timer, set rest timer, plank timer or stretching timer, save your own routines, and keep a doodle grid-paper log of workout and rest time.",
+   "chips": [
+    "Tabata · HIIT · Plank presets",
+    "Custom routines",
+    "Workout & rest time log"
+   ],
+   "problem": "With interval workouts like 20 seconds on and 10 seconds off, it is easy to lose count and forget how many seconds are left between sets. Daily Workout Timer counts for you with a big gauge that changes color per step, signals, vibration and exact alerts, and logs workout time and rest time separately.",
+   "forWhom": [
+    "Anyone who wants a tabata timer for 20 seconds of work and 10 seconds of rest",
+    "Anyone who needs a HIIT timer that counts prep, work and rest time precisely",
+    "Anyone who wants a 60, 90 or 120 second set rest timer between strength sets or a 30, 60, 90 second plank timer"
+   ],
+   "features": [
+    [
+     "⏱️",
+     "Prepare → work → rest → sets interval timer",
+     "A round progress gauge changes color per step (prepare butter · work mint · rest sky · done coral) with big time left, the current step (Work · 3/8 sets) and a next-step hint. A dumbbell Shiba mascot cheers you on, and you control it with start, pause, skip and reset."
+    ],
+    [
+     "🏋️",
+     "5 built-in presets — Tabata, HIIT, Set Rest, Plank, Stretching",
+     "Load a card into the timer: Tabata (prepare 10s · work 20s · rest 10s × 8 sets, 4 min), HIIT (10s · 40s · 20s × 6 sets), Set Rest (work 30s · rest 60/90/120s × 5 sets), Plank (30/60/90s × 3 sets) or Stretching (5s · 30s · 10s × 6 sets)."
+    ],
+    [
+     "🛠️",
+     "Make your own routine",
+     "Set a name (24 characters), prepare 0–120s, work 5–600s, rest 0–600s and 1–50 sets to create, edit and delete your own routines (up to 30). Switch the rest or work length on Set Rest and Plank with a chip, and routines are stored only on this device."
+    ],
+    [
+     "📈",
+     "History tab — workout time and rest time, separately",
+     "Today's summary in 3 boxes (work time · rest time · done today), day streak, last 7 days bar chart and completed session list. A workout stopped after 10 seconds or more is saved as a partial record, and a paused session is saved at once so you can resume or save and finish."
+    ],
+    [
+     "🔔",
+     "Signals, vibration, exact alerts and 4 themes",
+     "Four self-synthesized signals (3·2·1 countdown, GO, rest switch, done), vibration, volume control and an exact alert when a step ends. Pick from 4 notebook themes (Grid Cream, Mint Note, Navy Board, Lavender Diary) and 4 languages."
+    ]
+   ],
+   "tips": [
+    "At first, pick the Tabata or HIIT preset on the Routines tab and load it into the timer, get into position during the prepare count, then start.",
+    "After a workout, check today's work time and rest time on the History tab, and save a combination you use often as your own routine so you don't have to pick it again."
+   ],
+   "diffs": [
+    "5 presets (Tabata, HIIT, Set Rest, Plank, Stretching) and your own routines in one app.",
+    "A big gauge that colors each step prepare, work, rest and sets, plus signals, vibration and exact alerts to count time for you.",
+    "Workout time and rest time are logged separately, and with no sign-up or login every record stays on your device only."
+   ],
+   "faqs": [
+    [
+     "Where are my workout records stored?",
+     "Timer state, workout and rest records, routines and settings are stored only on your device and are never sent to a server. You can delete them at any time by uninstalling the app or using More → Reset records."
+    ],
+    [
+     "Does the timer keep running when I close the app?",
+     "Yes. When you start the timer, the top notification bar shows the time left in real time, with pause, resume and reset right in the notification. An exact alarm alerts you when a step ends."
+    ],
+    [
+     "How many routines can I make?",
+     "Up to 30, each with a name, prepare, work and rest times and a set count. Your routines are stored only on this device."
+    ],
+    [
+     "Does this app measure anything about my body?",
+     "No. Daily Workout Timer is a general timer that counts and logs workout and rest time; it does not measure heart rate, calories or any other body data."
+    ],
+    [
+     "Do I need to sign up or log in?",
+     "No. There is no account, sign-up or login, and the app does not collect personal information such as your name, phone number or email."
+    ]
+   ],
+   "seoTitle": "Daily Workout Timer — Tabata, HIIT, Set Rest & Plank Interval Timer | Studio Bomi",
+   "seoDesc": "A Tabata, HIIT, set-rest, plank and stretching interval workout timer. Big numbers, signals and exact alerts guide prepare, work, rest and sets, with custom routines and workout and rest logs kept on your device.",
+   "keywords": [
+    "Daily Workout Timer",
+    "workout timer",
+    "tabata timer",
+    "HIIT timer",
+    "interval timer",
+    "set rest timer",
+    "plank timer",
+    "workout log",
+    "custom routine",
+    "exact alarm",
+    "하루 운동타이머",
+    "com.triplej.dailyworkouttimer"
+   ],
+   "langsLabel": "Korean · English · Japanese · Spanish",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "ハル運動タイマー",
+   "altName": "Daily Workout Timer",
+   "sub": "タバタ・HIITインターバルタイマー・セット休憩・プランク・運動記録",
+   "tagline": "準備 → 運動 → 休憩 → セットを大きな数字と色えんぴつの色で知らせるインターバル運動タイマー",
+   "short": "タバタ・HIIT・セット休憩・プランク・ストレッチのインターバル運動タイマー。準備・運動・休憩・セットを大きな数字と正確なアラームで知らせ、マイ ルーティンと運動・休憩時間を端末の中にコツコツ記録します。",
+   "lead": "ハル運動タイマーは、準備 → 運動 → 休憩 → セットの流れを大きな数字と色えんぴつの色で知らせるインターバル運動タイマーです。タバタタイマー、HIITタイマー、セット休憩タイマー、プランクタイマーをひとつのアプリで使い分け、自分だけのルーティンを作って方眼ノート風の落書きノートに運動時間と休憩時間を記録できます。",
+   "chips": [
+    "タバタ・HIIT・プランク プリセット",
+    "マイ ルーティン作成",
+    "運動・休憩時間の記録"
+   ],
+   "problem": "20秒運動・10秒休憩のようなインターバル運動は、時間を数えるのに気を取られがちで、セット間の残り秒数も分からなくなりがちです。ハル運動タイマーは、ステップごとに色が変わる大きな進捗リングと信号音・振動・正確アラームで時間を代わりに数え、運動時間と休憩時間を分けて記録します。",
+   "forWhom": [
+    "20秒運動・10秒休憩のタバタタイマーで短く濃く運動したい方",
+    "HIIT・インターバル運動の準備・運動・休憩時間を正確に計りたい方",
+    "筋トレのセット間に60・90・120秒の休憩や、プランク30・60・90秒を管理したい方"
+   ],
+   "features": [
+    [
+     "⏱️",
+     "準備 → 運動 → 休憩 → セット インターバルタイマー",
+     "ステップごとに色が変わる円形の進捗リング（準備バター・運動ミント・休憩スカイ・完了コーラル）と大きな残り時間、いまのステップ（運動・3/8セット）、次のステップ案内を表示します。ダンベル柴犬マスコットが応援し、スタート・一時停止・スキップ・リセットで操作します。"
+    ],
+    [
+     "🏋️",
+     "基本プリセット5種 — タバタ・HIIT・セット休憩・プランク・ストレッチ",
+     "タバタ（準備10秒・運動20秒・休憩10秒×8セット、4分）、HIIT（10秒・40秒・20秒×6セット）、セット休憩（運動30秒・休憩60/90/120秒×5セット）、プランク（30/60/90秒×3セット）、ストレッチ（5秒・30秒・10秒×6セット）をカードから選んでタイマーにセットします。"
+    ],
+    [
+     "🛠️",
+     "マイ ルーティン作成",
+     "名前（24文字）、準備0〜120秒、運動5〜600秒、休憩0〜600秒、セット1〜50を決めて、自分だけのルーティンを作成・編集・削除できます（最大30個）。セット休憩とプランクはチップで時間をすぐ切り替えられ、ルーティンはこの端末にだけ保存されます。"
+    ],
+    [
+     "📈",
+     "記録タブ — 運動時間と休憩時間を分けて",
+     "今日のまとめ3枠（運動時間・休憩時間・今日の完了）、連続日数、直近7日の棒グラフ、完了セッション一覧を確認できます。10秒以上進めた運動を途中でやめると途中記録として保存され、一時停止した状態はすぐ保存されて続けるか保存して終了を選べます。"
+    ],
+    [
+     "🔔",
+     "信号音・振動・正確アラームとノートテーマ4種",
+     "自前合成の信号音4種（3・2・1カウントダウン・GO・休憩切替・完了）と振動、音量調整、ステップ終了時刻の正確アラームに対応します。ノートテーマ4種（方眼クリーム・ミントノート・ネイビーボード・ラベンダーダイアリー）と4言語を選べます。"
+    ]
+   ],
+   "tips": [
+    "最初はルーティンタブでタバタやHIITのプリセットを選んでタイマーにセットし、準備の間に姿勢を整えてからスタートしましょう。",
+    "運動が終わったら記録タブで今日の運動時間・休憩時間を確認し、よく使う組み合わせはマイ ルーティンに保存しておくと毎回選ばなくて済みます。"
+   ],
+   "diffs": [
+    "タバタ・HIIT・セット休憩・プランク・ストレッチのプリセット5種とマイ ルーティン作成をひとつのアプリにまとめました。",
+    "準備・運動・休憩・セットをステップ別の色に分けた大きなゲージと、信号音・振動・正確アラームで時間を数えてくれます。",
+    "運動時間と休憩時間を分けて記録し、会員登録・ログインなしですべての記録を端末内にのみ保存します。"
+   ],
+   "faqs": [
+    [
+     "運動記録はどこに保存されますか？",
+     "タイマー状態、運動・休憩記録、ルーティン、設定は端末内にのみ保存され、外部サーバーには送信されません。アプリを削除するか、その他 → 記録の初期化でいつでも消去できます。"
+    ],
+    [
+     "アプリを閉じてもタイマーは続きますか？",
+     "はい。タイマーを始めると上部の通知バーに残り時間がリアルタイムで表示され、通知からそのまま一時停止・再開・リセットを操作できます。ステップが終わる時刻には正確アラームでお知らせします。"
+    ],
+    [
+     "マイ ルーティンは何個まで作れますか？",
+     "名前と準備・運動・休憩時間、セット数を決めて最大30個まで作れます。作ったルーティンはこの端末にだけ保存されます。"
+    ],
+    [
+     "このアプリは体の状態を測りますか？",
+     "いいえ。ハル運動タイマーは運動と休憩の時間を数えて記録する一般的なタイマーで、心拍数やカロリーなど体の状態を測る機能はありません。"
+    ],
+    [
+     "会員登録やログインは必要ですか？",
+     "いいえ。アカウント・会員登録・ログインはなく、名前・電話番号・メールなどの個人情報を収集しません。"
+    ]
+   ],
+   "seoTitle": "ハル運動タイマー — タバタ・HIIT・セット休憩・プランクのインターバルタイマー | Studio Bomi",
+   "seoDesc": "タバタ・HIIT・セット休憩・プランク・ストレッチのインターバル運動タイマー。準備・運動・休憩・セットを大きな数字と信号音・正確アラームで知らせ、マイ ルーティンと運動・休憩記録を端末内に保存する無料アプリ。",
+   "keywords": [
+    "ハル運動タイマー",
+    "運動タイマー",
+    "タバタタイマー",
+    "HIITタイマー",
+    "インターバルタイマー",
+    "セット休憩タイマー",
+    "プランクタイマー",
+    "運動記録",
+    "ルーティン",
+    "正確アラーム",
+    "workout timer",
+    "com.triplej.dailyworkouttimer"
+   ],
+   "langsLabel": "韓国語 · English · 日本語 · Español",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "Entrenamiento Diario",
+   "altName": "Daily Workout Timer",
+   "sub": "Temporizador Tabata y HIIT · Descanso por series · Plancha · Registro",
+   "tagline": "Temporizador de intervalos que marca preparación → ejercicio → descanso → series con números grandes y colores de lápiz",
+   "short": "Temporizador de intervalos para Tabata, HIIT, descanso por series, plancha y estiramiento. Números grandes, señales y alarmas exactas guían preparación, ejercicio, descanso y series, y tus rutinas y tiempos quedan solo en tu dispositivo.",
+   "lead": "Entrenamiento Diario es un temporizador de intervalos que marca preparación → ejercicio → descanso → series con números grandes y colores de lápiz. Úsalo como temporizador Tabata, HIIT, descanso por series, plancha o estiramiento, guarda tus rutinas y lleva un cuaderno en cuadrícula con tu tiempo de ejercicio y descanso.",
+   "chips": [
+    "Presets Tabata · HIIT · Plancha",
+    "Rutinas propias",
+    "Registro de ejercicio y descanso"
+   ],
+   "problem": "Con ejercicios por intervalos como 20 segundos de trabajo y 10 de descanso es fácil perder la cuenta y olvidar cuántos segundos quedan entre series. Entrenamiento Diario cuenta por ti con un anillo grande que cambia de color en cada paso, señales, vibración y alarmas exactas, y registra por separado el tiempo de ejercicio y el de descanso.",
+   "forWhom": [
+    "Quien quiere un temporizador Tabata de 20 s de ejercicio y 10 de descanso",
+    "Quien necesita un temporizador HIIT que mida preparación, ejercicio y descanso",
+    "Quien quiere un temporizador de descanso de 60, 90 o 120 s entre series o una plancha de 30, 60 o 90 s"
+   ],
+   "features": [
+    [
+     "⏱️",
+     "Temporizador de intervalos: preparación → ejercicio → descanso → series",
+     "Un anillo de progreso que cambia de color según el paso (mantequilla · menta · cielo · coral) con tiempo restante grande, el paso actual (Ejercicio · serie 3/8) y una pista del siguiente paso. La mascota shiba con mancuernas te anima y controlas con iniciar, pausar, saltar y reiniciar."
+    ],
+    [
+     "🏋️",
+     "5 preajustes: Tabata, HIIT, descanso por series, plancha y estiramiento",
+     "Carga una tarjeta en el temporizador: Tabata (10 s · 20 s · 10 s × 8 series, 4 min), HIIT (10 s · 40 s · 20 s × 6 series), Descanso por series (30 s · 60/90/120 s × 5 series), Plancha (30/60/90 s × 3 series) o Estiramiento (5 s · 30 s · 10 s × 6 series)."
+    ],
+    [
+     "🛠️",
+     "Crea tus propias rutinas",
+     "Define nombre (24 caracteres), preparación 0–120 s, ejercicio 5–600 s, descanso 0–600 s y 1–50 series para crear, editar y borrar tus rutinas (hasta 30). Cambia el descanso o el ejercicio de Descanso por series y Plancha con un toque, y las rutinas se guardan solo en este dispositivo."
+    ],
+    [
+     "📈",
+     "Pestaña Historial — ejercicio y descanso por separado",
+     "Resumen de hoy en 3 recuadros (ejercicio · descanso · completados hoy), racha de días, gráfica de barras de los últimos 7 días y lista de sesiones. Un ejercicio detenido tras 10 s o más se guarda como registro parcial, y la pausa se guarda al instante para continuar o guardar y terminar."
+    ],
+    [
+     "🔔",
+     "Señales, vibración, alarmas exactas y 4 temas",
+     "Cuatro señales sintetizadas (cuenta 3·2·1, GO, cambio a descanso, fin), vibración, control de volumen y alarma exacta al terminar un paso. Elige entre 4 temas de cuaderno (Cuadrícula Crema, Nota Menta, Tablero Marino, Diario Lavanda) y 4 idiomas."
+    ]
+   ],
+   "tips": [
+    "Para empezar, elige en la pestaña Rutinas el preajuste Tabata o HIIT y cárgalo en el temporizador; colócate durante la preparación y pulsa iniciar.",
+    "Al terminar, revisa en Historial el tiempo de ejercicio y descanso de hoy, y guarda tu combinación habitual como rutina propia para no elegirla cada vez."
+   ],
+   "diffs": [
+    "5 preajustes (Tabata, HIIT, Descanso por series, Plancha y Estiramiento) y rutinas propias en una sola app.",
+    "Un anillo grande que colorea cada paso (preparación, ejercicio, descanso, series) con señales, vibración y alarmas exactas que cuentan por ti.",
+    "El tiempo de ejercicio y de descanso se registran por separado, y sin registro ni inicio de sesión todo queda solo en tu dispositivo."
+   ],
+   "faqs": [
+    [
+     "¿Dónde se guardan mis registros de ejercicio?",
+     "El estado del temporizador, los registros de ejercicio y descanso, las rutinas y los ajustes se guardan solo en tu dispositivo y nunca se envían a un servidor. Puedes borrarlos en cualquier momento desinstalando la app o con Más → Borrar registros."
+    ],
+    [
+     "¿El temporizador sigue corriendo si cierro la app?",
+     "Sí. Al iniciar el temporizador, la barra de notificaciones superior muestra el tiempo restante en tiempo real, con pausa, continuar y reiniciar en la notificación. Una alarma exacta te avisa cuando termina un paso."
+    ],
+    [
+     "¿Cuántas rutinas puedo crear?",
+     "Hasta 30, cada una con nombre, tiempos de preparación, ejercicio y descanso y número de series. Tus rutinas se guardan solo en este dispositivo."
+    ],
+    [
+     "¿La app mide algo de mi cuerpo?",
+     "No. Entrenamiento Diario es un temporizador general que cuenta y registra tiempo de ejercicio y descanso; no mide ritmo cardíaco, calorías ni otros datos del cuerpo."
+    ],
+    [
+     "¿Necesito registrarme o iniciar sesión?",
+     "No. No hay cuenta, registro ni inicio de sesión, y la app no recopila datos personales como tu nombre, teléfono o correo."
+    ]
+   ],
+   "seoTitle": "Entrenamiento Diario — Temporizador Tabata, HIIT, descanso y plancha | Studio Bomi",
+   "seoDesc": "Temporizador de intervalos para Tabata, HIIT, descanso por series, plancha y estiramiento. Números grandes, señales y alarmas exactas para preparación, ejercicio, descanso y series, con rutinas y registro en tu dispositivo.",
+   "keywords": [
+    "Entrenamiento Diario",
+    "temporizador de ejercicio",
+    "temporizador Tabata",
+    "temporizador HIIT",
+    "temporizador de intervalos",
+    "temporizador de descanso",
+    "plancha",
+    "registro de ejercicio",
+    "rutina",
+    "alarma exacta",
+    "Daily Workout Timer",
+    "com.triplej.dailyworkouttimer"
+   ],
+   "langsLabel": "Coreano · English · 日本語 · Español",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}
