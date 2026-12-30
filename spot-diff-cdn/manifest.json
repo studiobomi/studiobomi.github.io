@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "stage51_lantern_market",
+      "index": 51,
+      "title": {
+        "ko": "등불 야시장",
+        "en": "Lantern Night Market",
+        "ja": "灯籠夜市",
+        "es": "Mercado nocturno de farolillos"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "cafe",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage51_lantern_market/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage51_lantern_market/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 396.5,
+          "cy": 113.8,
+          "r": 43.3,
+          "label": "왼쪽 등불 주황→하늘"
+        },
+        {
+          "id": 2,
+          "cx": 803.8,
+          "cy": 85.1,
+          "r": 43.3,
+          "label": "보름달 크림→분홍"
+        },
+        {
+          "id": 3,
+          "cx": 1128.5,
+          "cy": 363.5,
+          "r": 47.8,
+          "label": "오른쪽 등불 노랑→분홍"
+        },
+        {
+          "id": 4,
+          "cx": 78.6,
+          "cy": 577.6,
+          "r": 48.7,
+          "label": "왼쪽 화분 갈색→파랑"
+        },
+        {
+          "id": 5,
+          "cx": 553.1,
+          "cy": 459.6,
+          "r": 60.3,
+          "label": "가판대 천 크림→민트"
+        }
+      ]
+    },
+    {
+      "id": "stage52_greenhouse_tea",
+      "index": 52,
+      "title": {
+        "ko": "초록 유리온실 티룸",
+        "en": "Greenhouse Tearoom",
+        "ja": "ガラス温室のティールーム",
+        "es": "Salón de té en invernadero"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "cafe",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage52_greenhouse_tea/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage52_greenhouse_tea/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 521.4,
+          "cy": 361.4,
+          "r": 43.8,
+          "label": "테이블 주전자 흰색→민트"
+        },
+        {
+          "id": 2,
+          "cx": 1005.2,
+          "cy": 405.4,
+          "r": 59.8,
+          "label": "딸기 케이크 생크림 흰색→민트"
+        },
+        {
+          "id": 3,
+          "cx": 1045.7,
+          "cy": 283.6,
+          "r": 68.8,
+          "label": "기둥 리본 분홍→하늘"
+        },
+        {
+          "id": 4,
+          "cx": 390.8,
+          "cy": 456.2,
+          "r": 49.1,
+          "label": "의자 방석 흰색→보라"
+        },
+        {
+          "id": 5,
+          "cx": 746.2,
+          "cy": 552.5,
+          "r": 76.3,
+          "label": "잠든 고양이 크림→하늘"
+        }
+      ]
+    },
+    {
+      "id": "stage53_rainy_bookcafe",
+      "index": 53,
+      "title": {
+        "ko": "빗소리 책방 카페",
+        "en": "Rainy Book Café",
+        "ja": "雨音のブックカフェ",
+        "es": "Café librería lluvioso"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "cafe",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage53_rainy_bookcafe/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage53_rainy_bookcafe/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 489.1,
+          "cy": 375.3,
+          "r": 37.5,
+          "label": "창턱 꽃병 크림→분홍"
+        },
+        {
+          "id": 2,
+          "cx": 710.4,
+          "cy": 261.3,
+          "r": 33.0,
+          "label": "왼쪽 액자 그림 흰색→살구"
+        },
+        {
+          "id": 3,
+          "cx": 1094.3,
+          "cy": 226.9,
+          "r": 40.2,
+          "label": "오른쪽 액자 분홍→보라"
+        },
+        {
+          "id": 4,
+          "cx": 418.4,
+          "cy": 486.4,
+          "r": 35.7,
+          "label": "접시 위 쿠키 갈색→민트"
+        },
+        {
+          "id": 5,
+          "cx": 483.9,
+          "cy": 457.8,
+          "r": 37.5,
+          "label": "코코아 머그컵 크림→하늘"
+        }
+      ]
+    },
+    {
+      "id": "stage54_boardwalk_sunset",
+      "index": 54,
+      "title": {
+        "ko": "노을 해변 산책로",
+        "en": "Sunset Boardwalk",
+        "ja": "夕焼けの海辺の遊歩道",
+        "es": "Paseo marítimo al atardecer"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "nature",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage54_boardwalk_sunset/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage54_boardwalk_sunset/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 756.3,
+          "cy": 108.1,
+          "r": 44.2,
+          "label": "하늘의 연 노랑→하늘"
+        },
+        {
+          "id": 2,
+          "cx": 691.0,
+          "cy": 415.8,
+          "r": 95.5,
+          "label": "아이스크림 카트 분홍→민트"
+        },
+        {
+          "id": 3,
+          "cx": 456.1,
+          "cy": 553.6,
+          "r": 79.0,
+          "label": "모래사장 닻 회색→금색"
+        },
+        {
+          "id": 4,
+          "cx": 906.0,
+          "cy": 566.3,
+          "r": 58.9,
+          "label": "비치볼 알록달록→분홍"
+        },
+        {
+          "id": 5,
+          "cx": 1078.8,
+          "cy": 458.8,
+          "r": 126.8,
+          "label": "오른쪽 서핑보드 주황→보라"
+        }
+      ]
+    },
+    {
+      "id": "stage55_lakeside_pier",
+      "index": 55,
+      "title": {
+        "ko": "고요한 아침 호숫가 선착장",
+        "en": "Morning Lakeside Dock",
+        "ja": "朝の湖畔の桟橋",
+        "es": "Muelle del lago por la mañana"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "nature",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage55_lakeside_pier/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage55_lakeside_pier/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 437.9,
+          "cy": 214.5,
+          "r": 50.9,
+          "label": "기둥 랜턴 올리브→하늘"
+        },
+        {
+          "id": 2,
+          "cx": 263.7,
+          "cy": 424.3,
+          "r": 54.0,
+          "label": "부두 장화 회색→노랑"
+        },
+        {
+          "id": 3,
+          "cx": 382.9,
+          "cy": 398.0,
+          "r": 37.5,
+          "label": "바구니 담요 빨강→하늘"
+        },
+        {
+          "id": 4,
+          "cx": 459.9,
+          "cy": 427.9,
+          "r": 42.9,
+          "label": "양동이 은색→초록"
+        },
+        {
+          "id": 5,
+          "cx": 743.7,
+          "cy": 595.4,
+          "r": 41.5,
+          "label": "수련꽃 분홍→노랑"
+        }
+      ]
+    },
+    {
+      "id": "stage56_rooftop_laundry",
+      "index": 56,
+      "title": {
+        "ko": "햇살 옥상 빨래",
+        "en": "Sunny Rooftop Laundry",
+        "ja": "日差しの屋上干し物",
+        "es": "Colada en la azotea"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "nature",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage56_rooftop_laundry/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage56_rooftop_laundry/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 293.3,
+          "cy": 214.6,
+          "r": 28.1,
+          "label": "빨랫줄 집게 나무색→빨강"
+        },
+        {
+          "id": 2,
+          "cx": 243.1,
+          "cy": 584.2,
+          "r": 32.1,
+          "label": "다육이 화분 갈색→보라"
+        },
+        {
+          "id": 3,
+          "cx": 659.3,
+          "cy": 453.4,
+          "r": 29.9,
+          "label": "의자 위 머그컵 크림→하늘"
+        },
+        {
+          "id": 4,
+          "cx": 927.4,
+          "cy": 518.0,
+          "r": 29.5,
+          "label": "우유병 하나 하양→분홍"
+        },
+        {
+          "id": 5,
+          "cx": 998.8,
+          "cy": 496.4,
+          "r": 24.6,
+          "label": "분홍 꽃 한 송이→보라"
+        }
+      ]
+    },
+    {
+      "id": "stage57_honey_jam_shop",
+      "index": 57,
+      "title": {
+        "ko": "꿀과 잼 가게",
+        "en": "Honey & Jam Shop",
+        "ja": "はちみつとジャムのお店",
+        "es": "Tienda de miel y mermelada"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "shop",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage57_honey_jam_shop/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage57_honey_jam_shop/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 59.3,
+          "cy": 198.1,
+          "r": 47.8,
+          "label": "왼쪽 딸기잼 빨강→파랑"
+        },
+        {
+          "id": 2,
+          "cx": 1055.4,
+          "cy": 211.7,
+          "r": 41.1,
+          "label": "오른쪽 선반 잼 주황→초록"
+        },
+        {
+          "id": 3,
+          "cx": 111.7,
+          "cy": 305.4,
+          "r": 40.2,
+          "label": "왼쪽 아래 잼 주황→보라"
+        },
+        {
+          "id": 4,
+          "cx": 155.1,
+          "cy": 528.3,
+          "r": 67.0,
+          "label": "꿀단지 앰버→분홍"
+        },
+        {
+          "id": 5,
+          "cx": 962.1,
+          "cy": 509.6,
+          "r": 42.9,
+          "label": "바닥 딸기잼 빨강→보라"
+        }
+      ]
+    },
+    {
+      "id": "stage58_soap_shop",
+      "index": 58,
+      "title": {
+        "ko": "향기로운 수제 비누 가게",
+        "en": "Handmade Soap Shop",
+        "ja": "手作り石けんのお店",
+        "es": "Tienda de jabones artesanales"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "shop",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage58_soap_shop/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage58_soap_shop/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 1005.0,
+          "cy": 122.2,
+          "r": 42.9,
+          "label": "매달린 라벤더 보라→분홍"
+        },
+        {
+          "id": 2,
+          "cx": 115.4,
+          "cy": 439.9,
+          "r": 62.1,
+          "label": "창가 라벤더 화분 갈색→파랑"
+        },
+        {
+          "id": 3,
+          "cx": 329.6,
+          "cy": 520.4,
+          "r": 50.9,
+          "label": "흰 그릇 크림→하늘"
+        },
+        {
+          "id": 4,
+          "cx": 467.0,
+          "cy": 537.7,
+          "r": 53.1,
+          "label": "보라색 포장 비누→파랑"
+        },
+        {
+          "id": 5,
+          "cx": 726.2,
+          "cy": 493.0,
+          "r": 104.9,
+          "label": "수건 롤 흰색→분홍"
+        }
+      ]
+    },
+    {
+      "id": "stage59_letterpress_studio",
+      "index": 59,
+      "title": {
+        "ko": "활판 인쇄 공방",
+        "en": "Letterpress Print Studio",
+        "ja": "活版印刷の工房",
+        "es": "Taller de imprenta tipográfica"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "studio",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage59_letterpress_studio/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage59_letterpress_studio/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 587.0,
+          "cy": 133.5,
+          "r": 46.9,
+          "label": "빨랫줄 튤립 카드 흰색→노랑"
+        },
+        {
+          "id": 2,
+          "cx": 965.6,
+          "cy": 206.5,
+          "r": 29.5,
+          "label": "붓 꽂힌 유리병 파랑→주황"
+        },
+        {
+          "id": 3,
+          "cx": 1082.9,
+          "cy": 204.2,
+          "r": 36.2,
+          "label": "절구통 회색→보라"
+        },
+        {
+          "id": 4,
+          "cx": 124.2,
+          "cy": 558.6,
+          "r": 48.2,
+          "label": "바닥 양동이 회색→분홍"
+        },
+        {
+          "id": 5,
+          "cx": 1112.6,
+          "cy": 463.4,
+          "r": 59.4,
+          "label": "오른쪽 종이 더미 분홍→민트"
+        }
+      ]
+    },
+    {
+      "id": "stage60_watchmaker_studio",
+      "index": 60,
+      "title": {
+        "ko": "시계 수리 공방",
+        "en": "Watchmaker's Workshop",
+        "ja": "時計修理の工房",
+        "es": "Taller de relojero"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "studio",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage60_watchmaker_studio/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage60_watchmaker_studio/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 418.8,
+          "cy": 147.0,
+          "r": 37.9,
+          "label": "선반 탁상시계 갈색→민트"
+        },
+        {
+          "id": 2,
+          "cx": 1029.8,
+          "cy": 206.4,
+          "r": 46.9,
+          "label": "오른쪽 자명종 노랑→보라"
+        },
+        {
+          "id": 3,
+          "cx": 64.6,
+          "cy": 371.9,
+          "r": 31.7,
+          "label": "서랍 위 자명종 금색→하늘"
+        },
+        {
+          "id": 4,
+          "cx": 765.6,
+          "cy": 259.2,
+          "r": 36.6,
+          "label": "기둥 회중시계 금색→빨강"
+        },
+        {
+          "id": 5,
+          "cx": 994.3,
+          "cy": 535.5,
+          "r": 52.2,
+          "label": "작업대 황동 케이스 금색→보라"
+        }
+      ]
+    }
+  ]
+}
