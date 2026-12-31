@@ -1,0 +1,421 @@
+{
+ "id": "daily-flash-memory",
+ "slug": "daily-flash-memory",
+ "package": "com.triplej.dailyflashmemory",
+ "playUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyflashmemory",
+ "status": "review",
+ "isPublished": false,
+ "minAge": 13,
+ "schemaCategory": "GameApplication",
+ "colors": [
+  "#5F62EE",
+  "#C026D3"
+ ],
+ "icon": "assets/apps/daily-flash-memory-icon.png",
+ "og": "assets/og/daily-flash-memory-{loc}.png",
+ "privacy": "daily-flash-memory-privacy.html",
+ "screenshots": [
+  "assets/shots/daily-flash-memory/{loc}/01.webp",
+  "assets/shots/daily-flash-memory/{loc}/02.webp",
+  "assets/shots/daily-flash-memory/{loc}/03.webp",
+  "assets/shots/daily-flash-memory/{loc}/04.webp"
+ ],
+ "categories": [
+  "games"
+ ],
+ "popular": false,
+ "recommended": true,
+ "featured": false,
+ "related": [
+  "daily-spot-diff",
+  "daily-nonogram",
+  "daily-sudoku",
+  "daily-block-puzzle"
+ ],
+ "releaseDate": "2026-12-31",
+ "version": "1.0.0",
+ "updatedAt": "2026-12-31",
+ "order": 25,
+ "i18n": {
+  "ko": {
+   "name": "뭐가 바꼈지?",
+   "altName": "What Changed?",
+   "sub": "순간 기억력 두들 퍼즐 · 70스테이지 · 오늘의 챌린지·뱃지 20종",
+   "tagline": "원본 그림을 기억한 뒤 바뀐 그림에서 달라진 5곳을 찾는 순간 기억력 두뇌 게임 — 70개 스테이지와 뱃지 20종",
+   "short": "원본 그림을 잠깐 기억하고, 바뀐 그림에서 달라진 곳 5곳을 찾는 순간 기억력 퍼즐. 스테이지마다 기억 시간 30/20/10초(릴랙스 ∞)·하트 3개·힌트 3회·다시 보기 1회, 별 1~3개, 오늘의 챌린지와 20종 뱃지를 즐겨요.",
+   "lead": "뭐가 바꼈지는 원본 그림을 먼저 기억한 뒤, 깜빡 바뀐 그림에서 달라진 곳 5곳을 찾는 순간 기억력 두뇌 게임입니다. 카페·자연·책방·화실을 담은 두들 일러스트 70개 스테이지(내장 50 + 추가 20)가 준비되어 있고, 찾은 곳에는 초록 손그림 원이 그려져요. 기억 시간과 다시 보기, 힌트, 확대, 별점, 오늘의 챌린지와 20종 뱃지로 매일의 기억력을 차곡차곡 쌓아 보세요.",
+   "chips": [
+    "두들 일러스트 70스테이지",
+    "기억 30/20/10초 · 릴랙스 ∞",
+    "오늘의 챌린지·뱃지 20종"
+   ],
+   "problem": "그림을 한 번 보고 나면 어디가 달라졌는지 알아채기 어렵고, 짧은 순간 기억력은 쓸수록 좋아집니다. 뭐가 바꼈지는 원본을 잠깐 기억하는 MEMORIZE 단계와 바뀐 그림에서 5곳을 찾는 FIND 단계를 나누어, 규칙이 쉽고 한 판이 짧아 부담 없이 기억력을 깨울 수 있게 해 줍니다.",
+   "forWhom": [
+    "그림을 기억하고 달라진 곳을 찾는 짧은 두뇌 게임을 찾는 분",
+    "기억 시간과 힌트를 아끼며 별 3개에 도전하고 싶은 분",
+    "매일 오늘의 챌린지로 달력 트로피와 뱃지를 모으고 싶은 분"
+   ],
+   "features": [
+    [
+     "🧠",
+     "원본을 기억하고 바뀐 그림에서 5곳 찾기",
+     "먼저 원본 그림을 기억(MEMORIZE)하고, 0.6초 깜빡 전환 뒤 바뀐 그림(FIND)에서 달라진 곳 5곳을 눌러 찾습니다. 찾은 곳에는 초록 손그림 원과 반짝임이 그려지며, 빗나가게 누르면 하트가 1개 줄어 하트 3개를 다 잃으면 다시 도전합니다. 클리어하면 원본 ↔ 바뀐 그림을 번갈아 비교해 볼 수 있어요."
+    ],
+    [
+     "🖼️",
+     "두들 일러스트 70스테이지",
+     "카페·주방, 자연·여행, 책방·꽃집, 화실 테마의 두들 일러스트 70개 스테이지(앱에 내장된 50개 + 추가로 불러오는 20개)에 스테이지마다 달라진 곳 5곳씩, 모두 350곳의 변화를 담았습니다. 테마 필터와 미해결·해결 탭, 난이도 태그(쉬움·보통·어려움)로 원하는 그림을 골라 볼 수 있어요."
+    ],
+    [
+     "⏱️",
+     "기억 시간 30·20·10초와 릴랙스 모드",
+     "기억 시간은 쉬움 30초 · 보통 20초 · 어려움 10초이며, 다 외웠으면 “바로 시작!”을 눌러 건너뛸 수 있습니다. 릴랙스 모드(∞)에서는 시간 제한 없이 천천히 기억하고 오답이어도 하트가 줄지 않아요. 막히면 스테이지당 1번, 3초 동안 원본을 다시 보여 주는 다시 보기(Peek)와 힌트 3회, 두 번 탭이나 핀치로 최대 3× 확대를 쓸 수 있습니다."
+    ],
+    [
+     "📅",
+     "오늘의 챌린지와 20종 뱃지",
+     "매일 날짜로 오늘의 챌린지 그림이 정해지고, 완료하면 달력에 🏆 트로피가 찍히며 스트릭이 이어집니다. 첫 발견·10개 돌파·50개 마스터·퍼펙트 클리어·노힌트 명탐정·30초 컷·별 30개·일주일 개근 등 20종 뱃지를 하나씩 모아 보세요. 4탭 내비(홈·챌린지·뱃지·더보기)와 2열 그림 목록으로 한 손에 편하게 즐깁니다."
+    ],
+    [
+     "📱",
+     "가로로 자동 회전하는 게임 화면과 다크 모드",
+     "홈·챌린지·뱃지·더보기는 세로 화면으로, 게임 화면에 들어가면 가로로 자동 회전해 16:9 그림을 크게 보여 주고 나가면 바로 세로로 돌아옵니다. 기기 다크 모드에 맞춰 파스텔 라벤더 낮 테마와 미드나잇 인디고 밤 테마가 자동으로 바뀌며, 효과음·진동 설정과 4개국어 UI(한국어·English·日本語·Español)를 지원합니다."
+    ]
+   ],
+   "tips": [
+    "그림이 복잡해 보이면 두 번 탭하거나 확대 버튼으로 2×·3×까지 키워서 비교하세요. 막히면 다시 보기(1회·3초)와 힌트(3회)를 아껴 쓰고, 어렵다면 릴랙스 모드로 천천히 기억해 보세요.",
+    "별 3개는 실수 없이 90초 안에 찾으면 받을 수 있어요. 먼저 기억 시간 동안 그림을 정리해서 외우고, “바로 시작!”으로 넘어가 미해결 탭의 다음 그림으로 이어 가면 매일 오늘의 챌린지도 빠뜨리지 않아요."
+   ],
+   "diffs": [
+    "틀린그림찾기처럼 두 그림을 나란히 놓고 찾는 대신, 원본을 먼저 기억한 뒤 바뀐 그림 하나에서 5곳을 찾는 순간 기억력 퍼즐이에요.",
+    "기억 시간(30/20/10초 · 릴랙스 ∞), 다시 보기 1회(3초), 힌트 3회, 최대 3× 확대, 별 1~3개와 콤보를 한 앱에 담았어요.",
+    "70개 스테이지와 20종 뱃지, 오늘의 챌린지·달력 트로피까지 갖췄고, 회원가입·로그인 없이 진행 기록이 기기 안에만 저장돼요."
+   ],
+   "faqs": [
+    [
+     "별점은 어떻게 정해지나요?",
+     "실수 없이 90초 안에 5곳을 모두 찾으면 별 3개, 실수 1번 이하에 180초 안이면 별 2개, 그 밖에는 별 1개를 받습니다. 찾은 그림에는 최고 별이 기록되어 다시 도전해 더 좋은 별을 노릴 수 있어요."
+    ],
+    [
+     "기억 시간과 다시 보기는 어떻게 쓰나요?",
+     "기억 시간은 쉬움 30초 · 보통 20초 · 어려움 10초이고, 다 외웠으면 “바로 시작!”으로 건너뛸 수 있어요. 바뀐 그림 단계에서는 스테이지당 1번, 3초 동안 원본을 다시 보여 주는 다시 보기를 쓸 수 있고, 릴랙스 모드는 시간 제한 없이(∞) 천천히 즐길 수 있어요."
+    ],
+    [
+     "진행 기록은 어디에 저장되나요?",
+     "찾은 스테이지, 별, 뱃지, 달력 트로피, 설정은 기기 안에만 저장되며 외부 서버로 전송되지 않습니다. 앱을 지우거나 더보기 → 전체 초기화로 언제든 지울 수 있습니다."
+    ],
+    [
+     "추가 스테이지는 어떻게 불러오나요?",
+     "기본 내장된 50개 스테이지에 더해, 앱이 스테이지 목록 서버(studiobomi.github.io)에서 새 스테이지 그림을 받아와 홈 목록에 자동으로 더합니다. 받아오는 것은 스테이지 이미지와 목록뿐이며 개인정보는 보내지 않습니다."
+    ],
+    [
+     "회원가입이나 로그인이 필요한가요?",
+     "아니요. 계정도 회원가입도 로그인도 없으며, 이름·전화번호·이메일 같은 개인정보를 수집하지 않습니다."
+    ]
+   ],
+   "seoTitle": "뭐가 바꼈지? — 원본을 기억하고 바뀐 곳 5곳 찾기, 70스테이지 | Studio Bomi",
+   "seoDesc": "원본 그림을 기억한 뒤 바뀐 그림에서 달라진 곳 5곳을 찾는 순간 기억력 퍼즐. 두들 일러스트 70스테이지, 기억 시간 30/20/10초·릴랙스 ∞, 다시 보기 1회, 힌트 3회, 별 1~3개, 오늘의 챌린지와 20종 뱃지.",
+   "keywords": [
+    "뭐가 바꼈지?",
+    "순간 기억력 게임",
+    "기억력 게임",
+    "두뇌 게임",
+    "퍼즐 게임",
+    "틀린그림찾기",
+    "기억 퍼즐",
+    "오늘의 챌린지",
+    "뱃지",
+    "What Changed?",
+    "memory puzzle",
+    "com.triplej.dailyflashmemory"
+   ],
+   "langsLabel": "한국어 · English · 日本語 · Español",
+   "audienceLabel": "만 13세 이상",
+   "priceLabel": "무료 (광고 포함)"
+  },
+  "en": {
+   "name": "What Changed?",
+   "altName": "뭐가 바꼈지?",
+   "sub": "Flash-Memory Doodle Puzzle · 70 Stages · Daily Challenge & 20 Badges",
+   "tagline": "A flash-memory brain game — memorize the original picture, then find 5 changes in the modified one across 70 stages and 20 badges",
+   "short": "A flash-memory puzzle: memorize the original picture, then find 5 changes in the modified one. Every stage has 30/20/10-second memory time (or Relax ∞), 3 hearts, 3 hints and 1 peek, with 1–3 stars, a Daily Challenge and 20 badges.",
+   "lead": "What Changed? is a flash-memory puzzle game where you first memorize an original picture, then find 5 changed spots in the modified picture. 70 stages of warm doodle illustrations — cafe, nature, bookshops and art studios (50 built in plus 20 loaded in) — are ready, and each found spot is circled in green. Memory time, Peek, hints, zoom, stars, a Daily Challenge and 20 badges help you build your memory every day.",
+   "chips": [
+    "70 doodle illustration stages",
+    "30/20/10 s memory · Relax ∞",
+    "Daily Challenge & 20 badges"
+   ],
+   "problem": "It is hard to notice what changed in a picture unless you remember it first, and short-term memory grows with practice. What Changed? splits a round into a short MEMORIZE step and a FIND step for 5 changes — simple rules and a short round to wake up your memory any time.",
+   "forWhom": [
+    "Anyone looking for a short brain game that tests what you remember of a picture",
+    "Anyone who wants to earn 3 stars by making the most of memory time and hints",
+    "Anyone who wants to collect calendar trophies and badges with the Daily Challenge"
+   ],
+   "features": [
+    [
+     "🧠",
+     "Memorize the original, then find 5 changes",
+     "First memorize the original picture (MEMORIZE), then after a 0.6-second flash transition find the 5 changes in the modified picture (FIND). Each found spot gets a green hand-drawn ring and a sparkle, and a missed tap costs one heart — lose all 3 hearts and you try again. After clearing, you can toggle between the original ↔ changed picture to compare."
+    ],
+    [
+     "🖼️",
+     "70 doodle illustration stages",
+     "70 stages of doodle illustrations across cafe·kitchen, nature·travel, bookshop·flower shop and art studio themes (50 built in plus 20 loaded in), with 5 changes per stage — 350 changes in all. Filter by theme and switch between To find and Found tabs, with Easy · Normal · Hard difficulty tags."
+    ],
+    [
+     "⏱️",
+     "30/20/10-second memory time and Relax mode",
+     "Memory time is Easy 30 s · Normal 20 s · Hard 10 s, and you can skip ahead with “Start now!” once memorized. In Relax mode (∞) there is no timer and missed taps never cost hearts. You also get 1 Peek per stage (the original shown for 3 seconds), 3 hints and zoom up to 3× with a double-tap or pinch."
+    ],
+    [
+     "📅",
+     "Daily Challenge and 20 badges",
+     "Today's challenge picture is set by the date; completing it stamps a 🏆 trophy on the calendar and keeps your streak going. Collect 20 badges — First Find, 10 Cleared, 50 Master, Perfect Clear, No-Hint Detective, Under 30 Seconds, 30 Stars, 7-Day Streak and more. A 4-tab bar (Home · Challenge · Badges · More) and a 2-column picture list make it easy with one hand."
+    ],
+    [
+     "📱",
+     "Auto-rotating game screen and dark mode",
+     "Home, Challenge, Badges and More stay in portrait, and the game screen rotates automatically to landscape to show the 16:9 picture large, returning to portrait when you leave. The app follows your device's dark mode, switching between a pastel lavender day theme and a Midnight Indigo night theme, with sound and vibration options and 4-language UI (Korean · English · 日本語 · Español)."
+    ]
+   ],
+   "tips": [
+    "If a picture looks busy, double-tap or use the zoom button to enlarge it to 2× or 3× and compare. Save your Peek (once, 3 seconds) and 3 hints for when you are stuck, or switch on Relax mode to memorize slowly.",
+    "You earn 3 stars by finding all 5 within 90 seconds with no mistakes. Take in the picture during memory time, tap “Start now!”, then continue to the next unfinished picture in the To find tab — and don't forget today's Daily Challenge."
+   ],
+   "diffs": [
+    "Instead of comparing two pictures side by side, you memorize the original first and then find 5 changes in a single changed picture — a flash-memory puzzle.",
+    "Memory time (30/20/10 s · Relax ∞), 1 peek (3 seconds), 3 hints, zoom up to 3×, 1–3 stars and combos, all in one app.",
+    "70 stages, 20 badges, a Daily Challenge and calendar trophies — with no sign-up or login, progress stays on your device only."
+   ],
+   "faqs": [
+    [
+     "How are stars awarded?",
+     "Find all 5 changes within 90 seconds with no mistakes for 3 stars, within 180 seconds with at most 1 mistake for 2 stars, and otherwise 1 star. Your best stars are saved for each cleared picture so you can play again for a better score."
+    ],
+    [
+     "How do memory time and Peek work?",
+     "Memory time is Easy 30 s · Normal 20 s · Hard 10 s, and you can skip ahead with “Start now!”. On the changed picture you get one Peek per stage that shows the original again for 3 seconds, and Relax mode has no timer (∞) so you can take your time."
+    ],
+    [
+     "Where is my progress stored?",
+     "Cleared stages, stars, badges, calendar trophies and settings are stored only on your device and are never sent to a server. You can delete them at any time by uninstalling the app or using More → Reset all."
+    ],
+    [
+     "How are extra stages loaded?",
+     "Beyond the 50 stages built in, the app fetches new stage images and the stage list from the studio's stage server (studiobomi.github.io) and adds them to the home list automatically. Only stage images and the list are fetched — no personal information is sent."
+    ],
+    [
+     "Do I need to sign up or log in?",
+     "No. There is no account, sign-up or login, and the app does not collect personal information such as your name, phone number or email."
+    ]
+   ],
+   "seoTitle": "What Changed? — Memorize the Picture, Find 5 Changes · 70 Stages | Studio Bomi",
+   "seoDesc": "A flash-memory puzzle: memorize the original picture, then find 5 changes in the modified one. 70 doodle stages, 30/20/10-second memory time, Relax ∞, 1 peek, 3 hints, 1–3 stars, a Daily Challenge and 20 badges.",
+   "keywords": [
+    "What Changed?",
+    "memory puzzle",
+    "flash memory game",
+    "memory game",
+    "brain game",
+    "puzzle game",
+    "spot the change",
+    "Daily Challenge",
+    "badges",
+    "뭐가 바꼈지?",
+    "com.triplej.dailyflashmemory"
+   ],
+   "langsLabel": "Korean · English · Japanese · Spanish",
+   "audienceLabel": "Ages 13+",
+   "priceLabel": "Free (with ads)"
+  },
+  "ja": {
+   "name": "何が変わった？",
+   "altName": "What Changed?",
+   "sub": "瞬間記憶の落書きパズル・70ステージ・今日のチャレンジ・バッジ20種",
+   "tagline": "元の絵を覚えて、変わった絵から5か所の変化を探す瞬間記憶ゲーム — 70ステージとバッジ20種",
+   "short": "元の絵を少し覚えてから、変わった絵で違い5か所を探す瞬間記憶パズル。ステージごとに記憶時間30/20/10秒（リラックス∞）・ハート3・ヒント3・もう一度見る1回、星1〜3、今日のチャレンジとバッジ20種が楽しめます。",
+   "lead": "何が変わった？は、元の絵を先に覚えてから、一瞬で切り替わった絵で変わった場所5か所を探す瞬間記憶の脳トレゲームです。カフェ・自然・本屋・アトリエを描いたあたたかい落書きイラスト70ステージ（内蔵50＋追加で読み込む20）が用意されており、見つけた場所には緑の手描き丸が描かれます。記憶時間、もう一度見る、ヒント、拡大、星、今日のチャレンジ、バッジ20種で毎日の記憶力を積み重ねましょう。",
+   "chips": [
+    "落書きイラスト70ステージ",
+    "記憶30/20/10秒・リラックス∞",
+    "今日のチャレンジ・バッジ20種"
+   ],
+   "problem": "絵を一度見ただけではどこが変わったか気づきにくく、短い瞬間記憶は使うほど良くなります。何が変わった？は、元の絵を少し覚える MEMORIZE と、変わった絵で5か所を探す FIND を分けることで、ルールが簡単で1回が短く、気軽に記憶力を目覚めさせられる時間を作ります。",
+   "forWhom": [
+    "絵を覚えて変わった場所を探す短い脳トレを探している方",
+    "記憶時間とヒントを大切にしながら星3つを目指したい方",
+    "毎日の今日のチャレンジでカレンダーのトロフィーとバッジを集めたい方"
+   ],
+   "features": [
+    [
+     "🧠",
+     "元の絵を覚えて、変わった絵から5か所を見つける",
+     "まず元の絵を覚え（MEMORIZE）、0.6秒の切り替えのあと、変わった絵（FIND）で変化した5か所をタップして探します。見つけた場所には緑の手描き丸ときらめきが描かれ、外して押すとハートが1つ減り、ハート3つを失うと再挑戦です。クリア後は元の絵 ↔ 変わった絵を切り替えて見比べられます。"
+    ],
+    [
+     "🖼️",
+     "落書きイラスト70ステージ",
+     "カフェ・キッチン、自然・旅行、本屋・花屋、アトリエのテーマであたたかい落書きイラスト70ステージ（内蔵50＋追加で読み込む20）、各ステージ変化5か所で合計350か所を収録しました。テーマフィルターと未発見・発見済みタブ、難易度タグ（かんたん・ふつう・むずかしい）で好きな絵を選べます。"
+    ],
+    [
+     "⏱️",
+     "記憶時間30・20・10秒とリラックスモード",
+     "記憶時間は かんたん30秒・ふつう20秒・むずかしい10秒で、覚えたら「すぐ始める」で先に進めます。リラックスモード（∞）では時間制限なしでゆっくり覚えられ、間違えてもハートは減りません。行き詰まったらステージごとに1回、3秒間だけ元の絵を見せる「もう一度見る」、ヒント3回、ダブルタップやピンチで最大3倍の拡大も使えます。"
+    ],
+    [
+     "📅",
+     "今日のチャレンジとバッジ20種",
+     "日付ごとに今日のチャレンジの絵が決まり、完了するとカレンダーに🏆トロフィーが押されてストリークが続きます。初発見・10個突破・50個マスター・パーフェクトクリア・ノーヒント探偵・30秒切り・星30個・7日皆勤などバッジ20種を少しずつ集めましょう。4タブナビ（ホーム・チャレンジ・バッジ・その他）と2列の絵の一覧で片手でも快適です。"
+    ],
+    [
+     "📱",
+     "横向きに自動回転するゲーム画面とダークモード",
+     "ホーム・チャレンジ・バッジ・その他は縦画面のまま、ゲーム画面に入ると横向きに自動回転して16:9の絵を大きく表示し、出るとすぐに縦へ戻ります。端末のダークモードに合わせて、パステルラベンダーの昼テーマとミッドナイトインディゴの夜テーマが自動で切り替わります。効果音・振動設定と4言語UI（한국어·English·日本語·Español）に対応します。"
+    ]
+   ],
+   "tips": [
+    "絵が込み入って見えたらダブルタップか拡大ボタンで2倍・3倍に拡大して見比べましょう。行き詰まったときのために「もう一度見る」（1回・3秒）とヒント（3回）を取っておき、むずかしければリラックスモードでゆっくり覚えるのもおすすめです。",
+    "星3つはミスなしで90秒以内に5か所すべて見つけると獲得できます。記憶時間のうちに絵を整理して覚え、「すぐ始める」で進み、未発見タブの次の絵へ続けると、今日のチャレンジも忘れずに楽しめます。"
+   ],
+   "diffs": [
+    "2枚の絵を並べて探す間違い探しとは違い、元の絵を先に覚えてから変わった1枚の絵で5か所を探す瞬間記憶パズルです。",
+    "記憶時間（30/20/10秒・リラックス∞）、もう一度見る1回（3秒）、ヒント3回、最大3倍拡大、星1〜3とコンボをひとつのアプリにまとめました。",
+    "70ステージとバッジ20種、今日のチャレンジ・カレンダートロフィーまで備え、会員登録・ログインなしで進行記録は端末内にのみ保存されます。"
+   ],
+   "faqs": [
+    [
+     "星はどうやって決まりますか？",
+     "ミスなしで90秒以内に5か所すべて見つけると星3つ、ミス1回以下で180秒以内なら星2つ、それ以外は星1つです。見つけた絵には最高の星が記録され、もう一度挑戦してより良い星を狙えます。"
+    ],
+    [
+     "記憶時間ともう一度見るはどう使いますか？",
+     "記憶時間は かんたん30秒・ふつう20秒・むずかしい10秒で、覚えたら「すぐ始める」で先に進めます。変わった絵のステップではステージごとに1回、3秒間だけ元の絵を見せる「もう一度見る」が使え、リラックスモードは時間制限なし（∞）でゆっくり楽しめます。"
+    ],
+    [
+     "進行記録はどこに保存されますか？",
+     "見つけたステージ、星、バッジ、カレンダートロフィー、設定は端末内にのみ保存され、外部サーバーには送信されません。アプリを削除するか、その他 → 全データ初期化でいつでも消去できます。"
+    ],
+    [
+     "追加ステージはどうやって読み込みますか？",
+     "内蔵の50ステージに加えて、アプリがステージ一覧サーバー（studiobomi.github.io）から新しいステージ画像と一覧を取得し、ホームの一覧に自動で追加します。取得するのはステージ画像と一覧だけで、個人情報は送りません。"
+    ],
+    [
+     "会員登録やログインは必要ですか？",
+     "いいえ。アカウント・会員登録・ログインはなく、名前・電話番号・メールなどの個人情報を収集しません。"
+    ]
+   ],
+   "seoTitle": "何が変わった？ — 元の絵を覚えて5か所探す瞬間記憶パズル・70ステージ | Studio Bomi",
+   "seoDesc": "元の絵を覚えてから、変わった絵で5か所の変化を探す瞬間記憶パズル。落書きイラスト70ステージ、記憶時間30/20/10秒・リラックス∞、もう一度見る1回、ヒント3回、星1〜3、今日のチャレンジとバッジ20種。",
+   "keywords": [
+    "何が変わった？",
+    "瞬間記憶",
+    "記憶力ゲーム",
+    "脳トレゲーム",
+    "パズルゲーム",
+    "間違い探し",
+    "今日のチャレンジ",
+    "バッジ",
+    "What Changed?",
+    "memory puzzle",
+    "com.triplej.dailyflashmemory"
+   ],
+   "langsLabel": "韓国語 · English · 日本語 · Español",
+   "audienceLabel": "13歳以上",
+   "priceLabel": "無料（広告あり）"
+  },
+  "es": {
+   "name": "¿Qué Cambió?",
+   "altName": "What Changed?",
+   "sub": "Puzle de memoria instantánea doodle · 70 niveles · Reto de hoy y 20 insignias",
+   "tagline": "Memoriza la imagen original y encuentra 5 cambios en la modificada: un juego de memoria instantánea con 70 niveles y 20 insignias",
+   "short": "Un puzle de memoria instantánea: memoriza la imagen original y encuentra 5 cambios en la modificada. Cada nivel tiene tiempo de memoria de 30/20/10 s (o Modo relax ∞), 3 corazones, 3 pistas y 1 vista, con 1–3 estrellas, Reto de hoy y 20 insignias.",
+   "lead": "¿Qué Cambió? es un juego de memoria instantánea en el que primero memorizas una imagen original y luego encuentras 5 cambios en la imagen modificada. Hay 70 niveles de cálidas ilustraciones doodle —cafetería, naturaleza, librerías y talleres (50 incluidos y 20 que se cargan aparte)— y cada acierto se marca con un círculo verde. El tiempo de memoria, la vista, las pistas, el zoom, las estrellas, el Reto de hoy y 20 insignias te ayudan a entrenar la memoria cada día.",
+   "chips": [
+    "70 niveles doodle",
+    "Memoria 30/20/10 s · Relax ∞",
+    "Reto de hoy y 20 insignias"
+   ],
+   "problem": "Cuesta notar qué cambió en una imagen si no la recuerdas primero, y la memoria instantánea mejora con la práctica. ¿Qué Cambió? divide la partida en un breve paso MEMORIZE y otro FIND de 5 cambios: reglas sencillas y rondas cortas para despertar la memoria en cualquier momento.",
+   "forWhom": [
+    "Quien busca un juego mental breve que ponga a prueba lo que recuerda de una imagen",
+    "Quien quiere ganar 3 estrellas aprovechando bien el tiempo de memoria y las pistas",
+    "Quien quiere reunir trofeos de calendario e insignias con el Reto de hoy"
+   ],
+   "features": [
+    [
+     "🧠",
+     "Memoriza la original y encuentra 5 cambios",
+     "Primero memoriza la imagen original (MEMORIZE) y, tras un cambio de 0,6 s, encuentra los 5 cambios en la imagen modificada (FIND). Cada acierto se marca con un círculo verde dibujado a mano y un brillo; un toque fallido cuesta un corazón, y si pierdes los 3, vuelves a intentarlo. Al superar el nivel puedes alternar entre la original ↔ la cambiada para comparar."
+    ],
+    [
+     "🖼️",
+     "70 niveles de ilustraciones doodle",
+     "70 niveles de cálidas ilustraciones doodle en temas de cafetería·cocina, naturaleza·viajes, librería·floristería y taller (50 incluidos y 20 que se cargan aparte), con 5 cambios por nivel: 350 cambios en total. Filtra por tema y cambia entre las pestañas Por encontrar y Encontrados, con etiquetas de dificultad Fácil · Normal · Difícil."
+    ],
+    [
+     "⏱️",
+     "Tiempo de memoria de 30/20/10 s y Modo relax",
+     "El tiempo de memoria es Fácil 30 s · Normal 20 s · Difícil 10 s, y puedes avanzar con «¡Empezar!» en cuanto la memorices. En Modo relax (∞) no hay tiempo y los fallos no quitan corazones. Además tienes 1 vista por nivel (la original durante 3 segundos), 3 pistas y zoom hasta 3× con doble toque o pinza."
+    ],
+    [
+     "📅",
+     "Reto de hoy y 20 insignias",
+     "La fecha decide la imagen del reto de hoy; al completarla se sella el calendario con un 🏆 y se mantiene la racha. Reúne 20 insignias: Primer hallazgo, 10 superados, Maestro de 50, Victoria perfecta, Detective sin pistas, Menos de 30 segundos, 30 estrellas, Racha de 7 días y más. Una barra de 4 pestañas (Inicio · Reto · Insignias · Más) y una lista de imágenes en 2 columnas lo hacen cómodo con una mano."
+    ],
+    [
+     "📱",
+     "Pantalla de juego que gira sola y modo oscuro",
+     "Inicio, Reto, Insignias y Más siguen en vertical, y la pantalla del juego gira automáticamente a horizontal para mostrar grande la imagen 16:9 y vuelve a vertical al salir. La app sigue el modo oscuro del dispositivo y cambia entre un tema diurno lavanda pastel y Midnight Indigo nocturno, con ajustes de sonido y vibración e interfaz en 4 idiomas (coreano · English · 日本語 · Español)."
+    ]
+   ],
+   "tips": [
+    "Si una imagen parece muy cargada, toca dos veces o usa el botón de zoom para ampliar a 2× o 3× y comparar. Guarda la vista (1 vez, 3 segundos) y las 3 pistas para cuando te atores, o activa Modo relax para memorizar con calma.",
+    "Ganas 3 estrellas si encuentras los 5 cambios en 90 s sin fallos. Fíjate bien en la imagen durante el tiempo de memoria, pulsa «¡Empezar!» y sigue con la siguiente imagen en la pestaña Por encontrar: así no te pierdes el Reto de hoy."
+   ],
+   "diffs": [
+    "En lugar de comparar dos imágenes lado a lado, memorizas primero la original y luego encuentras 5 cambios en una sola imagen cambiada: un puzle de memoria instantánea.",
+    "Tiempo de memoria (30/20/10 s · Relax ∞), 1 vista (3 segundos), 3 pistas, zoom hasta 3×, 1–3 estrellas y combos, todo en una sola app.",
+    "70 niveles, 20 insignias, Reto de hoy y trofeos de calendario; sin registro ni inicio de sesión, el progreso queda solo en tu dispositivo."
+   ],
+   "faqs": [
+    [
+     "¿Cómo se otorgan las estrellas?",
+     "Encuentra los 5 cambios en 90 s sin fallos para 3 estrellas, en 180 s con 1 fallo como máximo para 2 estrellas y, en los demás casos, 1 estrella. Tus mejores estrellas se guardan en cada imagen resuelta para que repitas y superes tu marca."
+    ],
+    [
+     "¿Cómo funcionan el tiempo de memoria y la vista?",
+     "El tiempo de memoria es Fácil 30 s · Normal 20 s · Difícil 10 s, y puedes avanzar con «¡Empezar!». En la imagen cambiada tienes una vista por nivel que muestra la original durante 3 segundos, y Modo relax no tiene tiempo (∞) para ir con calma."
+    ],
+    [
+     "¿Dónde se guarda mi progreso?",
+     "Los niveles resueltos, estrellas, insignias, trofeos de calendario y ajustes se guardan solo en tu dispositivo y nunca se envían a un servidor. Puedes borrarlos en cualquier momento desinstalando la app o con Más → Restablecer todo."
+    ],
+    [
+     "¿Cómo se cargan los niveles extra?",
+     "Además de los 50 niveles incluidos, la app obtiene nuevas imágenes y la lista de niveles del servidor del estudio (studiobomi.github.io) y las añade automáticamente a la lista de inicio. Solo se descargan imágenes y la lista; no se envía información personal."
+    ],
+    [
+     "¿Necesito registrarme o iniciar sesión?",
+     "No. No hay cuenta, registro ni inicio de sesión, y la app no recopila datos personales como tu nombre, teléfono o correo."
+    ]
+   ],
+   "seoTitle": "¿Qué Cambió? — Memoriza la imagen y encuentra 5 cambios, 70 niveles | Studio Bomi",
+   "seoDesc": "Puzle de memoria instantánea: memoriza la imagen original y encuentra 5 cambios en la modificada. 70 niveles doodle, memoria de 30/20/10 s, Relax ∞, 1 vista, 3 pistas, 1–3 estrellas, Reto de hoy y 20 insignias.",
+   "keywords": [
+    "¿Qué Cambió?",
+    "juego de memoria",
+    "memoria instantánea",
+    "juego mental",
+    "puzle",
+    "encuentra las diferencias",
+    "Reto de hoy",
+    "insignias",
+    "What Changed?",
+    "com.triplej.dailyflashmemory"
+   ],
+   "langsLabel": "Coreano · English · 日本語 · Español",
+   "audienceLabel": "13 años o más",
+   "priceLabel": "Gratis (con anuncios)"
+  }
+ }
+}

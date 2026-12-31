@@ -3,7 +3,7 @@
  "baseUrl": "https://studiobomi.github.io",
  "email": "esizjh@gmail.com",
  "playDeveloperUrl": "https://play.google.com/store/apps/dev?id=5362761562822940420",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "locales": [
   "ko",
   "en",
@@ -295,7 +295,7 @@
    "searchEmpty": "‘{q}’에 맞는 앱을 찾지 못했어요. 다른 검색어로 찾아보거나 전체 앱을 둘러보세요.",
    "searchStart": "앱 이름이나 기능을 검색해 보세요. 예: 스도쿠, 성경, 반려동물",
    "homeH1": "일상을 가볍게 만드는 **Studio Bomi** 안드로이드 앱 포털",
-   "homeLead": "습관·신앙·반려동물·건강·메모·퍼즐까지, Studio Bomi가 직접 만드는 24개의 작은 Android 앱을 한곳에서 소개합니다. 앱별 기능과 사용 방법을 살펴보고 Google Play에서 바로 설치해 보세요.",
+   "homeLead": "습관·신앙·반려동물·건강·메모·퍼즐까지, Studio Bomi가 직접 만드는 25개의 작은 Android 앱을 한곳에서 소개합니다. 앱별 기능과 사용 방법을 살펴보고 Google Play에서 바로 설치해 보세요.",
    "homeSearchButton": "검색",
    "homeSearchHint": "예: 스도쿠, 성경, 반려동물",
    "statApps": "소개된 앱",
@@ -451,7 +451,7 @@
    "searchEmpty": "No app matches “{q}”. Try another keyword or browse all apps.",
    "searchStart": "Search by app name or feature. e.g. sudoku, bible, pets",
    "homeH1": "**Studio Bomi** — thoughtful Android apps for everyday life",
-   "homeLead": "From faith and habits to pets, health, notes and puzzles — explore the 24 small Android apps made by Studio Bomi. See what each app does, how to use it, and install it from Google Play.",
+   "homeLead": "From faith and habits to pets, health, notes and puzzles — explore the 25 small Android apps made by Studio Bomi. See what each app does, how to use it, and install it from Google Play.",
    "homeSearchButton": "Search",
    "homeSearchHint": "e.g. sudoku, bible, pets",
    "statApps": "Apps",
@@ -607,7 +607,7 @@
    "searchEmpty": "「{q}」に合うアプリが見つかりませんでした。別のキーワードで検索するか、すべてのアプリをご覧ください。",
    "searchStart": "アプリ名や機能で検索してみましょう。例：数独、聖書、ペット",
    "homeH1": "毎日を軽やかにする **Studio Bomi** のAndroidアプリポータル",
-   "homeLead": "習慣・信仰・ペット・健康・メモ・パズルまで。Studio Bomi がつくる24個の小さなAndroidアプリをひとつの場所でご紹介します。機能や使い方を確かめて、Google Play からすぐにインストール。",
+   "homeLead": "習慣・信仰・ペット・健康・メモ・パズルまで。Studio Bomi がつくる25個の小さなAndroidアプリをひとつの場所でご紹介します。機能や使い方を確かめて、Google Play からすぐにインストール。",
    "homeSearchButton": "検索",
    "homeSearchHint": "例：数独、聖書、ペット",
    "statApps": "アプリ",
@@ -763,7 +763,7 @@
    "searchEmpty": "Ninguna app coincide con «{q}». Prueba otra palabra clave o explora todas las apps.",
    "searchStart": "Busca por nombre de app o función. Ej.: sudoku, biblia, mascotas",
    "homeH1": "**Studio Bomi** — apps de Android para el día a día",
-   "homeLead": "De la fe y los hábitos a las mascotas, la salud, las notas y los puzles: descubre las 24 pequeñas apps de Android creadas por Studio Bomi. Conoce qué hace cada app, cómo usarla e instálala desde Google Play.",
+   "homeLead": "De la fe y los hábitos a las mascotas, la salud, las notas y los puzles: descubre las 25 pequeñas apps de Android creadas por Studio Bomi. Conoce qué hace cada app, cómo usarla e instálala desde Google Play.",
    "homeSearchButton": "Buscar",
    "homeSearchHint": "Ej.: sudoku, biblia, mascotas",
    "statApps": "Apps",
@@ -845,8 +845,8 @@
  },
  "home": {
   "ko": {
-   "seoTitle": "Studio Bomi — 일상을 가볍게 만드는 안드로이드 앱 포털 | 24개 앱",
-   "seoDesc": "Studio Bomi가 만드는 24개 안드로이드 앱을 한곳에서. 하루성경·하루불경·하루기도·하루찬송·하루 스도쿠·하루 노노그램·하루노트·하루 펫로그·하루단식·하루 틀린그림찾기 등 앱별 기능, 사용 방법, Google Play 다운로드 링크와 개인정보처리방침을 확인하세요.",
+   "seoTitle": "Studio Bomi — 일상을 가볍게 만드는 안드로이드 앱 포털 | 25개 앱",
+   "seoDesc": "Studio Bomi가 만드는 25개 안드로이드 앱을 한곳에서. 하루성경·하루불경·하루기도·하루찬송·하루 스도쿠·하루 노노그램·하루노트·하루 펫로그·하루단식·하루 틀린그림찾기·뭐가 바꼈지? 등 앱별 기능, 사용 방법, Google Play 다운로드 링크와 개인정보처리방침을 확인하세요.",
    "keywords": [
     "Studio Bomi",
     "안드로이드 앱",
@@ -866,12 +866,13 @@
     "Google Play",
     "하루단식",
     "하루 뽀모도로",
-    "하루 틀린그림찾기"
+    "하루 틀린그림찾기",
+    "뭐가 바꼈지?"
    ]
   },
   "en": {
-   "seoTitle": "Studio Bomi — Thoughtful Android Apps & App Portal | 24 Apps",
-   "seoDesc": "Explore 24 small Android apps by Studio Bomi in one place — Daily Bible, Daily Sutra, Daily Prayer, Daily Hymn, Daily Sudoku, Daily Nonogram, Daily Note, Daily Pet Log, Daily Fasting, Daily Spot the Difference and more. Features, how-to guides, Google Play links and privacy policies.",
+   "seoTitle": "Studio Bomi — Thoughtful Android Apps & App Portal | 25 Apps",
+   "seoDesc": "Explore 25 small Android apps by Studio Bomi in one place — Daily Bible, Daily Sutra, Daily Prayer, Daily Hymn, Daily Sudoku, Daily Nonogram, Daily Note, Daily Pet Log, Daily Fasting, Daily Spot the Difference, What Changed? and more. Features, how-to guides, Google Play links and privacy policies.",
    "keywords": [
     "Studio Bomi",
     "Android apps",
@@ -891,12 +892,13 @@
     "Google Play",
     "Daily Fasting",
     "Daily Pomodoro",
-    "Daily Spot the Difference"
+    "Daily Spot the Difference",
+    "What Changed?"
    ]
   },
   "ja": {
-   "seoTitle": "Studio Bomi — 毎日を軽やかにするAndroidアプリポータル | 24アプリ",
-   "seoDesc": "Studio Bomi がつくる24個のAndroidアプリをひとつの場所で。ハル聖書・Daily Sutra・ハル祈り・ハル讃美・ハル数独・ハルノノグラム・ハルノート・ハルペットログ・ハルノダンショク・ハル間違い探し などの機能、使い方、Google Play ダウンロードリンク、プライバシーポリシーを確認できます。",
+   "seoTitle": "Studio Bomi — 毎日を軽やかにするAndroidアプリポータル | 25アプリ",
+   "seoDesc": "Studio Bomi がつくる25個のAndroidアプリをひとつの場所で。ハル聖書・Daily Sutra・ハル祈り・ハル讃美・ハル数独・ハルノノグラム・ハルノート・ハルペットログ・ハルノダンショク・ハル間違い探し・何が変わった？ などの機能、使い方、Google Play ダウンロードリンク、プライバシーポリシーを確認できます。",
    "keywords": [
     "Studio Bomi",
     "Androidアプリ",
@@ -914,12 +916,13 @@
     "Google Play",
     "ハルノダンショク",
     "ハルポモドーロ",
-    "ハル間違い探し"
+    "ハル間違い探し",
+    "何が変わった？"
    ]
   },
   "es": {
-   "seoTitle": "Studio Bomi — apps de Android para el día a día | Portal con 24 apps",
-   "seoDesc": "Descubre en un solo lugar las 24 pequeñas apps de Android de Studio Bomi: Biblia Diaria, Daily Sutra, Oración Diaria, Himno Diario, Sudoku Diario, Nonograma Diario, Notas Diarias, Registro de Mascotas, Ayuno Diario, Diferencias Diarias y más. Funciones, guías de uso, enlaces de Google Play y políticas de privacidad.",
+   "seoTitle": "Studio Bomi — apps de Android para el día a día | Portal con 25 apps",
+   "seoDesc": "Descubre en un solo lugar las 25 pequeñas apps de Android de Studio Bomi: Biblia Diaria, Daily Sutra, Oración Diaria, Himno Diario, Sudoku Diario, Nonograma Diario, Notas Diarias, Registro de Mascotas, Ayuno Diario, Diferencias Diarias, ¿Qué Cambió? y más. Funciones, guías de uso, enlaces de Google Play y políticas de privacidad.",
    "keywords": [
     "Studio Bomi",
     "apps de Android",
@@ -937,7 +940,8 @@
     "Google Play",
     "Ayuno Diario",
     "Daily Pomodoro",
-    "Diferencias Diarias"
+    "Diferencias Diarias",
+    "¿Qué Cambió?"
    ]
   }
  },
@@ -945,7 +949,7 @@
   "about": {
    "ko": {
     "seoTitle": "Studio Bomi 소개 — 일상을 가볍게 만드는 안드로이드 앱 스튜디오 | Studio Bomi",
-    "seoDesc": "Studio Bomi는 신앙·학습·퍼즐·반려동물·생산성·일상까지 24개 작은 Android 앱을 만드는 개인 개발 스튜디오입니다. 앱 철학과 원칙, 사이트 소개를 확인하세요.",
+    "seoDesc": "Studio Bomi는 신앙·학습·퍼즐·반려동물·생산성·일상까지 25개 작은 Android 앱을 만드는 개인 개발 스튜디오입니다. 앱 철학과 원칙, 사이트 소개를 확인하세요.",
     "h1": "Studio Bomi 소개",
     "lead": "Studio Bomi는 매일 쓰기 좋은 작은 Android 앱을 만드는 개인 개발 스튜디오입니다. 습관·신앙·반려동물·건강·메모·퍼즐까지, 일상에 조용히 스며드는 앱을 하나씩 만들고 있습니다.",
     "sections": [
@@ -1004,7 +1008,7 @@
    },
    "en": {
     "seoTitle": "About Studio Bomi — an independent Android app studio | Studio Bomi",
-    "seoDesc": "Studio Bomi is an independent studio making 24 small Android apps across faith, learning, puzzles, pets, productivity and everyday life. Learn about our apps and principles.",
+    "seoDesc": "Studio Bomi is an independent studio making 25 small Android apps across faith, learning, puzzles, pets, productivity and everyday life. Learn about our apps and principles.",
     "h1": "About Studio Bomi",
     "lead": "Studio Bomi is an independent studio making small Android apps that are a pleasure to use every day. From habits and faith to pets, health, notes and puzzles, we keep making apps that slip quietly into everyday life.",
     "sections": [
@@ -1122,7 +1126,7 @@
    },
    "es": {
     "seoTitle": "Acerca de Studio Bomi — estudio independiente de apps de Android | Studio Bomi",
-    "seoDesc": "Studio Bomi es un estudio independiente que crea 24 pequeñas apps de Android para fe, aprendizaje, puzles, mascotas, productividad y vida diaria. Conoce nuestras apps y principios.",
+    "seoDesc": "Studio Bomi es un estudio independiente que crea 25 pequeñas apps de Android para fe, aprendizaje, puzles, mascotas, productividad y vida diaria. Conoce nuestras apps y principios.",
     "h1": "Acerca de Studio Bomi",
     "lead": "Studio Bomi es un estudio independiente que crea pequeñas apps de Android agradables de usar cada día. De los hábitos y la fe a las mascotas, la salud, las notas y los puzles, seguimos haciendo apps que se integran con calma en el día a día.",
     "sections": [
