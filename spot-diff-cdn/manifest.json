@@ -1080,6 +1080,546 @@
           "label": "작업대 송곳 손잡이 나무색→민트"
         }
       ]
+    },
+    {
+      "id": "stage71_seaside_cafe",
+      "index": 71,
+      "title": {
+        "ko": "바다 마을 카페",
+        "en": "Seaside Village Café",
+        "ja": "海辺のカフェ",
+        "es": "Café junto al mar"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "cafe",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage71_seaside_cafe/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage71_seaside_cafe/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 233.9,
+          "cy": 69.0,
+          "r": 60.3,
+          "label": "2층 파란 창틀 유리창 파랑→분홍"
+        },
+        {
+          "id": 2,
+          "cx": 420.1,
+          "cy": 436.2,
+          "r": 119.6,
+          "label": "서핑보드 청록→분홍"
+        },
+        {
+          "id": 3,
+          "cx": 726.2,
+          "cy": 293.5,
+          "r": 128.6,
+          "label": "노란 파라솔 노랑→민트"
+        },
+        {
+          "id": 4,
+          "cx": 72.3,
+          "cy": 544.5,
+          "r": 50.9,
+          "label": "왼쪽 제라늄 꽃 분홍→노랑"
+        },
+        {
+          "id": 5,
+          "cx": 648.3,
+          "cy": 478.9,
+          "r": 59.8,
+          "label": "왼쪽 줄무늬 의자 천 분홍→하늘"
+        }
+      ]
+    },
+    {
+      "id": "stage72_waffle_cafe",
+      "index": 72,
+      "title": {
+        "ko": "달콤한 와플 카페",
+        "en": "Sweet Waffle Café",
+        "ja": "ワッフルカフェ",
+        "es": "Café de gofres"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "cafe",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage72_waffle_cafe/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage72_waffle_cafe/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 707.6,
+          "cy": 79.9,
+          "r": 63.8,
+          "label": "천장 램프 갓 노랑→민트"
+        },
+        {
+          "id": 2,
+          "cx": 288.6,
+          "cy": 366.6,
+          "r": 51.8,
+          "label": "빨간 시럽병 빨강→하늘"
+        },
+        {
+          "id": 3,
+          "cx": 970.6,
+          "cy": 384.8,
+          "r": 39.7,
+          "label": "창가 화분 갈색→하늘"
+        },
+        {
+          "id": 4,
+          "cx": 153.9,
+          "cy": 577.6,
+          "r": 42.0,
+          "label": "왼쪽 작은 꿀병 꿀 노랑→보라"
+        },
+        {
+          "id": 5,
+          "cx": 908.4,
+          "cy": 526.7,
+          "r": 42.9,
+          "label": "식탁 커피잔 흰색→분홍"
+        }
+      ]
+    },
+    {
+      "id": "stage73_boardgame_cafe",
+      "index": 73,
+      "title": {
+        "ko": "보드게임 카페",
+        "en": "Board Game Café",
+        "ja": "ボードゲームカフェ",
+        "es": "Café de juegos de mesa"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "cafe",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage73_boardgame_cafe/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage73_boardgame_cafe/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 752.2,
+          "cy": 155.4,
+          "r": 42.4,
+          "label": "선반 위 분홍 게임 상자 분홍→하늘"
+        },
+        {
+          "id": 2,
+          "cx": 1080.1,
+          "cy": 86.3,
+          "r": 37.9,
+          "label": "선반 위 선인장 초록→분홍"
+        },
+        {
+          "id": 3,
+          "cx": 949.4,
+          "cy": 449.9,
+          "r": 35.7,
+          "label": "오른쪽 식탁 모래시계 갈색→파랑"
+        },
+        {
+          "id": 4,
+          "cx": 112.0,
+          "cy": 608.5,
+          "r": 36.6,
+          "label": "왼쪽 아래 사탕 그릇 연회색→민트"
+        },
+        {
+          "id": 5,
+          "cx": 808.8,
+          "cy": 530.0,
+          "r": 32.6,
+          "label": "오른쪽 식탁 흰 머그컵 흰색→분홍"
+        }
+      ]
+    },
+    {
+      "id": "stage74_lavender_field",
+      "index": 74,
+      "title": {
+        "ko": "라벤더 밭 산책",
+        "en": "Lavender Field Stroll",
+        "ja": "ラベンダー畑",
+        "es": "Paseo por el campo de lavanda"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "nature",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage74_lavender_field/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage74_lavender_field/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 930.0,
+          "cy": 337.3,
+          "r": 87.9,
+          "label": "나무 표지판 갈색→하늘"
+        },
+        {
+          "id": 2,
+          "cx": 1071.2,
+          "cy": 247.6,
+          "r": 51.3,
+          "label": "빨간 트럭 빨강→파랑"
+        },
+        {
+          "id": 3,
+          "cx": 208.7,
+          "cy": 508.2,
+          "r": 80.8,
+          "label": "노란 벌통 노랑→분홍"
+        },
+        {
+          "id": 4,
+          "cx": 809.8,
+          "cy": 569.0,
+          "r": 95.5,
+          "label": "라벤더 바구니 갈색→민트"
+        },
+        {
+          "id": 5,
+          "cx": 1065.6,
+          "cy": 453.1,
+          "r": 72.8,
+          "label": "밀짚모자 노랑→보라"
+        }
+      ]
+    },
+    {
+      "id": "stage75_bamboo_grove",
+      "index": 75,
+      "title": {
+        "ko": "대나무 숲 산책로",
+        "en": "Bamboo Grove Path",
+        "ja": "竹やぶの小道",
+        "es": "Sendero del bosque de bambú"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "nature",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage75_bamboo_grove/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage75_bamboo_grove/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 986.3,
+          "cy": 197.0,
+          "r": 37.9,
+          "label": "오른쪽 매단 등불 노랑→하늘"
+        },
+        {
+          "id": 2,
+          "cx": 480.6,
+          "cy": 324.0,
+          "r": 43.3,
+          "label": "대문 나무문 갈색→보라"
+        },
+        {
+          "id": 3,
+          "cx": 739.3,
+          "cy": 387.1,
+          "r": 46.0,
+          "label": "나무 표지판 갈색→민트"
+        },
+        {
+          "id": 4,
+          "cx": 593.6,
+          "cy": 499.0,
+          "r": 52.7,
+          "label": "보라 붓꽃 보라→노랑"
+        },
+        {
+          "id": 5,
+          "cx": 976.4,
+          "cy": 569.6,
+          "r": 55.8,
+          "label": "대나무 바구니 갈색→분홍"
+        }
+      ]
+    },
+    {
+      "id": "stage76_ice_fishing",
+      "index": 76,
+      "title": {
+        "ko": "얼음 호수 낚시",
+        "en": "Ice Fishing on the Lake",
+        "ja": "凍った湖の氷上釣り",
+        "es": "Pesca en el lago helado"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "nature",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage76_ice_fishing/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage76_ice_fishing/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 208.1,
+          "cy": 434.4,
+          "r": 36.6,
+          "label": "나무 의자 갈색→민트"
+        },
+        {
+          "id": 2,
+          "cx": 373.8,
+          "cy": 410.0,
+          "r": 35.3,
+          "label": "낚시 양동이 회색→분홍"
+        },
+        {
+          "id": 3,
+          "cx": 1012.1,
+          "cy": 412.3,
+          "r": 32.6,
+          "label": "모닥불 주전자 회색→보라"
+        },
+        {
+          "id": 4,
+          "cx": 114.3,
+          "cy": 500.4,
+          "r": 29.9,
+          "label": "왼쪽 빨간 깃발 빨강→노랑"
+        },
+        {
+          "id": 5,
+          "cx": 606.2,
+          "cy": 526.0,
+          "r": 35.3,
+          "label": "보온병 주황→파랑"
+        }
+      ]
+    },
+    {
+      "id": "stage77_umbrella_shop",
+      "index": 77,
+      "title": {
+        "ko": "알록달록 우산 가게",
+        "en": "Colorful Umbrella Shop",
+        "ja": "色とりどりの傘屋さん",
+        "es": "Tienda de paraguas"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "shop",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage77_umbrella_shop/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage77_umbrella_shop/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 779.7,
+          "cy": 210.7,
+          "r": 65.6,
+          "label": "매단 하늘 우산 하늘→노랑"
+        },
+        {
+          "id": 2,
+          "cx": 833.8,
+          "cy": 295.7,
+          "r": 44.2,
+          "label": "노란 장화 한 켤레 노랑→하늘"
+        },
+        {
+          "id": 3,
+          "cx": 971.8,
+          "cy": 432.3,
+          "r": 61.6,
+          "label": "카운터 금전등록기 베이지→민트"
+        },
+        {
+          "id": 4,
+          "cx": 461.3,
+          "cy": 496.9,
+          "r": 59.4,
+          "label": "의자 위 노란 우비 노랑→분홍"
+        },
+        {
+          "id": 5,
+          "cx": 779.5,
+          "cy": 503.4,
+          "r": 35.3,
+          "label": "창가 화분 갈색→보라"
+        }
+      ]
+    },
+    {
+      "id": "stage78_candy_shop",
+      "index": 78,
+      "title": {
+        "ko": "옛날 사탕 가게",
+        "en": "Old-Fashioned Candy Shop",
+        "ja": "昔ながらの駄菓子屋",
+        "es": "Tienda de caramelos"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "shop",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage78_candy_shop/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage78_candy_shop/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 725.1,
+          "cy": 135.1,
+          "r": 67.0,
+          "label": "벽 사탕 간판 테두리 갈색→민트"
+        },
+        {
+          "id": 2,
+          "cx": 239.1,
+          "cy": 234.1,
+          "r": 33.0,
+          "label": "창가 매단 분홍 등 분홍→하늘"
+        },
+        {
+          "id": 3,
+          "cx": 738.3,
+          "cy": 364.2,
+          "r": 47.8,
+          "label": "스토브 위 주전자 구리색→분홍"
+        },
+        {
+          "id": 4,
+          "cx": 985.6,
+          "cy": 322.4,
+          "r": 75.4,
+          "label": "솜사탕 분홍→노랑, 하늘→민트"
+        },
+        {
+          "id": 5,
+          "cx": 127.7,
+          "cy": 576.4,
+          "r": 108.9,
+          "label": "사탕 술통 나무 갈색→보라"
+        }
+      ]
+    },
+    {
+      "id": "stage79_jewelry_atelier",
+      "index": 79,
+      "title": {
+        "ko": "은세공 보석 공방",
+        "en": "Silversmith Jewelry Atelier",
+        "ja": "銀細工ジュエリー工房",
+        "es": "Taller de joyería de plata"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "studio",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage79_jewelry_atelier/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage79_jewelry_atelier/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 736.6,
+          "cy": 221.2,
+          "r": 27.2,
+          "label": "선반 위 공구통 하늘회색→노랑"
+        },
+        {
+          "id": 2,
+          "cx": 760.3,
+          "cy": 128.0,
+          "r": 47.3,
+          "label": "선반 위 나무 상자 갈색→민트"
+        },
+        {
+          "id": 3,
+          "cx": 547.1,
+          "cy": 410.6,
+          "r": 58.0,
+          "label": "작업대 망치 손잡이 갈색→분홍"
+        },
+        {
+          "id": 4,
+          "cx": 753.8,
+          "cy": 361.2,
+          "r": 46.0,
+          "label": "작업대 도가니 냄비 회색→보라"
+        },
+        {
+          "id": 5,
+          "cx": 1070.4,
+          "cy": 238.3,
+          "r": 43.8,
+          "label": "오른쪽 선반 화분 갈색→하늘"
+        }
+      ]
+    },
+    {
+      "id": "stage80_hanji_studio",
+      "index": 80,
+      "title": {
+        "ko": "한지 공예 공방",
+        "en": "Hanji Paper Craft Studio",
+        "ja": "韓紙工芸の工房",
+        "es": "Taller de artesanía de hanji"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "studio",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage80_hanji_studio/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage80_hanji_studio/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 665.4,
+          "cy": 171.5,
+          "r": 37.5,
+          "label": "천장 매단 등불 연노랑→분홍"
+        },
+        {
+          "id": 2,
+          "cx": 722.4,
+          "cy": 433.3,
+          "r": 39.7,
+          "label": "선반 위 도자기 항아리 갈색→하늘"
+        },
+        {
+          "id": 3,
+          "cx": 1096.6,
+          "cy": 438.8,
+          "r": 42.0,
+          "label": "오른쪽 탁자 나무 상자 갈색→민트"
+        },
+        {
+          "id": 4,
+          "cx": 373.8,
+          "cy": 513.8,
+          "r": 38.8,
+          "label": "작업대 노란 풀 그릇 흰색→보라"
+        },
+        {
+          "id": 5,
+          "cx": 431.5,
+          "cy": 596.6,
+          "r": 27.7,
+          "label": "작업대 분홍 실패 실 분홍→민트"
+        }
+      ]
     }
   ]
 }
