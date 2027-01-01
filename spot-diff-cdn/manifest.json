@@ -1620,6 +1620,546 @@
           "label": "작업대 분홍 실패 실 분홍→민트"
         }
       ]
+    },
+    {
+      "id": "stage81_soda_fountain_cafe",
+      "index": 81,
+      "title": {
+        "ko": "옛날 소다 분수 카페",
+        "en": "Old-Fashioned Soda Fountain Café",
+        "ja": "昔ながらのソーダファウンテン",
+        "es": "Cafetería de fuente de sodas"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "cafe",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage81_soda_fountain_cafe/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage81_soda_fountain_cafe/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 857.7,
+          "cy": 121.3,
+          "r": 53.6,
+          "label": "천장 펜던트 램프 갓 노랑→분홍"
+        },
+        {
+          "id": 2,
+          "cx": 289.2,
+          "cy": 363.8,
+          "r": 59.4,
+          "label": "딸기 밀크셰이크 분홍→민트"
+        },
+        {
+          "id": 3,
+          "cx": 605.1,
+          "cy": 320.0,
+          "r": 54.0,
+          "label": "빨대 통 빨강 줄무늬→파랑"
+        },
+        {
+          "id": 4,
+          "cx": 1053.0,
+          "cy": 377.5,
+          "r": 140.2,
+          "label": "창가 빨간 소파 빨강→청록"
+        },
+        {
+          "id": 5,
+          "cx": 671.2,
+          "cy": 482.8,
+          "r": 80.4,
+          "label": "스툴 의자 빨간 쿠션 빨강→노랑"
+        }
+      ]
+    },
+    {
+      "id": "stage82_jazz_cafe",
+      "index": 82,
+      "title": {
+        "ko": "밤의 재즈 카페",
+        "en": "Night Jazz Café",
+        "ja": "夜のジャズカフェ",
+        "es": "Café de jazz nocturno"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "cafe",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage82_jazz_cafe/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage82_jazz_cafe/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 390.4,
+          "cy": 294.1,
+          "r": 29.5,
+          "label": "무대 마이크 은색→골드"
+        },
+        {
+          "id": 2,
+          "cx": 452.3,
+          "cy": 286.0,
+          "r": 28.1,
+          "label": "피아노 램프 갓 노랑→민트"
+        },
+        {
+          "id": 3,
+          "cx": 474.7,
+          "cy": 406.9,
+          "r": 36.2,
+          "label": "피아노 의자 쿠션 빨강→보라"
+        },
+        {
+          "id": 4,
+          "cx": 867.2,
+          "cy": 367.4,
+          "r": 22.8,
+          "label": "오른쪽 테이블 장미 빨강→노랑"
+        },
+        {
+          "id": 5,
+          "cx": 710.8,
+          "cy": 464.0,
+          "r": 26.3,
+          "label": "앞 테이블 장미 빨강→파랑"
+        }
+      ]
+    },
+    {
+      "id": "stage83_dining_car_cafe",
+      "index": 83,
+      "title": {
+        "ko": "기차 식당칸 카페",
+        "en": "Vintage Dining Car Café",
+        "ja": "食堂車のカフェ",
+        "es": "Café en vagón restaurante"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "cafe",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage83_dining_car_cafe/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage83_dining_car_cafe/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 910.4,
+          "cy": 121.1,
+          "r": 58.0,
+          "label": "천장 황동 램프 갓 노랑→청록"
+        },
+        {
+          "id": 2,
+          "cx": 794.6,
+          "cy": 440.4,
+          "r": 36.6,
+          "label": "뒤쪽 테이블 주전자 흰파랑→분홍"
+        },
+        {
+          "id": 3,
+          "cx": 1022.0,
+          "cy": 341.7,
+          "r": 40.2,
+          "label": "카운터 케이크 돔 유리→분홍"
+        },
+        {
+          "id": 4,
+          "cx": 490.5,
+          "cy": 525.1,
+          "r": 46.9,
+          "label": "앞 테이블 주전자 흰파랑→민트"
+        },
+        {
+          "id": 5,
+          "cx": 1124.6,
+          "cy": 507.2,
+          "r": 45.5,
+          "label": "오른쪽 튤립 노랑→분홍"
+        }
+      ]
+    },
+    {
+      "id": "stage84_rose_garden_gazebo",
+      "index": 84,
+      "title": {
+        "ko": "장미 정원 정자",
+        "en": "Rose Garden Gazebo",
+        "ja": "バラ庭園のあずまや",
+        "es": "Glorieta del jardín de rosas"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "nature",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage84_rose_garden_gazebo/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage84_rose_garden_gazebo/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 486.9,
+          "cy": 204.6,
+          "r": 138.8,
+          "label": "정자 둥근 지붕 흰색→분홍"
+        },
+        {
+          "id": 2,
+          "cx": 164.6,
+          "cy": 425.4,
+          "r": 63.8,
+          "label": "앞쪽 플라밍고 분홍→파랑"
+        },
+        {
+          "id": 3,
+          "cx": 248.1,
+          "cy": 382.2,
+          "r": 62.5,
+          "label": "뒤쪽 플라밍고 분홍→노랑"
+        },
+        {
+          "id": 4,
+          "cx": 432.8,
+          "cy": 550.9,
+          "r": 90.6,
+          "label": "나무 손수레 갈색→민트"
+        },
+        {
+          "id": 5,
+          "cx": 1068.9,
+          "cy": 514.0,
+          "r": 68.3,
+          "label": "장미 티 테이블 갈색→파랑"
+        }
+      ]
+    },
+    {
+      "id": "stage85_mushroom_woodland",
+      "index": 85,
+      "title": {
+        "ko": "버섯 숲 산책",
+        "en": "Mushroom Woodland Walk",
+        "ja": "きのこの森のさんぽ道",
+        "es": "Paseo por el bosque de setas"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "nature",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage85_mushroom_woodland/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage85_mushroom_woodland/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 467.6,
+          "cy": 212.8,
+          "r": 60.3,
+          "label": "등불 버섯 갓 갈색→청록"
+        },
+        {
+          "id": 2,
+          "cx": 204.6,
+          "cy": 417.0,
+          "r": 50.0,
+          "label": "왼쪽 빨간 버섯 갓 빨강→보라"
+        },
+        {
+          "id": 3,
+          "cx": 909.4,
+          "cy": 368.9,
+          "r": 73.7,
+          "label": "장작 더미 갈색→민트"
+        },
+        {
+          "id": 4,
+          "cx": 1091.7,
+          "cy": 432.7,
+          "r": 28.1,
+          "label": "그루터기 위 머그컵 파랑→노랑"
+        },
+        {
+          "id": 5,
+          "cx": 284.5,
+          "cy": 507.3,
+          "r": 47.3,
+          "label": "아래 빨간 버섯 갓 빨강→파랑"
+        }
+      ]
+    },
+    {
+      "id": "stage86_stargazing_hill",
+      "index": 86,
+      "title": {
+        "ko": "별 보는 언덕",
+        "en": "Stargazing Hill",
+        "ja": "星見の丘",
+        "es": "Colina para mirar las estrellas"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "nature",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage86_stargazing_hill/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage86_stargazing_hill/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 694.2,
+          "cy": 114.1,
+          "r": 41.5,
+          "label": "밤하늘 초승달 노랑→분홍"
+        },
+        {
+          "id": 2,
+          "cx": 243.3,
+          "cy": 553.8,
+          "r": 25.9,
+          "label": "돗자리 위 머그컵 베이지→민트"
+        },
+        {
+          "id": 3,
+          "cx": 437.9,
+          "cy": 528.4,
+          "r": 48.7,
+          "label": "간식 봉지 주황→하늘"
+        },
+        {
+          "id": 4,
+          "cx": 789.7,
+          "cy": 537.4,
+          "r": 41.1,
+          "label": "모닥불 주전자 회색→파랑"
+        },
+        {
+          "id": 5,
+          "cx": 946.0,
+          "cy": 559.7,
+          "r": 25.4,
+          "label": "오른쪽 들꽃 흰색→분홍"
+        }
+      ]
+    },
+    {
+      "id": "stage87_bicycle_shop",
+      "index": 87,
+      "title": {
+        "ko": "동네 자전거 가게",
+        "en": "Neighborhood Bicycle Shop",
+        "ja": "町の自転車屋さん",
+        "es": "Tienda de bicicletas del barrio"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "shop",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage87_bicycle_shop/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage87_bicycle_shop/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 132.7,
+          "cy": 106.2,
+          "r": 50.9,
+          "label": "선반 위 빨간 헬멧 빨강→민트"
+        },
+        {
+          "id": 2,
+          "cx": 503.5,
+          "cy": 144.3,
+          "r": 43.3,
+          "label": "작업대 위 초록 헬멧 초록→분홍"
+        },
+        {
+          "id": 3,
+          "cx": 304.5,
+          "cy": 398.6,
+          "r": 52.7,
+          "label": "자전거 뒷배달함 노랑→분홍"
+        },
+        {
+          "id": 4,
+          "cx": 754.0,
+          "cy": 401.5,
+          "r": 39.7,
+          "label": "주황 자전거 바구니 갈색→민트"
+        },
+        {
+          "id": 5,
+          "cx": 187.9,
+          "cy": 551.6,
+          "r": 51.3,
+          "label": "선반 아래 장화 파랑→노랑"
+        }
+      ]
+    },
+    {
+      "id": "stage88_hardware_store",
+      "index": 88,
+      "title": {
+        "ko": "동네 철물점",
+        "en": "Neighborhood Hardware Store",
+        "ja": "町の金物屋さん",
+        "es": "Ferretería del barrio"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "shop",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage88_hardware_store/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage88_hardware_store/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 858.7,
+          "cy": 102.6,
+          "r": 39.3,
+          "label": "위층 빨간 페인트 통 빨강→노랑"
+        },
+        {
+          "id": 2,
+          "cx": 485.1,
+          "cy": 432.8,
+          "r": 45.5,
+          "label": "카운터 황동 종 노랑→청록"
+        },
+        {
+          "id": 3,
+          "cx": 539.5,
+          "cy": 326.0,
+          "r": 40.2,
+          "label": "선반 위 노란 안전모 노랑→파랑"
+        },
+        {
+          "id": 4,
+          "cx": 852.3,
+          "cy": 541.8,
+          "r": 69.6,
+          "label": "바닥 초록 호스 뭉치 초록→보라"
+        },
+        {
+          "id": 5,
+          "cx": 953.8,
+          "cy": 493.0,
+          "r": 50.9,
+          "label": "바닥 노란 양동이 노랑→분홍"
+        }
+      ]
+    },
+    {
+      "id": "stage89_origami_studio",
+      "index": 89,
+      "title": {
+        "ko": "종이접기 공방",
+        "en": "Origami Paper Studio",
+        "ja": "折り紙工房",
+        "es": "Taller de origami"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "studio",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage89_origami_studio/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage89_origami_studio/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 629.9,
+          "cy": 150.5,
+          "r": 34.8,
+          "label": "창가 하늘색 종이학 하늘→노랑"
+        },
+        {
+          "id": 2,
+          "cx": 886.5,
+          "cy": 127.1,
+          "r": 34.8,
+          "label": "벽 위 빨간 종이학 빨강→노랑"
+        },
+        {
+          "id": 3,
+          "cx": 1038.6,
+          "cy": 165.1,
+          "r": 32.6,
+          "label": "벽 위 초록 종이학 초록→보라"
+        },
+        {
+          "id": 4,
+          "cx": 1101.1,
+          "cy": 169.1,
+          "r": 33.0,
+          "label": "오른쪽 분홍 종이학 분홍→파랑"
+        },
+        {
+          "id": 5,
+          "cx": 537.6,
+          "cy": 279.9,
+          "r": 32.1,
+          "label": "매단 보석 장식 분홍→초록"
+        }
+      ]
+    },
+    {
+      "id": "stage90_dye_studio",
+      "index": 90,
+      "title": {
+        "ko": "천연염색 공방",
+        "en": "Natural Dye Studio",
+        "ja": "天然染め工房",
+        "es": "Taller de tintes naturales"
+      },
+      "size": [
+        1200,
+        675
+      ],
+      "theme": "studio",
+      "original": "https://studiobomi.github.io/spot-diff-cdn/stage90_dye_studio/original.webp",
+      "changed": "https://studiobomi.github.io/spot-diff-cdn/stage90_dye_studio/changed.webp",
+      "differences": [
+        {
+          "id": 1,
+          "cx": 125.4,
+          "cy": 206.4,
+          "r": 109.8,
+          "label": "왼쪽 걸어둔 파란 천 파랑→초록"
+        },
+        {
+          "id": 2,
+          "cx": 927.9,
+          "cy": 221.6,
+          "r": 145.1,
+          "label": "오른쪽 살구색 천 살구→보라"
+        },
+        {
+          "id": 3,
+          "cx": 1061.8,
+          "cy": 381.3,
+          "r": 57.1,
+          "label": "베틀 위 천 흰색→노랑"
+        },
+        {
+          "id": 4,
+          "cx": 173.1,
+          "cy": 467.6,
+          "r": 85.3,
+          "label": "작업대 고무장갑 노랑→분홍"
+        },
+        {
+          "id": 5,
+          "cx": 410.2,
+          "cy": 579.1,
+          "r": 70.5,
+          "label": "바구니 속 파란 천 파랑→분홍"
+        }
+      ]
     }
   ]
 }
